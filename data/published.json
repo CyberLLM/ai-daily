@@ -1,35 +1,5 @@
 [
   {
-    "url": "https://arstechnica.com/ai/2026/11/meta-reconsiders-2030-net-zero-goal-amid-record-emissions-from-ai-data-centers/",
-    "title": "Meta weryfikuje cel klimatyczny przez emisje AI",
-    "category": "Infrastructure",
-    "published_on": "2026-11-21"
-  },
-  {
-    "url": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
-    "title": "Eksperyment ujawnił problem prywatności w łańcuchu AI",
-    "category": "Safety",
-    "published_on": "2026-11-21"
-  },
-  {
-    "url": "https://news.mit.edu/new-approach-enables-physically-consistent-ai-models-chaotic-systems-1120",
-    "title": "Fizycznie spójne modele układów chaotycznych",
-    "category": "Research",
-    "published_on": "2026-11-21"
-  },
-  {
-    "url": "https://www.theverge.com/policy/1038892/trump-foreign-data-centers-tax",
-    "title": "Trump grozi podatkiem za centra danych poza USA",
-    "category": "Regulation",
-    "published_on": "2026-11-21"
-  },
-  {
-    "url": "https://restofworld.org/2026/ai-jobs-skills-gig-work/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-    "title": "AI zmienia etaty w nisko płatne zlecenia",
-    "category": "Society",
-    "published_on": "2026-11-21"
-  },
-  {
     "url": "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/",
     "title": "Signal ogranicza zrzuty ekranu z powodu nadzoru AI",
     "category": "Society",
@@ -238,5 +208,35 @@
     "title": "LTX-2.5 generuje wideo na Trainium3",
     "category": "Models",
     "published_on": "2026-11-28"
+  },
+  {
+    "url": "https://www.theregister.com/networks/2026/11/27/ai-boom-leaves-network-operators-waiting-up-to-18-months-for-kit/5312366",
+    "title": "Boom AI wydłuża dostawy sprzętu sieciowego",
+    "category": "Infrastructure",
+    "published_on": "2026-11-29"
+  },
+  {
+    "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+    "title": "OpenAI pozywa Apple w sporze o dostawców",
+    "category": "Business",
+    "published_on": "2026-11-29"
+  },
+  {
+    "url": "https://www.theregister.com/ai-and-ml/2026/11/27/europes-ai-sovereignty-push-lots-of-cloud-not-much-silver-lining/5312120",
+    "title": "Europejska suwerenność AI opiera się na chmurze",
+    "category": "Regulation",
+    "published_on": "2026-11-29"
+  },
+  {
+    "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+    "title": "Sakana AI widzi szerszą rolę rodzimych modeli",
+    "category": "Models",
+    "published_on": "2026-11-29"
+  },
+  {
+    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+    "title": "Ilustracje AI tworzone kodem mogą być praktyczniejsze",
+    "category": "Tools",
+    "published_on": "2026-11-29"
   }
 ]

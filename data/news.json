@@ -1,27 +1,51 @@
 [
   {
-    "source": "Hacker News",
-    "kind": "community",
-    "org": "Hacker News",
-    "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
-    "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
-    "date": "2026-11-28T01:32:56+00:00"
+    "source": "TechCrunch",
+    "kind": "press",
+    "org": "TechCrunch",
+    "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+    "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+    "date": "2026-11-28T20:45:00+00:00"
+  },
+  {
+    "source": "The Verge",
+    "kind": "press",
+    "org": "The Verge",
+    "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+    "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+    "date": "2026-11-28T18:54:58+00:00"
+  },
+  {
+    "source": "TechCrunch",
+    "kind": "press",
+    "org": "TechCrunch",
+    "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+    "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+    "date": "2026-11-28T17:46:47+00:00"
   },
   {
     "source": "Simon Willison",
     "kind": "analysis",
     "org": "Simon Willison",
-    "title": "datasette-charts 0.4a0",
-    "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
-    "date": "2026-11-27T23:57:17+00:00"
+    "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+    "date": "2026-11-28T17:45:40+00:00"
   },
   {
-    "source": "Hacker News",
-    "kind": "community",
-    "org": "Hacker News",
-    "title": "I'm Scared of AI",
-    "url": "https://thesoapbox.email/archive/3",
-    "date": "2026-11-27T17:45:31+00:00"
+    "source": "TechCrunch",
+    "kind": "press",
+    "org": "TechCrunch",
+    "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+    "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+    "date": "2026-11-28T14:00:00+00:00"
+  },
+  {
+    "source": "Simon Willison",
+    "kind": "analysis",
+    "org": "Simon Willison",
+    "title": "datasette-charts-pie 0.1a0",
+    "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+    "date": "2026-11-28T06:28:23+00:00"
   },
   {
     "source": "The Verge",
@@ -35,80 +59,16 @@
     "source": "The Register",
     "kind": "press",
     "org": "The Register",
-    "title": "UK government rejects national consultation on AI datacenters",
-    "url": "https://www.theregister.com/off-prem/2026/11/27/uk-government-rejects-national-consultation-on-ai-datacenters/5312501",
-    "date": "2026-11-27T12:38:00+00:00"
-  },
-  {
-    "source": "The Register",
-    "kind": "press",
-    "org": "The Register",
     "title": "Europe's AI sovereignty push: Lots of cloud, not much silver lining",
     "url": "https://www.theregister.com/ai-and-ml/2026/11/27/europes-ai-sovereignty-push-lots-of-cloud-not-much-silver-lining/5312120",
     "date": "2026-11-27T11:32:00+00:00"
   },
   {
-    "source": "Hacker News",
-    "kind": "community",
-    "org": "Hacker News",
-    "title": "AI on brink of making online security useless, mathematicians fear",
-    "url": "https://www.thetimes.com/uk/technology-uk/article/ai-making-online-security-useless-smr73d3n8",
-    "date": "2026-11-27T11:09:04+00:00"
-  },
-  {
-    "source": "Wired",
+    "source": "The Register",
     "kind": "press",
-    "org": "Wired",
-    "title": "A New Breed of Chip Runs AI Models Using Waves of Light",
-    "url": "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/",
-    "date": "2026-11-27T07:00:00+00:00"
-  },
-  {
-    "source": "Hacker News",
-    "kind": "community",
-    "org": "Hacker News",
-    "title": "Group chat where your AI talks behind your back",
-    "url": "https://construct22.com/",
-    "date": "2026-11-27T06:44:34+00:00"
-  },
-  {
-    "source": "Simon Willison",
-    "kind": "analysis",
-    "org": "Simon Willison",
-    "title": "datasette-mcp 0.4",
-    "url": "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
-    "date": "2026-11-27T00:26:17+00:00"
-  },
-  {
-    "source": "Hugging Face",
-    "kind": "vendor",
-    "org": "Hugging Face",
-    "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-    "url": "https://huggingface.co/blog/video-trainium3",
-    "date": "2026-11-27T00:00:00+00:00"
-  },
-  {
-    "source": "TechCrunch",
-    "kind": "press",
-    "org": "TechCrunch",
-    "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-    "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-    "date": "2026-11-26T16:00:00+00:00"
-  },
-  {
-    "source": "Hugging Face",
-    "kind": "vendor",
-    "org": "Hugging Face",
-    "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-    "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-    "date": "2026-11-26T11:37:17+00:00"
-  },
-  {
-    "source": "Wired",
-    "kind": "press",
-    "org": "Wired",
-    "title": "Meta Refused to Share Muse for Testing, UK Financial Watchdog Complains",
-    "url": "https://www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains/",
-    "date": "2026-11-26T10:51:27+00:00"
+    "org": "The Register",
+    "title": "AI boom leaves network operators waiting up to 18 months for kit",
+    "url": "https://www.theregister.com/networks/2026/11/27/ai-boom-leaves-network-operators-waiting-up-to-18-months-for-kit/5312366",
+    "date": "2026-11-27T10:45:00+00:00"
   }
 ]
