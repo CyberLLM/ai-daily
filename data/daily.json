@@ -1,42 +1,42 @@
 [
   {
-    "title": "Boom AI wydłuża dostawy sprzętu sieciowego",
-    "summary": "Operatorzy sieci czekają na sprzęt nawet 18 miesięcy. Popyt napędzany rozwojem AI przeciąża łańcuch dostaw.",
-    "so_what": "Niedobory infrastruktury sieciowej mogą spowalniać rozbudowę centrów danych i zwiększać jej koszty.",
-    "category": "Infrastructure",
+    "title": "Chiński model open-weight oparty wyłącznie na lokalnej technologii",
+    "summary": "Chińskie firmy miały stworzyć czołowy model open-weight wyłącznie przy użyciu krajowych technologii. To wskazuje na rosnącą samodzielność chińskiego ekosystemu AI.",
+    "so_what": "Ograniczenia dostępu do zagranicznych technologii mogą nie wystarczyć, by zahamować rozwój chińskich modeli AI.",
+    "category": "Models",
     "source": "The Register",
-    "url": "https://www.theregister.com/networks/2026/11/27/ai-boom-leaves-network-operators-waiting-up-to-18-months-for-kit/5312366"
+    "url": "https://www.theregister.com/ai-and-ml/2026/11/30/chinese-giants-use-only-local-tech-on-best-open-weight-model-to-date/5313239"
   },
   {
-    "title": "OpenAI pozywa Apple w sporze o dostawców",
-    "summary": "OpenAI wniosło pozew wzajemny przeciwko Apple. Zarzuca firmie bezprawne wywieranie presji na dostawców.",
-    "so_what": "Rywalizacja na rynku AI coraz częściej obejmuje kontrolę relacji z partnerami i spory prawne.",
+    "title": "Nowy model usprawnia współpracę ludzi z AI",
+    "summary": "Opracowano model pomagający ludziom i systemom AI skuteczniej działać zespołowo. Badanie koncentruje się na koordynacji między człowiekiem a maszyną.",
+    "so_what": "Lepsza współpraca z ludźmi może zwiększyć praktyczną użyteczność AI w zadaniach zespołowych.",
+    "category": "Research",
+    "source": "MIT News",
+    "url": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130"
+  },
+  {
+    "title": "Jensen Huang zezna przed Kongresem",
+    "summary": "Szef Nvidii Jensen Huang ma w tym tygodniu zeznawać przed Kongresem USA. Wystąpienie stawia jednego z najważniejszych liderów branży AI w centrum uwagi ustawodawców.",
+    "so_what": "Relacje producentów infrastruktury AI z amerykańskimi władzami mogą mieć bezpośrednie znaczenie dla przyszłych regulacji sektora.",
+    "category": "Regulation",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
+  },
+  {
+    "title": "Złośliwe modele LLM dotarły do 2400 ofiar",
+    "summary": "Modele LLM w formacie GGUF ukrywały złośliwe oprogramowanie na platformie Hugging Face. Według tytułu incydent objął 2400 ofiar.",
+    "so_what": "Firmy muszą traktować pobierane modele jak potencjalnie niebezpieczne oprogramowanie i kontrolować ich pochodzenie.",
+    "category": "Safety",
+    "source": "Hacker News",
+    "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+  },
+  {
+    "title": "Indyjski konkurent Lovable i Replit kończy działalność",
+    "summary": "Indyjski startup Rocket, rywalizujący z Lovable i Replit, zostaje zamknięty. To wycofanie jednego z graczy z rynku narzędzi do tworzenia oprogramowania.",
+    "so_what": "Zamknięcie Rocket pokazuje, że szybki wzrost rynku narzędzi AI nie gwarantuje przetrwania mniejszym konkurentom.",
     "category": "Business",
     "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
-  },
-  {
-    "title": "Europejska suwerenność AI opiera się na chmurze",
-    "summary": "Europejskie dążenia do suwerenności AI koncentrują się na infrastrukturze chmurowej. Analiza wskazuje jednak na ograniczenia tego podejścia.",
-    "so_what": "Sama rozbudowa chmury może nie wystarczyć Europie do osiągnięcia niezależności w AI.",
-    "category": "Regulation",
-    "source": "The Register",
-    "url": "https://www.theregister.com/ai-and-ml/2026/11/27/europes-ai-sovereignty-push-lots-of-cloud-not-much-silver-lining/5312120"
-  },
-  {
-    "title": "Sakana AI widzi szerszą rolę rodzimych modeli",
-    "summary": "Szef Sakana AI twierdzi, że rozwój rodzimych modeli wykracza poza bezpieczeństwo narodowe Japonii. Projekt ma służyć także celom poza tym obszarem.",
-    "so_what": "Krajowe modele AI mogą stać się elementem szerszej strategii technologicznej, a nie tylko narzędziem bezpieczeństwa.",
-    "category": "Models",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
-  },
-  {
-    "title": "Ilustracje AI tworzone kodem mogą być praktyczniejsze",
-    "summary": "Autor ocenia, że ilustracje AI oparte na kodzie są bardziej użyteczne niż obrazy z wyspecjalizowanych modeli. Takie podejście może lepiej odpowiadać praktycznym zastosowaniom.",
-    "so_what": "W części zastosowań edytowalne i powtarzalne grafiki tworzone kodem mogą być cenniejsze niż gotowe obrazy z generatora.",
-    "category": "Tools",
-    "source": "Simon Willison",
-    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+    "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
   }
 ]
