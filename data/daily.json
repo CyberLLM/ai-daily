@@ -1,42 +1,42 @@
 [
   {
-    "title": "Chiński model open-weight oparty wyłącznie na lokalnej technologii",
-    "summary": "Chińskie firmy miały stworzyć czołowy model open-weight wyłącznie przy użyciu krajowych technologii. To wskazuje na rosnącą samodzielność chińskiego ekosystemu AI.",
-    "so_what": "Ograniczenia dostępu do zagranicznych technologii mogą nie wystarczyć, by zahamować rozwój chińskich modeli AI.",
-    "category": "Models",
-    "source": "The Register",
-    "url": "https://www.theregister.com/ai-and-ml/2026/11/30/chinese-giants-use-only-local-tech-on-best-open-weight-model-to-date/5313239"
-  },
-  {
-    "title": "Nowy model usprawnia współpracę ludzi z AI",
-    "summary": "Opracowano model pomagający ludziom i systemom AI skuteczniej działać zespołowo. Badanie koncentruje się na koordynacji między człowiekiem a maszyną.",
-    "so_what": "Lepsza współpraca z ludźmi może zwiększyć praktyczną użyteczność AI w zadaniach zespołowych.",
-    "category": "Research",
-    "source": "MIT News",
-    "url": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130"
-  },
-  {
-    "title": "Jensen Huang zezna przed Kongresem",
-    "summary": "Szef Nvidii Jensen Huang ma w tym tygodniu zeznawać przed Kongresem USA. Wystąpienie stawia jednego z najważniejszych liderów branży AI w centrum uwagi ustawodawców.",
-    "so_what": "Relacje producentów infrastruktury AI z amerykańskimi władzami mogą mieć bezpośrednie znaczenie dla przyszłych regulacji sektora.",
-    "category": "Regulation",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
-  },
-  {
-    "title": "Złośliwe modele LLM dotarły do 2400 ofiar",
-    "summary": "Modele LLM w formacie GGUF ukrywały złośliwe oprogramowanie na platformie Hugging Face. Według tytułu incydent objął 2400 ofiar.",
-    "so_what": "Firmy muszą traktować pobierane modele jak potencjalnie niebezpieczne oprogramowanie i kontrolować ich pochodzenie.",
+    "title": "AI może zagrozić szyfrowaniu",
+    "summary": "Rosnące możliwości AI wywołują pytania o bezpieczeństwo współczesnego szyfrowania. Materiał porządkuje debatę o skali i charakterze tego ryzyka.",
+    "so_what": "Firmy i instytucje powinny uwzględnić postępy AI w długoterminowych planach ochrony danych.",
     "category": "Safety",
-    "source": "Hacker News",
-    "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+    "source": "MIT Technology Review",
+    "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/"
   },
   {
-    "title": "Indyjski konkurent Lovable i Replit kończy działalność",
-    "summary": "Indyjski startup Rocket, rywalizujący z Lovable i Replit, zostaje zamknięty. To wycofanie jednego z graczy z rynku narzędzi do tworzenia oprogramowania.",
-    "so_what": "Zamknięcie Rocket pokazuje, że szybki wzrost rynku narzędzi AI nie gwarantuje przetrwania mniejszym konkurentom.",
+    "title": "Chiny mogą ograniczyć eksport sprzętu robotycznego",
+    "summary": "Nowe chińskie przepisy eksportowe mogą zablokować amerykańskim odbiorcom dostęp do sprzętu dla robotyki. Zmiana grozi zakłóceniami w łańcuchach dostaw.",
+    "so_what": "Amerykańskie firmy robotyczne mogą być zmuszone do szybkiej dywersyfikacji dostawców.",
+    "category": "Regulation",
+    "source": "Ars Technica",
+    "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/"
+  },
+  {
+    "title": "Nvidia wprowadza obowiązek śledzenia GPU",
+    "summary": "Nvidia zaostrza walkę z przemytem swoich układów do Chin. Firma wprowadza nowy wymóg śledzenia procesorów graficznych.",
+    "so_what": "Kontrola obiegu GPU może podnieść koszty dystrybucji i utrudnić obchodzenie ograniczeń eksportowych.",
+    "category": "Infrastructure",
+    "source": "The Register",
+    "url": "https://www.theregister.com/public-sector/2026/11/30/nvidia-cracks-down-on-chinese-chip-smuggling-with-new-gpu-tracking-mandate/5313464"
+  },
+  {
+    "title": "Amazon stawia na oprogramowanie z agentami AI",
+    "summary": "Amazon ponownie próbuje wejść na rynek oprogramowania produktywnościowego. Tym razem podstawą oferty mają być agenci AI.",
+    "so_what": "Wejście Amazona może zaostrzyć konkurencję o firmowe procesy pracy obsługiwane przez agentów.",
+    "category": "Agents",
+    "source": "Ars Technica",
+    "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/"
+  },
+  {
+    "title": "OpenAI pozywa Apple w sporze o tajemnice handlowe",
+    "summary": "OpenAI złożyło pozew wzajemny przeciwko Apple. Zarzuca firmie kradzież tajemnic handlowych.",
+    "so_what": "Spór może wpłynąć na relacje biznesowe i zasady ochrony własności intelektualnej w sektorze AI.",
     "category": "Business",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit"
   }
 ]

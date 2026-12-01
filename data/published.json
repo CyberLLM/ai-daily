@@ -1,35 +1,5 @@
 [
   {
-    "url": "https://news.mit.edu/2026/ai-driven-technique-could-help-engineers-design-analog-chips-faster-and-less-expensive-1123",
-    "title": "AI przyspiesza projektowanie układów analogowych",
-    "category": "Research",
-    "published_on": "2026-11-23"
-  },
-  {
-    "url": "https://techcrunch.com/2026/11/22/how-notable-capital-gic-and-baillie-gifford-bet-big-on-anthropic-before-its-ipo/",
-    "title": "Wielcy inwestorzy postawili na Anthropic przed IPO",
-    "category": "Business",
-    "published_on": "2026-11-23"
-  },
-  {
-    "url": "https://www.theregister.com/security/2026/11/23/1-of-gpt-51-tokens-finds-new-ways-around-chinas-great-firewall/5311532",
-    "title": "GPT-5.1 tanio omija Wielki Firewall",
-    "category": "Safety",
-    "published_on": "2026-11-23"
-  },
-  {
-    "url": "https://techcrunch.com/2026/11/22/why-data-centers-are-at-the-center-of-the-big-tech-backlash/",
-    "title": "Centra danych wywołują sprzeciw wobec Big Tech",
-    "category": "Infrastructure",
-    "published_on": "2026-11-23"
-  },
-  {
-    "url": "https://www.wired.com/story/banks-are-cracking-down-on-ai-agents/",
-    "title": "Banki tracą cierpliwość do agentów AI",
-    "category": "Agents",
-    "published_on": "2026-11-23"
-  },
-  {
     "url": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/",
     "title": "Anthropic uruchamia Claude Ship",
     "category": "Agents",
@@ -238,5 +208,35 @@
     "title": "Indyjski konkurent Lovable i Replit kończy działalność",
     "category": "Business",
     "published_on": "2026-11-30"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+    "title": "AI może zagrozić szyfrowaniu",
+    "category": "Safety",
+    "published_on": "2026-12-01"
+  },
+  {
+    "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+    "title": "Chiny mogą ograniczyć eksport sprzętu robotycznego",
+    "category": "Regulation",
+    "published_on": "2026-12-01"
+  },
+  {
+    "url": "https://www.theregister.com/public-sector/2026/11/30/nvidia-cracks-down-on-chinese-chip-smuggling-with-new-gpu-tracking-mandate/5313464",
+    "title": "Nvidia wprowadza obowiązek śledzenia GPU",
+    "category": "Infrastructure",
+    "published_on": "2026-12-01"
+  },
+  {
+    "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+    "title": "Amazon stawia na oprogramowanie z agentami AI",
+    "category": "Agents",
+    "published_on": "2026-12-01"
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+    "title": "OpenAI pozywa Apple w sporze o tajemnice handlowe",
+    "category": "Business",
+    "published_on": "2026-12-01"
   }
 ]
