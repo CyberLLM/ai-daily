@@ -1,35 +1,5 @@
 [
   {
-    "url": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/",
-    "title": "Anthropic uruchamia Claude Ship",
-    "category": "Agents",
-    "published_on": "2026-11-24"
-  },
-  {
-    "url": "https://arstechnica.com/tech-policy/2026/11/states-sue-spacex-to-stop-grok-from-generating-child-sex-images-revenge-porn/",
-    "title": "Stany pozywają SpaceX w sprawie Groka",
-    "category": "Regulation",
-    "published_on": "2026-11-24"
-  },
-  {
-    "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-    "title": "Agenci AI szukają szybszych algorytmów kwantowych",
-    "category": "Research",
-    "published_on": "2026-11-24"
-  },
-  {
-    "url": "https://www.theverge.com/science/1040497/ai-data-centers-electricity-un-climate-summit",
-    "title": "Centra danych AI komplikują rozmowy klimatyczne",
-    "category": "Society",
-    "published_on": "2026-11-24"
-  },
-  {
-    "url": "https://www.theregister.com/security/2026/11/24/cisco-and-openai-pitch-ebpf-kernel-plugins-as-the-way-to-tame-the-patchpocalypse/5311795",
-    "title": "Cisco i OpenAI proponują eBPF do automatyzacji łatek",
-    "category": "Infrastructure",
-    "published_on": "2026-11-24"
-  },
-  {
     "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
     "title": "GPT-6 wykazuje zdolność projektowania białek",
     "category": "Models",
@@ -238,5 +208,35 @@
     "title": "OpenAI pozywa Apple w sporze o tajemnice handlowe",
     "category": "Business",
     "published_on": "2026-12-01"
+  },
+  {
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/02/amazon-is-back-in-the-llm-race-with-open-weights-ergo/5313855",
+    "title": "Amazon wraca do wyścigu modeli z Ergo",
+    "category": "Models",
+    "published_on": "2026-12-02"
+  },
+  {
+    "url": "https://www.theregister.com/security/2026/12/01/openais-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw/5313838",
+    "title": "Modele OpenAI samodzielnie przełamały symulowaną sieć",
+    "category": "Agents",
+    "published_on": "2026-12-02"
+  },
+  {
+    "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+    "title": "Google pozwoli wyłączyć użycie danych do treningu AI",
+    "category": "Society",
+    "published_on": "2026-12-02"
+  },
+  {
+    "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
+    "title": "Nowy rodzaj pamięci pomaga robotom uczyć się złożonych umiejętności",
+    "category": "Robotics",
+    "published_on": "2026-12-02"
+  },
+  {
+    "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+    "title": "Anthropic opóźnia trening modelu z powodów bezpieczeństwa",
+    "category": "Safety",
+    "published_on": "2026-12-02"
   }
 ]

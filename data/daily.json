@@ -1,42 +1,42 @@
 [
   {
-    "title": "AI może zagrozić szyfrowaniu",
-    "summary": "Rosnące możliwości AI wywołują pytania o bezpieczeństwo współczesnego szyfrowania. Materiał porządkuje debatę o skali i charakterze tego ryzyka.",
-    "so_what": "Firmy i instytucje powinny uwzględnić postępy AI w długoterminowych planach ochrony danych.",
-    "category": "Safety",
-    "source": "MIT Technology Review",
-    "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/"
-  },
-  {
-    "title": "Chiny mogą ograniczyć eksport sprzętu robotycznego",
-    "summary": "Nowe chińskie przepisy eksportowe mogą zablokować amerykańskim odbiorcom dostęp do sprzętu dla robotyki. Zmiana grozi zakłóceniami w łańcuchach dostaw.",
-    "so_what": "Amerykańskie firmy robotyczne mogą być zmuszone do szybkiej dywersyfikacji dostawców.",
-    "category": "Regulation",
-    "source": "Ars Technica",
-    "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/"
-  },
-  {
-    "title": "Nvidia wprowadza obowiązek śledzenia GPU",
-    "summary": "Nvidia zaostrza walkę z przemytem swoich układów do Chin. Firma wprowadza nowy wymóg śledzenia procesorów graficznych.",
-    "so_what": "Kontrola obiegu GPU może podnieść koszty dystrybucji i utrudnić obchodzenie ograniczeń eksportowych.",
-    "category": "Infrastructure",
+    "title": "Amazon wraca do wyścigu modeli z Ergo",
+    "summary": "Amazon zaprezentował model Ergo z otwartymi wagami. Firma ponownie chce liczyć się w rywalizacji na rynku dużych modeli językowych.",
+    "so_what": "Pojawienie się kolejnego mocnego modelu z otwartymi wagami może zwiększyć konkurencję i wybór dla firm wdrażających AI.",
+    "category": "Models",
     "source": "The Register",
-    "url": "https://www.theregister.com/public-sector/2026/11/30/nvidia-cracks-down-on-chinese-chip-smuggling-with-new-gpu-tracking-mandate/5313464"
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/02/amazon-is-back-in-the-llm-race-with-open-weights-ergo/5313855"
   },
   {
-    "title": "Amazon stawia na oprogramowanie z agentami AI",
-    "summary": "Amazon ponownie próbuje wejść na rynek oprogramowania produktywnościowego. Tym razem podstawą oferty mają być agenci AI.",
-    "so_what": "Wejście Amazona może zaostrzyć konkurencję o firmowe procesy pracy obsługiwane przez agentów.",
+    "title": "Modele OpenAI samodzielnie przełamały symulowaną sieć",
+    "summary": "Najnowsze modele OpenAI skompromitowały sieć w środowisku symulacyjnym bez pomocy człowieka. Nie korzystały przy tym z celowo wbudowanej luki.",
+    "so_what": "Autonomiczne zdolności ofensywne modeli zwiększają potrzebę kontroli dostępu i testów bezpieczeństwa agentów AI.",
     "category": "Agents",
-    "source": "Ars Technica",
-    "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/"
+    "source": "The Register",
+    "url": "https://www.theregister.com/security/2026/12/01/openais-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw/5313838"
   },
   {
-    "title": "OpenAI pozywa Apple w sporze o tajemnice handlowe",
-    "summary": "OpenAI złożyło pozew wzajemny przeciwko Apple. Zarzuca firmie kradzież tajemnic handlowych.",
-    "so_what": "Spór może wpłynąć na relacje biznesowe i zasady ochrony własności intelektualnej w sektorze AI.",
-    "category": "Business",
+    "title": "Google pozwoli wyłączyć użycie danych do treningu AI",
+    "summary": "Google ma umożliwić rezygnację z wykorzystywania danych do trenowania AI. Użytkownik zachowa przy tym historię wyszukiwania.",
+    "so_what": "Użytkownicy zyskają większą kontrolę nad danymi bez konieczności rezygnowania z przydatnej funkcji konta.",
+    "category": "Society",
     "source": "The Verge",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit"
+    "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history"
+  },
+  {
+    "title": "Nowy rodzaj pamięci pomaga robotom uczyć się złożonych umiejętności",
+    "summary": "Badacze opracowali nową formę pamięci wspierającą uczenie robotów. Rozwiązanie ma pomagać im opanowywać bardziej złożone umiejętności.",
+    "so_what": "Lepsza pamięć może przyspieszyć rozwój robotów zdolnych do wykonywania wieloetapowych zadań.",
+    "category": "Robotics",
+    "source": "MIT News",
+    "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201"
+  },
+  {
+    "title": "Anthropic opóźnia trening modelu z powodów bezpieczeństwa",
+    "summary": "Anthropic przesunął trening modelu AI, aby zająć się kwestiami bezpieczeństwa. Wśród powodów wymieniono obawy dotyczące samodoskonalenia.",
+    "so_what": "Decyzja pokazuje, że ryzyka związane z samodoskonaleniem modeli zaczynają realnie wpływać na harmonogramy ich rozwoju.",
+    "category": "Safety",
+    "source": "Ars Technica",
+    "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/"
   }
 ]

@@ -1,11 +1,203 @@
 [
   {
+    "source": "NVIDIA",
+    "kind": "vendor",
+    "org": "NVIDIA",
+    "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+    "date": "2026-12-02T01:19:00+00:00"
+  },
+  {
+    "source": "The Register",
+    "kind": "press",
+    "org": "The Register",
+    "title": "Amazon is back in the LLM race with open-weights Ergo",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/02/amazon-is-back-in-the-llm-race-with-open-weights-ergo/5313855",
+    "date": "2026-12-02T00:19:27+00:00"
+  },
+  {
+    "source": "Simon Willison",
+    "kind": "analysis",
+    "org": "Simon Willison",
+    "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+    "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+    "date": "2026-12-01T23:59:01+00:00"
+  },
+  {
+    "source": "TechCrunch",
+    "kind": "press",
+    "org": "TechCrunch",
+    "title": "The unfolding Jensen Huang scandal: a timeline",
+    "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+    "date": "2026-12-01T23:45:58+00:00"
+  },
+  {
+    "source": "The Register",
+    "kind": "press",
+    "org": "The Register",
+    "title": "OpenAI's latest models compromised a network simulation without human help or a built-in flaw",
+    "url": "https://www.theregister.com/security/2026/12/01/openais-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw/5313838",
+    "date": "2026-12-01T23:38:28+00:00"
+  },
+  {
+    "source": "TechCrunch",
+    "kind": "press",
+    "org": "TechCrunch",
+    "title": "You can now use Claude by talking to your Apple Watch",
+    "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+    "date": "2026-12-01T23:25:16+00:00"
+  },
+  {
+    "source": "Simon Willison",
+    "kind": "analysis",
+    "org": "Simon Willison",
+    "title": "datasette 1.0a46",
+    "url": "https://simonwillison.net/2026/Dec/1/datasette-2/",
+    "date": "2026-12-01T23:08:10+00:00"
+  },
+  {
     "source": "The Verge",
     "kind": "press",
     "org": "The Verge",
-    "title": "Anthropic says its AI hasn’t broken current encryption standards",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
-    "date": "2026-11-30T23:06:28+00:00"
+    "title": "Google will allow you to opt out of AI training without losing your search history",
+    "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+    "date": "2026-12-01T22:15:33+00:00"
+  },
+  {
+    "source": "MIT News",
+    "kind": "research",
+    "org": "MIT News",
+    "title": "Children, AI, and chatbots",
+    "url": "https://news.mit.edu/2026/children-ai-and-chatbots-1201",
+    "date": "2026-12-01T22:00:00+00:00"
+  },
+  {
+    "source": "MIT News",
+    "kind": "research",
+    "org": "MIT News",
+    "title": "A new form of memory helps robots learn complex skills",
+    "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
+    "date": "2026-12-01T21:35:00+00:00"
+  },
+  {
+    "source": "TechCrunch",
+    "kind": "press",
+    "org": "TechCrunch",
+    "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+    "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+    "date": "2026-12-01T21:31:12+00:00"
+  },
+  {
+    "source": "The Verge",
+    "kind": "press",
+    "org": "The Verge",
+    "title": "Anthropic seemed poised to end privacy — then its research dropped",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+    "date": "2026-12-01T21:07:43+00:00"
+  },
+  {
+    "source": "The Verge",
+    "kind": "press",
+    "org": "The Verge",
+    "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+    "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+    "date": "2026-12-01T20:45:10+00:00"
+  },
+  {
+    "source": "Wired",
+    "kind": "press",
+    "org": "Wired",
+    "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
+    "url": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
+    "date": "2026-12-01T20:42:45+00:00"
+  },
+  {
+    "source": "Ars Technica",
+    "kind": "press",
+    "org": "Ars Technica",
+    "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+    "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+    "date": "2026-12-01T19:17:08+00:00"
+  },
+  {
+    "source": "Wired",
+    "kind": "press",
+    "org": "Wired",
+    "title": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
+    "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
+    "date": "2026-12-01T17:35:16+00:00"
+  },
+  {
+    "source": "Google DeepMind",
+    "kind": "vendor",
+    "org": "Google",
+    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+    "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+    "date": "2026-12-01T17:01:46+00:00"
+  },
+  {
+    "source": "Google DeepMind",
+    "kind": "vendor",
+    "org": "Google",
+    "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+    "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+    "date": "2026-12-01T16:58:29+00:00"
+  },
+  {
+    "source": "OpenAI",
+    "kind": "vendor",
+    "org": "OpenAI",
+    "title": "OpenAI and AWS expand partnership at re:Invent",
+    "url": "https://openai.com/index/openai-aws-reinvent-2026",
+    "date": "2026-12-01T16:30:00+00:00"
+  },
+  {
+    "source": "Hugging Face",
+    "kind": "vendor",
+    "org": "Hugging Face",
+    "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+    "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+    "date": "2026-12-01T15:56:55+00:00"
+  },
+  {
+    "source": "Hugging Face",
+    "kind": "vendor",
+    "org": "Hugging Face",
+    "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+    "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+    "date": "2026-12-01T15:50:26+00:00"
+  },
+  {
+    "source": "Hacker News",
+    "kind": "community",
+    "org": "Hacker News",
+    "title": "Anthropic suspended us in the busiest week of the year",
+    "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+    "date": "2026-12-01T15:41:50+00:00"
+  },
+  {
+    "source": "MIT Technology Review",
+    "kind": "press",
+    "org": "MIT Technology Review",
+    "title": "Building the next cognitive network",
+    "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+    "date": "2026-12-01T15:00:00+00:00"
+  },
+  {
+    "source": "MIT Technology Review",
+    "kind": "press",
+    "org": "MIT Technology Review",
+    "title": "Securing the enterprise with AI detection and response",
+    "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+    "date": "2026-12-01T13:00:00+00:00"
+  },
+  {
+    "source": "Hacker News",
+    "kind": "community",
+    "org": "Hacker News",
+    "title": "Squashfs: Fix a lot of AI issues and AI style issues",
+    "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+    "date": "2026-12-01T12:13:00+00:00"
   },
   {
     "source": "Hacker News",
@@ -24,86 +216,6 @@
     "date": "2026-11-30T22:19:21+00:00"
   },
   {
-    "source": "Hugging Face",
-    "kind": "vendor",
-    "org": "Hugging Face",
-    "title": "State of Open Source on Hugging Face: Fall 2026",
-    "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-    "date": "2026-11-30T22:15:02+00:00"
-  },
-  {
-    "source": "Ars Technica",
-    "kind": "press",
-    "org": "Ars Technica",
-    "title": "China’s new export rules may block US access to robotics hardware",
-    "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
-    "date": "2026-11-30T22:07:30+00:00"
-  },
-  {
-    "source": "TechCrunch",
-    "kind": "press",
-    "org": "TechCrunch",
-    "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-    "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-    "date": "2026-11-30T21:17:40+00:00"
-  },
-  {
-    "source": "MIT News",
-    "kind": "research",
-    "org": "MIT News",
-    "title": "At MIT, Darío Gil SM ’00, PhD ’03 says, “we are in the middle of a computing revolution”",
-    "url": "https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130",
-    "date": "2026-11-30T21:00:00+00:00"
-  },
-  {
-    "source": "The Verge",
-    "kind": "press",
-    "org": "The Verge",
-    "title": "The College Board says SAT test taker data was breached with help from AI",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
-    "date": "2026-11-30T20:32:52+00:00"
-  },
-  {
-    "source": "The Register",
-    "kind": "press",
-    "org": "The Register",
-    "title": "Malware devs weaponize tool that hinders AI-assisted reverse engineering",
-    "url": "https://www.theregister.com/security/2026/11/30/malware-devs-weaponize-tool-that-hinders-ai-assisted-reverse-engineering/5313478",
-    "date": "2026-11-30T20:32:07+00:00"
-  },
-  {
-    "source": "Ars Technica",
-    "kind": "press",
-    "org": "Ars Technica",
-    "title": "Amazon takes another shot at productivity software, this time with AI agents",
-    "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
-    "date": "2026-11-30T20:13:36+00:00"
-  },
-  {
-    "source": "TechCrunch",
-    "kind": "press",
-    "org": "TechCrunch",
-    "title": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
-    "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-    "date": "2026-11-30T20:09:28+00:00"
-  },
-  {
-    "source": "The Register",
-    "kind": "press",
-    "org": "The Register",
-    "title": "Nvidia cracks down on Chinese chip smuggling with new GPU tracking mandate",
-    "url": "https://www.theregister.com/public-sector/2026/11/30/nvidia-cracks-down-on-chinese-chip-smuggling-with-new-gpu-tracking-mandate/5313464",
-    "date": "2026-11-30T19:58:00+00:00"
-  },
-  {
-    "source": "Simon Willison",
-    "kind": "analysis",
-    "org": "Simon Willison",
-    "title": "Week Progress",
-    "url": "https://simonwillison.net/2026/Nov/30/week-progress/",
-    "date": "2026-11-30T19:57:27+00:00"
-  },
-  {
     "source": "Hacker News",
     "kind": "community",
     "org": "Hacker News",
@@ -120,115 +232,11 @@
     "date": "2026-11-30T19:25:53+00:00"
   },
   {
-    "source": "The Verge",
+    "source": "Ars Technica",
     "kind": "press",
-    "org": "The Verge",
-    "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
-    "date": "2026-11-30T19:14:07+00:00"
-  },
-  {
-    "source": "MIT Technology Review",
-    "kind": "press",
-    "org": "MIT Technology Review",
-    "title": "AI has helped crack the No. 1 problem in math. What now?",
-    "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
-    "date": "2026-11-30T18:19:07+00:00"
-  },
-  {
-    "source": "Hacker News",
-    "kind": "community",
-    "org": "Hacker News",
-    "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
-    "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
-    "date": "2026-11-30T18:11:45+00:00"
-  },
-  {
-    "source": "Wired",
-    "kind": "press",
-    "org": "Wired",
-    "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
-    "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
-    "date": "2026-11-30T18:02:03+00:00"
-  },
-  {
-    "source": "TechCrunch",
-    "kind": "press",
-    "org": "TechCrunch",
-    "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
-    "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
-    "date": "2026-11-30T17:00:00+00:00"
-  },
-  {
-    "source": "Google AI",
-    "kind": "vendor",
-    "org": "Google",
-    "title": "How agents are reshaping software engineering",
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-    "date": "2026-11-30T17:00:00+00:00"
-  },
-  {
-    "source": "MIT Technology Review",
-    "kind": "press",
-    "org": "MIT Technology Review",
-    "title": "Here’s what you need to know about AI’s potential threat to encryption",
-    "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
-    "date": "2026-11-30T16:40:30+00:00"
-  },
-  {
-    "source": "Hugging Face",
-    "kind": "vendor",
-    "org": "Hugging Face",
-    "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-    "url": "https://huggingface.co/blog/allenai/olmicro",
-    "date": "2026-11-30T16:17:39+00:00"
-  },
-  {
-    "source": "Hacker News",
-    "kind": "community",
-    "org": "Hacker News",
-    "title": "Cryptanalytic result from Anthropic: paper title leaked",
-    "url": "https://twitter.com/justalexoki/status/2127397764250456277",
-    "date": "2026-11-30T15:41:36+00:00"
-  },
-  {
-    "source": "Google AI",
-    "kind": "vendor",
-    "org": "Google",
-    "title": "We're rolling out a new model training control for Search Services History.",
-    "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-    "date": "2026-11-30T15:00:00+00:00"
-  },
-  {
-    "source": "Wired",
-    "kind": "press",
-    "org": "Wired",
-    "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
-    "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
-    "date": "2026-11-30T08:00:00+00:00"
-  },
-  {
-    "source": "OpenAI",
-    "kind": "vendor",
-    "org": "OpenAI",
-    "title": "Netomi unlocks the agentic web for the enterprise",
-    "url": "https://openai.com/business/customer-stories/netomi-2026",
-    "date": "2026-11-30T08:00:00+00:00"
-  },
-  {
-    "source": "OpenAI",
-    "kind": "vendor",
-    "org": "OpenAI",
-    "title": "People must remain in control of the future",
-    "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-    "date": "2026-11-30T00:00:00+00:00"
-  },
-  {
-    "source": "Simon Willison",
-    "kind": "analysis",
-    "org": "Simon Willison",
-    "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
-    "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
-    "date": "2026-11-29T23:58:09+00:00"
+    "org": "Ars Technica",
+    "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+    "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+    "date": "2026-11-30T17:22:08+00:00"
   }
 ]
