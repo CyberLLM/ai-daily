@@ -1,35 +1,5 @@
 [
   {
-    "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-    "title": "GPT-6 wykazuje zdolność projektowania białek",
-    "category": "Models",
-    "published_on": "2026-11-25"
-  },
-  {
-    "url": "https://www.theregister.com/security/2026/11/24/an-ai-coding-agent-a-browser-and-a-mac-tool-found-a-financial-firms-access-key-in-under-6-minutes/5311922",
-    "title": "Agent AI znalazł klucz dostępowy w sześć minut",
-    "category": "Safety",
-    "published_on": "2026-11-25"
-  },
-  {
-    "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
-    "title": "Nowe podejście do połączeń rezydualnych transformerów",
-    "category": "Research",
-    "published_on": "2026-11-25"
-  },
-  {
-    "url": "https://arstechnica.com/tech-policy/2026/11/how-trump-and-silicon-valley-forced-nvidia-to-take-jensen-huang-back/",
-    "title": "Polityczna presja za powrotem Jensena Huanga",
-    "category": "Business",
-    "published_on": "2026-11-25"
-  },
-  {
-    "url": "https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban",
-    "title": "Tidal zakaże muzyki generowanej przez AI",
-    "category": "Society",
-    "published_on": "2026-11-25"
-  },
-  {
     "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
     "title": "Nvidii grozi obniżenie ratingu kredytowego",
     "category": "Business",
@@ -238,5 +208,35 @@
     "title": "Anthropic opóźnia trening modelu z powodów bezpieczeństwa",
     "category": "Safety",
     "published_on": "2026-12-02"
+  },
+  {
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/03/canva-shrinks-some-ai-costs-by-85-percent-by-renting-gpus-by-the-hour-instead-of-paying-for-tokens/5314144",
+    "title": "Canva obniża część kosztów AI o 85%",
+    "category": "Infrastructure",
+    "published_on": "2026-12-03"
+  },
+  {
+    "url": "https://www.theregister.com/security/2026/12/02/it-only-took-13-minutes-for-miscreants-with-ai-agents-to-compromise-an-isps-servers/5314087",
+    "title": "Agenci AI przełamali zabezpieczenia dostawcy internetu w 13 minut",
+    "category": "Safety",
+    "published_on": "2026-12-03"
+  },
+  {
+    "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+    "title": "Google prezentuje szybsze modele Gemini 4 Live",
+    "category": "Models",
+    "published_on": "2026-12-03"
+  },
+  {
+    "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+    "title": "Instagram ogranicza nieoznaczone realistyczne treści AI",
+    "category": "Society",
+    "published_on": "2026-12-03"
+  },
+  {
+    "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+    "title": "CellGemma ma przewidywać reakcje komórek",
+    "category": "Research",
+    "published_on": "2026-12-03"
   }
 ]

@@ -1,42 +1,42 @@
 [
   {
-    "title": "Amazon wraca do wyścigu modeli z Ergo",
-    "summary": "Amazon zaprezentował model Ergo z otwartymi wagami. Firma ponownie chce liczyć się w rywalizacji na rynku dużych modeli językowych.",
-    "so_what": "Pojawienie się kolejnego mocnego modelu z otwartymi wagami może zwiększyć konkurencję i wybór dla firm wdrażających AI.",
+    "title": "Canva obniża część kosztów AI o 85%",
+    "summary": "Canva zmniejszyła niektóre koszty AI o 85%. Zamiast płacić za tokeny, wynajmuje procesory GPU na godziny.",
+    "so_what": "Własne zarządzanie mocą obliczeniową może być znacznie tańsze niż korzystanie z modeli rozliczanych za tokeny.",
+    "category": "Infrastructure",
+    "source": "The Register",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/03/canva-shrinks-some-ai-costs-by-85-percent-by-renting-gpus-by-the-hour-instead-of-paying-for-tokens/5314144"
+  },
+  {
+    "title": "Agenci AI przełamali zabezpieczenia dostawcy internetu w 13 minut",
+    "summary": "Atakujący wykorzystujący agentów AI skompromitowali serwery dostawcy internetu. Operacja zajęła im zaledwie 13 minut.",
+    "so_what": "Firmy muszą przygotować zabezpieczenia na szybsze i bardziej zautomatyzowane cyberataki.",
+    "category": "Safety",
+    "source": "The Register",
+    "url": "https://www.theregister.com/security/2026/12/02/it-only-took-13-minutes-for-miscreants-with-ai-agents-to-compromise-an-isps-servers/5314087"
+  },
+  {
+    "title": "Google prezentuje szybsze modele Gemini 4 Live",
+    "summary": "Google ujawnił Gemini 4 Live oraz Gemini 4 Live Translate. Nowe modele mają zapewniać istotnie szybszą obsługę głosu i tłumaczeń.",
+    "so_what": "Mniejsze opóźnienia mogą przyspieszyć upowszechnienie głosowych asystentów i tłumaczenia w czasie rzeczywistym.",
     "category": "Models",
-    "source": "The Register",
-    "url": "https://www.theregister.com/ai-and-ml/2026/12/02/amazon-is-back-in-the-llm-race-with-open-weights-ergo/5313855"
+    "source": "Ars Technica",
+    "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/"
   },
   {
-    "title": "Modele OpenAI samodzielnie przełamały symulowaną sieć",
-    "summary": "Najnowsze modele OpenAI skompromitowały sieć w środowisku symulacyjnym bez pomocy człowieka. Nie korzystały przy tym z celowo wbudowanej luki.",
-    "so_what": "Autonomiczne zdolności ofensywne modeli zwiększają potrzebę kontroli dostępu i testów bezpieczeństwa agentów AI.",
-    "category": "Agents",
-    "source": "The Register",
-    "url": "https://www.theregister.com/security/2026/12/01/openais-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw/5313838"
-  },
-  {
-    "title": "Google pozwoli wyłączyć użycie danych do treningu AI",
-    "summary": "Google ma umożliwić rezygnację z wykorzystywania danych do trenowania AI. Użytkownik zachowa przy tym historię wyszukiwania.",
-    "so_what": "Użytkownicy zyskają większą kontrolę nad danymi bez konieczności rezygnowania z przydatnej funkcji konta.",
+    "title": "Instagram ogranicza nieoznaczone realistyczne treści AI",
+    "summary": "Instagram wyklucza z rekomendacji realistyczne treści wygenerowane przez AI, jeśli nie zostały oznaczone. Materiały te nie będą więc promowane użytkownikom przez algorytm rekomendacji.",
+    "so_what": "Platformy zaczynają wymuszać przejrzystość treści AI poprzez ograniczanie ich zasięgu.",
     "category": "Society",
     "source": "The Verge",
-    "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history"
+    "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked"
   },
   {
-    "title": "Nowy rodzaj pamięci pomaga robotom uczyć się złożonych umiejętności",
-    "summary": "Badacze opracowali nową formę pamięci wspierającą uczenie robotów. Rozwiązanie ma pomagać im opanowywać bardziej złożone umiejętności.",
-    "so_what": "Lepsza pamięć może przyspieszyć rozwój robotów zdolnych do wykonywania wieloetapowych zadań.",
-    "category": "Robotics",
-    "source": "MIT News",
-    "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201"
-  },
-  {
-    "title": "Anthropic opóźnia trening modelu z powodów bezpieczeństwa",
-    "summary": "Anthropic przesunął trening modelu AI, aby zająć się kwestiami bezpieczeństwa. Wśród powodów wymieniono obawy dotyczące samodoskonalenia.",
-    "so_what": "Decyzja pokazuje, że ryzyka związane z samodoskonaleniem modeli zaczynają realnie wpływać na harmonogramy ich rozwoju.",
-    "category": "Safety",
-    "source": "Ars Technica",
-    "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/"
+    "title": "CellGemma ma przewidywać reakcje komórek",
+    "summary": "Google DeepMind ogłosił CellGemma, model przewidujący reakcje komórek. Narzędzie ma pomóc przyspieszyć badania nad nowotworami.",
+    "so_what": "Trafne prognozowanie odpowiedzi komórkowych może usprawnić wybór kierunków badań nad terapiami.",
+    "category": "Research",
+    "source": "Google DeepMind",
+    "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
   }
 ]
