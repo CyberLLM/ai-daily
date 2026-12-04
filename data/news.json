@@ -1,218 +1,234 @@
 [
   {
+    "source": "Hacker News",
+    "kind": "community",
+    "org": "Hacker News",
+    "title": "I quit big tech to build with AI",
+    "url": "https://drawsolve.com/blog/building-with-ai",
+    "date": "2026-12-04T00:55:48+00:00"
+  },
+  {
+    "source": "TechCrunch",
+    "kind": "press",
+    "org": "TechCrunch",
+    "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+    "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+    "date": "2026-12-04T00:35:52+00:00"
+  },
+  {
+    "source": "The Register",
+    "kind": "press",
+    "org": "The Register",
+    "title": "Australian university and ad agency create a font AI can’t read",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/04/australian-university-and-ad-agency-create-a-font-ai-cant-read/5314475",
+    "date": "2026-12-04T00:15:44+00:00"
+  },
+  {
+    "source": "TechCrunch",
+    "kind": "press",
+    "org": "TechCrunch",
+    "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+    "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+    "date": "2026-12-04T00:14:12+00:00"
+  },
+  {
+    "source": "Hugging Face",
+    "kind": "vendor",
+    "org": "Hugging Face",
+    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+    "url": "https://huggingface.co/blog/qwen4",
+    "date": "2026-12-04T00:00:00+00:00"
+  },
+  {
+    "source": "NVIDIA",
+    "kind": "vendor",
+    "org": "NVIDIA",
+    "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+    "date": "2026-12-03T23:53:06+00:00"
+  },
+  {
+    "source": "The Verge",
+    "kind": "press",
+    "org": "The Verge",
+    "title": "Silicon Valley, is this your king?",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+    "date": "2026-12-03T23:15:00+00:00"
+  },
+  {
+    "source": "The Verge",
+    "kind": "press",
+    "org": "The Verge",
+    "title": "Rumors of the encryption AI apocalypse keep coming",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+    "date": "2026-12-03T22:59:14+00:00"
+  },
+  {
+    "source": "TechCrunch",
+    "kind": "press",
+    "org": "TechCrunch",
+    "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+    "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+    "date": "2026-12-03T22:22:38+00:00"
+  },
+  {
+    "source": "Wired",
+    "kind": "press",
+    "org": "Wired",
+    "title": "Jensen Huang’s Story Keeps Changing",
+    "url": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
+    "date": "2026-12-03T22:13:08+00:00"
+  },
+  {
+    "source": "MIT News",
+    "kind": "research",
+    "org": "MIT News",
+    "title": "Could AI be used to predict pregnancy complications?",
+    "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
+    "date": "2026-12-03T22:00:00+00:00"
+  },
+  {
+    "source": "The Register",
+    "kind": "press",
+    "org": "The Register",
+    "title": "Block exec vetted tech fellows by giving them a bunch of AI tokens and telling them to go to town",
+    "url": "https://www.theregister.com/devops/2026/12/03/block-exec-vetted-tech-fellows-by-giving-them-a-bunch-of-ai-tokens-and-telling-them-to-go-to-town/5314426",
+    "date": "2026-12-03T21:55:37+00:00"
+  },
+  {
+    "source": "Ars Technica",
+    "kind": "press",
+    "org": "Ars Technica",
+    "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+    "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+    "date": "2026-12-03T21:38:30+00:00"
+  },
+  {
+    "source": "MIT News",
+    "kind": "research",
+    "org": "MIT News",
+    "title": "Seeing the future with enterprise AI",
+    "url": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203",
+    "date": "2026-12-03T21:35:00+00:00"
+  },
+  {
+    "source": "Hacker News",
+    "kind": "community",
+    "org": "Hacker News",
+    "title": "Redmond WA Police secretly implemented AI mass surveillance",
+    "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
+    "date": "2026-12-03T20:58:47+00:00"
+  },
+  {
+    "source": "The Verge",
+    "kind": "press",
+    "org": "The Verge",
+    "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+    "date": "2026-12-03T20:22:46+00:00"
+  },
+  {
+    "source": "Simon Willison",
+    "kind": "analysis",
+    "org": "Simon Willison",
+    "title": "datasette-graphql 3.1a0",
+    "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
+    "date": "2026-12-03T19:04:57+00:00"
+  },
+  {
+    "source": "Ars Technica",
+    "kind": "press",
+    "org": "Ars Technica",
+    "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
+    "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
+    "date": "2026-12-03T18:39:06+00:00"
+  },
+  {
+    "source": "Google AI",
+    "kind": "vendor",
+    "org": "Google",
+    "title": "Introducing mid-conversation instructions in the Gemini API",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+    "date": "2026-12-03T18:00:00+00:00"
+  },
+  {
+    "source": "Hacker News",
+    "kind": "community",
+    "org": "Hacker News",
+    "title": "Goldman Sachs is seeing the first signs of AI taking American jobs",
+    "url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
+    "date": "2026-12-03T17:59:50+00:00"
+  },
+  {
+    "source": "Google Research",
+    "kind": "research",
+    "org": "Google",
+    "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+    "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+    "date": "2026-12-03T17:11:00+00:00"
+  },
+  {
+    "source": "Google AI",
+    "kind": "vendor",
+    "org": "Google",
+    "title": "The latest AI news we announced in November 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+    "date": "2026-12-03T17:00:00+00:00"
+  },
+  {
+    "source": "Hugging Face",
+    "kind": "vendor",
+    "org": "Hugging Face",
+    "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+    "url": "https://huggingface.co/blog/allenai/molmo3",
+    "date": "2026-12-03T15:55:32+00:00"
+  },
+  {
+    "source": "Wired",
+    "kind": "press",
+    "org": "Wired",
+    "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
+    "url": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
+    "date": "2026-12-03T14:00:00+00:00"
+  },
+  {
+    "source": "MIT Technology Review",
+    "kind": "press",
+    "org": "MIT Technology Review",
+    "title": "Rethinking governance for AI at scale",
+    "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+    "date": "2026-12-03T14:00:00+00:00"
+  },
+  {
+    "source": "MIT Technology Review",
+    "kind": "press",
+    "org": "MIT Technology Review",
+    "title": "Building for two complementary modes of AI work",
+    "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+    "date": "2026-12-03T14:00:00+00:00"
+  },
+  {
+    "source": "OpenAI",
+    "kind": "vendor",
+    "org": "OpenAI",
+    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+    "url": "https://openai.com/business/customer-stories/intuit",
+    "date": "2026-12-03T14:00:00+00:00"
+  },
+  {
+    "source": "Hacker News",
+    "kind": "community",
+    "org": "Hacker News",
+    "title": "A fictional, and simplified, account of an AI-enabled attack",
+    "url": "https://ai-killchain.airwars.org",
+    "date": "2026-12-03T08:18:38+00:00"
+  },
+  {
     "source": "Simon Willison",
     "kind": "analysis",
     "org": "Simon Willison",
     "title": "Quoting Matthew Prince",
     "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
     "date": "2026-12-03T05:06:41+00:00"
-  },
-  {
-    "source": "Hugging Face",
-    "kind": "vendor",
-    "org": "Hugging Face",
-    "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-    "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-    "date": "2026-12-03T05:01:31+00:00"
-  },
-  {
-    "source": "TechCrunch",
-    "kind": "press",
-    "org": "TechCrunch",
-    "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-    "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-    "date": "2026-12-03T02:10:36+00:00"
-  },
-  {
-    "source": "The Register",
-    "kind": "press",
-    "org": "The Register",
-    "title": "Canva shrinks some AI costs by 85 percent by renting GPUs by the hour instead of paying for tokens",
-    "url": "https://www.theregister.com/ai-and-ml/2026/12/03/canva-shrinks-some-ai-costs-by-85-percent-by-renting-gpus-by-the-hour-instead-of-paying-for-tokens/5314144",
-    "date": "2026-12-03T00:35:26+00:00"
-  },
-  {
-    "source": "Wired",
-    "kind": "press",
-    "org": "Wired",
-    "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
-    "url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
-    "date": "2026-12-03T00:00:00+00:00"
-  },
-  {
-    "source": "NVIDIA",
-    "kind": "vendor",
-    "org": "NVIDIA",
-    "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
-    "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
-    "date": "2026-12-02T21:58:18+00:00"
-  },
-  {
-    "source": "The Register",
-    "kind": "press",
-    "org": "The Register",
-    "title": "It only took 13 minutes for miscreants with AI agents to compromise an ISP's servers",
-    "url": "https://www.theregister.com/security/2026/12/02/it-only-took-13-minutes-for-miscreants-with-ai-agents-to-compromise-an-isps-servers/5314087",
-    "date": "2026-12-02T21:28:00+00:00"
-  },
-  {
-    "source": "Hacker News",
-    "kind": "community",
-    "org": "Hacker News",
-    "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-    "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-    "date": "2026-12-02T21:26:00+00:00"
-  },
-  {
-    "source": "TechCrunch",
-    "kind": "press",
-    "org": "TechCrunch",
-    "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-    "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-    "date": "2026-12-02T20:46:53+00:00"
-  },
-  {
-    "source": "Hacker News",
-    "kind": "community",
-    "org": "Hacker News",
-    "title": "Anthropic and OpenAI should release their secret internal models",
-    "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-    "date": "2026-12-02T20:28:54+00:00"
-  },
-  {
-    "source": "Simon Willison",
-    "kind": "analysis",
-    "org": "Simon Willison",
-    "title": "datasette 1.0a47",
-    "url": "https://simonwillison.net/2026/Dec/2/datasette/",
-    "date": "2026-12-02T20:09:05+00:00"
-  },
-  {
-    "source": "OpenAI",
-    "kind": "vendor",
-    "org": "OpenAI",
-    "title": "The demand for frontier intelligence",
-    "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-    "date": "2026-12-02T20:00:00+00:00"
-  },
-  {
-    "source": "OpenAI",
-    "kind": "vendor",
-    "org": "OpenAI",
-    "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-    "url": "https://openai.com/business/customer-stories/leave-a-nest",
-    "date": "2026-12-02T20:00:00+00:00"
-  },
-  {
-    "source": "Wired",
-    "kind": "press",
-    "org": "Wired",
-    "title": "Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)",
-    "url": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
-    "date": "2026-12-02T19:38:13+00:00"
-  },
-  {
-    "source": "TechCrunch",
-    "kind": "press",
-    "org": "TechCrunch",
-    "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-    "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-    "date": "2026-12-02T19:29:16+00:00"
-  },
-  {
-    "source": "Ars Technica",
-    "kind": "press",
-    "org": "Ars Technica",
-    "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
-    "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
-    "date": "2026-12-02T19:21:36+00:00"
-  },
-  {
-    "source": "The Verge",
-    "kind": "press",
-    "org": "The Verge",
-    "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-    "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-    "date": "2026-12-02T19:01:43+00:00"
-  },
-  {
-    "source": "Hacker News",
-    "kind": "community",
-    "org": "Hacker News",
-    "title": "AI adoption is an org design problem",
-    "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
-    "date": "2026-12-02T18:22:32+00:00"
-  },
-  {
-    "source": "Hacker News",
-    "kind": "community",
-    "org": "Hacker News",
-    "title": "AI 'prepping' for the medium term",
-    "url": "https://anil.recoil.org/notes/ai-prepping",
-    "date": "2026-12-02T16:04:33+00:00"
-  },
-  {
-    "source": "The Verge",
-    "kind": "press",
-    "org": "The Verge",
-    "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
-    "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
-    "date": "2026-12-02T16:00:00+00:00"
-  },
-  {
-    "source": "Hugging Face",
-    "kind": "vendor",
-    "org": "Hugging Face",
-    "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-    "url": "https://huggingface.co/blog/allenai/molmoweb2",
-    "date": "2026-12-02T15:59:23+00:00"
-  },
-  {
-    "source": "The Verge",
-    "kind": "press",
-    "org": "The Verge",
-    "title": "OpenAI just dropped the cost of Dots by $80 a month",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
-    "date": "2026-12-02T14:30:00+00:00"
-  },
-  {
-    "source": "MIT News",
-    "kind": "research",
-    "org": "MIT News",
-    "title": "Children, AI, and chatbots",
-    "url": "https://news.mit.edu/2026/children-ai-and-chatbots-1201",
-    "date": "2026-12-01T22:00:00+00:00"
-  },
-  {
-    "source": "Ars Technica",
-    "kind": "press",
-    "org": "Ars Technica",
-    "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
-    "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
-    "date": "2026-12-01T19:17:08+00:00"
-  },
-  {
-    "source": "Google DeepMind",
-    "kind": "vendor",
-    "org": "Google",
-    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-    "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-    "date": "2026-12-01T17:01:46+00:00"
-  },
-  {
-    "source": "MIT Technology Review",
-    "kind": "press",
-    "org": "MIT Technology Review",
-    "title": "Building the next cognitive network",
-    "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
-    "date": "2026-12-01T15:00:00+00:00"
-  },
-  {
-    "source": "MIT Technology Review",
-    "kind": "press",
-    "org": "MIT Technology Review",
-    "title": "Securing the enterprise with AI detection and response",
-    "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-    "date": "2026-12-01T13:00:00+00:00"
   }
 ]

@@ -1,35 +1,5 @@
 [
   {
-    "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
-    "title": "Nvidii grozi obniżenie ratingu kredytowego",
-    "category": "Business",
-    "published_on": "2026-11-26"
-  },
-  {
-    "url": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers",
-    "title": "FCC zatwierdza kosmiczne centra danych SpaceX",
-    "category": "Infrastructure",
-    "published_on": "2026-11-26"
-  },
-  {
-    "url": "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/",
-    "title": "Weryfikowalne rozumowanie społeczne dla LLM",
-    "category": "Research",
-    "published_on": "2026-11-26"
-  },
-  {
-    "url": "https://restofworld.org/2026/ai-companion-apps-africa-character-ai/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-    "title": "Aplikacje AI zmieniają intymność młodych Afrykanów",
-    "category": "Society",
-    "published_on": "2026-11-26"
-  },
-  {
-    "url": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
-    "title": "AI obciąża system dostępu do dokumentów publicznych",
-    "category": "Regulation",
-    "published_on": "2026-11-26"
-  },
-  {
     "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
     "title": "Nvidia wstrzymuje dostawy układów do Azji Południowo-Wschodniej",
     "category": "Infrastructure",
@@ -238,5 +208,35 @@
     "title": "CellGemma ma przewidywać reakcje komórek",
     "category": "Research",
     "published_on": "2026-12-03"
+  },
+  {
+    "url": "https://huggingface.co/blog/qwen4",
+    "title": "Qwen 4 stawia na AI działającą lokalnie",
+    "category": "Models",
+    "published_on": "2026-12-04"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+    "title": "Senator Warren oskarża Jensena Huanga o kłamstwo",
+    "category": "Regulation",
+    "published_on": "2026-12-04"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+    "title": "Startupy vibe codingu sięgają po reklamy",
+    "category": "Business",
+    "published_on": "2026-12-04"
+  },
+  {
+    "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+    "title": "Amazon zaostrza zasady dla zabawek AI",
+    "category": "Safety",
+    "published_on": "2026-12-04"
+  },
+  {
+    "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+    "title": "MedGemma 2 dla twórców medycznej AI",
+    "category": "Research",
+    "published_on": "2026-12-04"
   }
 ]

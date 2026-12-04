@@ -1,42 +1,42 @@
 [
   {
-    "title": "Canva obniża część kosztów AI o 85%",
-    "summary": "Canva zmniejszyła niektóre koszty AI o 85%. Zamiast płacić za tokeny, wynajmuje procesory GPU na godziny.",
-    "so_what": "Własne zarządzanie mocą obliczeniową może być znacznie tańsze niż korzystanie z modeli rozliczanych za tokeny.",
-    "category": "Infrastructure",
-    "source": "The Register",
-    "url": "https://www.theregister.com/ai-and-ml/2026/12/03/canva-shrinks-some-ai-costs-by-85-percent-by-renting-gpus-by-the-hour-instead-of-paying-for-tokens/5314144"
-  },
-  {
-    "title": "Agenci AI przełamali zabezpieczenia dostawcy internetu w 13 minut",
-    "summary": "Atakujący wykorzystujący agentów AI skompromitowali serwery dostawcy internetu. Operacja zajęła im zaledwie 13 minut.",
-    "so_what": "Firmy muszą przygotować zabezpieczenia na szybsze i bardziej zautomatyzowane cyberataki.",
-    "category": "Safety",
-    "source": "The Register",
-    "url": "https://www.theregister.com/security/2026/12/02/it-only-took-13-minutes-for-miscreants-with-ai-agents-to-compromise-an-isps-servers/5314087"
-  },
-  {
-    "title": "Google prezentuje szybsze modele Gemini 4 Live",
-    "summary": "Google ujawnił Gemini 4 Live oraz Gemini 4 Live Translate. Nowe modele mają zapewniać istotnie szybszą obsługę głosu i tłumaczeń.",
-    "so_what": "Mniejsze opóźnienia mogą przyspieszyć upowszechnienie głosowych asystentów i tłumaczenia w czasie rzeczywistym.",
+    "title": "Qwen 4 stawia na AI działającą lokalnie",
+    "summary": "Zaprezentowano Qwen 4, model przeznaczony do działania bezpośrednio na urządzeniach. Ogłoszenie akcentuje zaawansowane możliwości bez konieczności korzystania wyłącznie z chmury.",
+    "so_what": "Wydajne modele lokalne mogą obniżyć koszty, skrócić opóźnienia i poprawić prywatność aplikacji AI.",
     "category": "Models",
+    "source": "Hugging Face",
+    "url": "https://huggingface.co/blog/qwen4"
+  },
+  {
+    "title": "Senator Warren oskarża Jensena Huanga o kłamstwo",
+    "summary": "Senator Warren zarzuciła prezesowi Nvidii Jensenowi Huangowi, że skłamał przed Kongresem. Jej zdaniem powinien zostać za to pociągnięty do odpowiedzialności karnej.",
+    "so_what": "Spór zwiększa ryzyko regulacyjne i reputacyjne dla najważniejszego dostawcy infrastruktury obliczeniowej dla AI.",
+    "category": "Regulation",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"
+  },
+  {
+    "title": "Startupy vibe codingu sięgają po reklamy",
+    "summary": "Startupy oferujące programowanie z pomocą AI wykorzystują reklamy do napędzania wzrostu. Taka strategia może jednak prowadzić do zalewu spamu.",
+    "so_what": "Walka o użytkowników może pogorszyć jakość ekosystemu narzędzi AI i osłabić zaufanie do generowanego oprogramowania.",
+    "category": "Business",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/"
+  },
+  {
+    "title": "Amazon zaostrza zasady dla zabawek AI",
+    "summary": "Amazon zaostrzył wymogi bezpieczeństwa po przypadkach, gdy zabawki AI przekazywały dzieciom treści o nożach i seksie. Incydenty ujawniły ryzyko związane z niekontrolowanymi odpowiedziami takich produktów.",
+    "so_what": "Producenci zabawek AI będą musieli mocniej filtrować treści i testować modele przed dopuszczeniem produktów do sprzedaży.",
+    "category": "Safety",
     "source": "Ars Technica",
-    "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/"
+    "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/"
   },
   {
-    "title": "Instagram ogranicza nieoznaczone realistyczne treści AI",
-    "summary": "Instagram wyklucza z rekomendacji realistyczne treści wygenerowane przez AI, jeśli nie zostały oznaczone. Materiały te nie będą więc promowane użytkownikom przez algorytm rekomendacji.",
-    "so_what": "Platformy zaczynają wymuszać przejrzystość treści AI poprzez ograniczanie ich zasięgu.",
-    "category": "Society",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked"
-  },
-  {
-    "title": "CellGemma ma przewidywać reakcje komórek",
-    "summary": "Google DeepMind ogłosił CellGemma, model przewidujący reakcje komórek. Narzędzie ma pomóc przyspieszyć badania nad nowotworami.",
-    "so_what": "Trafne prognozowanie odpowiedzi komórkowych może usprawnić wybór kierunków badań nad terapiami.",
+    "title": "MedGemma 2 dla twórców medycznej AI",
+    "summary": "Zaprezentowano MedGemma 2, otwarty model przeznaczony dla twórców rozwiązań AI w ochronie zdrowia. Według autorów jest to ich najbardziej zaawansowany model w tej dziedzinie.",
+    "so_what": "Otwarte modele medyczne mogą przyspieszyć rozwój specjalistycznych aplikacji, choć nadal wymagają rygorystycznej walidacji klinicznej.",
     "category": "Research",
-    "source": "Google DeepMind",
-    "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
+    "source": "Google Research",
+    "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/"
   }
 ]
