@@ -1,35 +1,5 @@
 [
   {
-    "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-    "title": "Nvidia wstrzymuje dostawy układów do Azji Południowo-Wschodniej",
-    "category": "Infrastructure",
-    "published_on": "2026-11-27"
-  },
-  {
-    "url": "https://www.theregister.com/security/2026/11/26/microsoft-hackers-in-china-n-korea-using-artex-ai-tool-to-break-into-global-tech-systems/5312433",
-    "title": "Hakerzy używają narzędzia AI ARTEX do włamań",
-    "category": "Safety",
-    "published_on": "2026-11-27"
-  },
-  {
-    "url": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
-    "title": "Prokuratorzy chcą zablokować sprzedaż rozmów z Character.AI",
-    "category": "Regulation",
-    "published_on": "2026-11-27"
-  },
-  {
-    "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
-    "title": "Google kieruje agentów AI do własnych serwerów MCP",
-    "category": "Agents",
-    "published_on": "2026-11-27"
-  },
-  {
-    "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-    "title": "Nemotron 3.5 Parse z otwartymi danymi i szybszym wnioskowaniem",
-    "category": "Models",
-    "published_on": "2026-11-27"
-  },
-  {
     "url": "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/",
     "title": "Układ fotoniczny uruchamia modele AI",
     "category": "Infrastructure",
@@ -238,5 +208,35 @@
     "title": "MedGemma 2 dla twórców medycznej AI",
     "category": "Research",
     "published_on": "2026-12-04"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+    "title": "Przychody OpenAI zbliżają się do 50 mld dolarów",
+    "category": "Business",
+    "published_on": "2026-12-05"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+    "title": "TSMC dokłada 100 mld dolarów do fabryki w Arizonie",
+    "category": "Infrastructure",
+    "published_on": "2026-12-05"
+  },
+  {
+    "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+    "title": "Modele rozumujące trenowane bez opisanych toków rozumowania",
+    "category": "Models",
+    "published_on": "2026-12-05"
+  },
+  {
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/04/researchers-try-and-pin-down-exactly-how-fickle-ai-is-with-its-changing-answers/5314777",
+    "title": "Badacze mierzą zmienność odpowiedzi AI",
+    "category": "Research",
+    "published_on": "2026-12-05"
+  },
+  {
+    "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+    "title": "Systemy DoorDash zaatakowane z użyciem narzędzi AI",
+    "category": "Safety",
+    "published_on": "2026-12-05"
   }
 ]

@@ -3,40 +3,184 @@
     "source": "Hacker News",
     "kind": "community",
     "org": "Hacker News",
-    "title": "I quit big tech to build with AI",
-    "url": "https://drawsolve.com/blog/building-with-ai",
-    "date": "2026-12-04T00:55:48+00:00"
+    "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+    "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+    "date": "2026-12-05T01:56:13+00:00"
   },
   {
     "source": "TechCrunch",
     "kind": "press",
     "org": "TechCrunch",
-    "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-    "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-    "date": "2026-12-04T00:35:52+00:00"
+    "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+    "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+    "date": "2026-12-05T01:29:08+00:00"
+  },
+  {
+    "source": "Hacker News",
+    "kind": "community",
+    "org": "Hacker News",
+    "title": "My OpenAI Dot made a discovery without me asking",
+    "url": "https://echo.ls/dots-cwc/",
+    "date": "2026-12-05T00:32:42+00:00"
+  },
+  {
+    "source": "TechCrunch",
+    "kind": "press",
+    "org": "TechCrunch",
+    "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+    "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+    "date": "2026-12-05T00:14:47+00:00"
+  },
+  {
+    "source": "Simon Willison",
+    "kind": "analysis",
+    "org": "Simon Willison",
+    "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+    "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
+    "date": "2026-12-04T23:54:46+00:00"
+  },
+  {
+    "source": "Simon Willison",
+    "kind": "analysis",
+    "org": "Simon Willison",
+    "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+    "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+    "date": "2026-12-04T23:34:10+00:00"
+  },
+  {
+    "source": "TechCrunch",
+    "kind": "press",
+    "org": "TechCrunch",
+    "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+    "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+    "date": "2026-12-04T22:07:35+00:00"
+  },
+  {
+    "source": "Hacker News",
+    "kind": "community",
+    "org": "Hacker News",
+    "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+    "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+    "date": "2026-12-04T22:01:24+00:00"
   },
   {
     "source": "The Register",
     "kind": "press",
     "org": "The Register",
-    "title": "Australian university and ad agency create a font AI can’t read",
-    "url": "https://www.theregister.com/ai-and-ml/2026/12/04/australian-university-and-ad-agency-create-a-font-ai-cant-read/5314475",
-    "date": "2026-12-04T00:15:44+00:00"
+    "title": "Researchers try and pin down exactly how fickle AI is with its changing answers",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/04/researchers-try-and-pin-down-exactly-how-fickle-ai-is-with-its-changing-answers/5314777",
+    "date": "2026-12-04T20:46:21+00:00"
   },
   {
-    "source": "TechCrunch",
+    "source": "Ars Technica",
     "kind": "press",
-    "org": "TechCrunch",
-    "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-    "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-    "date": "2026-12-04T00:14:12+00:00"
+    "org": "Ars Technica",
+    "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+    "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+    "date": "2026-12-04T20:37:49+00:00"
+  },
+  {
+    "source": "Ars Technica",
+    "kind": "press",
+    "org": "Ars Technica",
+    "title": "Ars Live: How to make sure AI benefits society",
+    "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+    "date": "2026-12-04T19:48:39+00:00"
+  },
+  {
+    "source": "Hacker News",
+    "kind": "community",
+    "org": "Hacker News",
+    "title": "C64 3D first person game written in assembly by an LLM",
+    "url": "https://github.com/needlestack/lest-c64",
+    "date": "2026-12-04T19:33:25+00:00"
+  },
+  {
+    "source": "The Verge",
+    "kind": "press",
+    "org": "The Verge",
+    "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+    "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+    "date": "2026-12-04T18:45:03+00:00"
+  },
+  {
+    "source": "The Register",
+    "kind": "press",
+    "org": "The Register",
+    "title": "Latest brain-reading LLM can see into your mind's eye with startling accuracy",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/04/latest-brain-reading-llm-can-see-into-your-minds-eye-with-startling-accuracy/5314721",
+    "date": "2026-12-04T18:03:45+00:00"
+  },
+  {
+    "source": "Google Research",
+    "kind": "research",
+    "org": "Google",
+    "title": "Commitment tuning: Training reasoning models without annotated rationales",
+    "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+    "date": "2026-12-04T16:05:12+00:00"
+  },
+  {
+    "source": "OpenAI",
+    "kind": "vendor",
+    "org": "OpenAI",
+    "title": "Expanding AI access for California’s public servants",
+    "url": "https://openai.com/index/expanding-ai-access-california-government",
+    "date": "2026-12-04T16:00:00+00:00"
   },
   {
     "source": "Hugging Face",
     "kind": "vendor",
     "org": "Hugging Face",
-    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-    "url": "https://huggingface.co/blog/qwen4",
+    "title": "Ash: a leading Physical AI model built for the edge",
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+    "date": "2026-12-04T15:30:06+00:00"
+  },
+  {
+    "source": "The Verge",
+    "kind": "press",
+    "org": "The Verge",
+    "title": "DoorDash systems were hacked using ‘automated AI tools’",
+    "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+    "date": "2026-12-04T13:57:34+00:00"
+  },
+  {
+    "source": "The Verge",
+    "kind": "press",
+    "org": "The Verge",
+    "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+    "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+    "date": "2026-12-04T12:00:00+00:00"
+  },
+  {
+    "source": "Wired",
+    "kind": "press",
+    "org": "Wired",
+    "title": "AI Kids Toys Are Close to Extinction This Christmas",
+    "url": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
+    "date": "2026-12-04T11:00:00+00:00"
+  },
+  {
+    "source": "Rest of World",
+    "kind": "press",
+    "org": "Rest of World",
+    "title": "If Character.AI is sold, who protects the private chats of its global users?",
+    "url": "https://restofworld.org/2026/character-ai-bankruptcy-auction-user-data-privacy/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+    "date": "2026-12-04T11:00:00+00:00"
+  },
+  {
+    "source": "Wired",
+    "kind": "press",
+    "org": "Wired",
+    "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
+    "url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
+    "date": "2026-12-04T10:30:00+00:00"
+  },
+  {
+    "source": "OpenAI",
+    "kind": "vendor",
+    "org": "OpenAI",
+    "title": "Sierra completes 3 months of work in 2 days with Codex",
+    "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
     "date": "2026-12-04T00:00:00+00:00"
   },
   {
@@ -48,38 +192,6 @@
     "date": "2026-12-03T23:53:06+00:00"
   },
   {
-    "source": "The Verge",
-    "kind": "press",
-    "org": "The Verge",
-    "title": "Silicon Valley, is this your king?",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
-    "date": "2026-12-03T23:15:00+00:00"
-  },
-  {
-    "source": "The Verge",
-    "kind": "press",
-    "org": "The Verge",
-    "title": "Rumors of the encryption AI apocalypse keep coming",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
-    "date": "2026-12-03T22:59:14+00:00"
-  },
-  {
-    "source": "TechCrunch",
-    "kind": "press",
-    "org": "TechCrunch",
-    "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-    "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
-    "date": "2026-12-03T22:22:38+00:00"
-  },
-  {
-    "source": "Wired",
-    "kind": "press",
-    "org": "Wired",
-    "title": "Jensen Huang’s Story Keeps Changing",
-    "url": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
-    "date": "2026-12-03T22:13:08+00:00"
-  },
-  {
     "source": "MIT News",
     "kind": "research",
     "org": "MIT News",
@@ -88,52 +200,12 @@
     "date": "2026-12-03T22:00:00+00:00"
   },
   {
-    "source": "The Register",
-    "kind": "press",
-    "org": "The Register",
-    "title": "Block exec vetted tech fellows by giving them a bunch of AI tokens and telling them to go to town",
-    "url": "https://www.theregister.com/devops/2026/12/03/block-exec-vetted-tech-fellows-by-giving-them-a-bunch-of-ai-tokens-and-telling-them-to-go-to-town/5314426",
-    "date": "2026-12-03T21:55:37+00:00"
-  },
-  {
-    "source": "Ars Technica",
-    "kind": "press",
-    "org": "Ars Technica",
-    "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
-    "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
-    "date": "2026-12-03T21:38:30+00:00"
-  },
-  {
     "source": "MIT News",
     "kind": "research",
     "org": "MIT News",
     "title": "Seeing the future with enterprise AI",
     "url": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203",
     "date": "2026-12-03T21:35:00+00:00"
-  },
-  {
-    "source": "Hacker News",
-    "kind": "community",
-    "org": "Hacker News",
-    "title": "Redmond WA Police secretly implemented AI mass surveillance",
-    "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
-    "date": "2026-12-03T20:58:47+00:00"
-  },
-  {
-    "source": "The Verge",
-    "kind": "press",
-    "org": "The Verge",
-    "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-    "date": "2026-12-03T20:22:46+00:00"
-  },
-  {
-    "source": "Simon Willison",
-    "kind": "analysis",
-    "org": "Simon Willison",
-    "title": "datasette-graphql 3.1a0",
-    "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
-    "date": "2026-12-03T19:04:57+00:00"
   },
   {
     "source": "Ars Technica",
@@ -152,44 +224,12 @@
     "date": "2026-12-03T18:00:00+00:00"
   },
   {
-    "source": "Hacker News",
-    "kind": "community",
-    "org": "Hacker News",
-    "title": "Goldman Sachs is seeing the first signs of AI taking American jobs",
-    "url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
-    "date": "2026-12-03T17:59:50+00:00"
-  },
-  {
-    "source": "Google Research",
-    "kind": "research",
-    "org": "Google",
-    "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
-    "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
-    "date": "2026-12-03T17:11:00+00:00"
-  },
-  {
     "source": "Google AI",
     "kind": "vendor",
     "org": "Google",
     "title": "The latest AI news we announced in November 2026",
     "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
     "date": "2026-12-03T17:00:00+00:00"
-  },
-  {
-    "source": "Hugging Face",
-    "kind": "vendor",
-    "org": "Hugging Face",
-    "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-    "url": "https://huggingface.co/blog/allenai/molmo3",
-    "date": "2026-12-03T15:55:32+00:00"
-  },
-  {
-    "source": "Wired",
-    "kind": "press",
-    "org": "Wired",
-    "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
-    "url": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
-    "date": "2026-12-03T14:00:00+00:00"
   },
   {
     "source": "MIT Technology Review",
@@ -206,29 +246,5 @@
     "title": "Building for two complementary modes of AI work",
     "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
     "date": "2026-12-03T14:00:00+00:00"
-  },
-  {
-    "source": "OpenAI",
-    "kind": "vendor",
-    "org": "OpenAI",
-    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-    "url": "https://openai.com/business/customer-stories/intuit",
-    "date": "2026-12-03T14:00:00+00:00"
-  },
-  {
-    "source": "Hacker News",
-    "kind": "community",
-    "org": "Hacker News",
-    "title": "A fictional, and simplified, account of an AI-enabled attack",
-    "url": "https://ai-killchain.airwars.org",
-    "date": "2026-12-03T08:18:38+00:00"
-  },
-  {
-    "source": "Simon Willison",
-    "kind": "analysis",
-    "org": "Simon Willison",
-    "title": "Quoting Matthew Prince",
-    "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
-    "date": "2026-12-03T05:06:41+00:00"
   }
 ]

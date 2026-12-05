@@ -1,42 +1,42 @@
 [
   {
-    "title": "Qwen 4 stawia na AI działającą lokalnie",
-    "summary": "Zaprezentowano Qwen 4, model przeznaczony do działania bezpośrednio na urządzeniach. Ogłoszenie akcentuje zaawansowane możliwości bez konieczności korzystania wyłącznie z chmury.",
-    "so_what": "Wydajne modele lokalne mogą obniżyć koszty, skrócić opóźnienia i poprawić prywatność aplikacji AI.",
-    "category": "Models",
-    "source": "Hugging Face",
-    "url": "https://huggingface.co/blog/qwen4"
-  },
-  {
-    "title": "Senator Warren oskarża Jensena Huanga o kłamstwo",
-    "summary": "Senator Warren zarzuciła prezesowi Nvidii Jensenowi Huangowi, że skłamał przed Kongresem. Jej zdaniem powinien zostać za to pociągnięty do odpowiedzialności karnej.",
-    "so_what": "Spór zwiększa ryzyko regulacyjne i reputacyjne dla najważniejszego dostawcy infrastruktury obliczeniowej dla AI.",
-    "category": "Regulation",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"
-  },
-  {
-    "title": "Startupy vibe codingu sięgają po reklamy",
-    "summary": "Startupy oferujące programowanie z pomocą AI wykorzystują reklamy do napędzania wzrostu. Taka strategia może jednak prowadzić do zalewu spamu.",
-    "so_what": "Walka o użytkowników może pogorszyć jakość ekosystemu narzędzi AI i osłabić zaufanie do generowanego oprogramowania.",
+    "title": "Przychody OpenAI zbliżają się do 50 mld dolarów",
+    "summary": "Roczne tempo przychodów OpenAI wynosi podobno około 50 mld dolarów. Skala ta pokazuje szybki wzrost komercyjnego rynku generatywnej AI.",
+    "so_what": "OpenAI umacnia pozycję finansową potrzebną do kosztownego rozwoju modeli i infrastruktury.",
     "category": "Business",
     "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/"
+    "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
   },
   {
-    "title": "Amazon zaostrza zasady dla zabawek AI",
-    "summary": "Amazon zaostrzył wymogi bezpieczeństwa po przypadkach, gdy zabawki AI przekazywały dzieciom treści o nożach i seksie. Incydenty ujawniły ryzyko związane z niekontrolowanymi odpowiedziami takich produktów.",
-    "so_what": "Producenci zabawek AI będą musieli mocniej filtrować treści i testować modele przed dopuszczeniem produktów do sprzedaży.",
-    "category": "Safety",
-    "source": "Ars Technica",
-    "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/"
+    "title": "TSMC dokłada 100 mld dolarów do fabryki w Arizonie",
+    "summary": "TSMC zwiększa inwestycję w zakład w Arizonie o 100 mld dolarów. Powodem jest rosnące zapotrzebowanie na układy scalone.",
+    "so_what": "Popyt napędzany przez AI przekłada się na ogromne inwestycje w moce produkcyjne półprzewodników.",
+    "category": "Infrastructure",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
   },
   {
-    "title": "MedGemma 2 dla twórców medycznej AI",
-    "summary": "Zaprezentowano MedGemma 2, otwarty model przeznaczony dla twórców rozwiązań AI w ochronie zdrowia. Według autorów jest to ich najbardziej zaawansowany model w tej dziedzinie.",
-    "so_what": "Otwarte modele medyczne mogą przyspieszyć rozwój specjalistycznych aplikacji, choć nadal wymagają rygorystycznej walidacji klinicznej.",
-    "category": "Research",
+    "title": "Modele rozumujące trenowane bez opisanych toków rozumowania",
+    "summary": "Google Research przedstawiło metodę commitment tuning. Pozwala ona trenować modele rozumujące bez ręcznie opisanych uzasadnień.",
+    "so_what": "Ograniczenie zależności od kosztownych adnotacji może ułatwić skalowanie treningu modeli rozumujących.",
+    "category": "Models",
     "source": "Google Research",
-    "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/"
+    "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/"
+  },
+  {
+    "title": "Badacze mierzą zmienność odpowiedzi AI",
+    "summary": "Badacze próbują dokładnie określić, jak często systemy AI zmieniają odpowiedzi. Analiza dotyczy niestabilności wyników generowanych przez modele.",
+    "so_what": "Lepszy pomiar zmienności jest niezbędny, jeśli AI ma być niezawodnie stosowana w procesach biznesowych i decyzjach wysokiego ryzyka.",
+    "category": "Research",
+    "source": "The Register",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/04/researchers-try-and-pin-down-exactly-how-fickle-ai-is-with-its-changing-answers/5314777"
+  },
+  {
+    "title": "Systemy DoorDash zaatakowane z użyciem narzędzi AI",
+    "summary": "Systemy DoorDash zostały zhakowane przy użyciu zautomatyzowanych narzędzi AI. Incydent pokazuje praktyczne wykorzystanie automatyzacji w cyberatakach.",
+    "so_what": "Firmy muszą przygotować zabezpieczenia na szybsze i bardziej zautomatyzowane ataki wspierane przez AI.",
+    "category": "Safety",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
   }
 ]
