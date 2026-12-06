@@ -1,42 +1,42 @@
 [
   {
-    "title": "Przychody OpenAI zbliżają się do 50 mld dolarów",
-    "summary": "Roczne tempo przychodów OpenAI wynosi podobno około 50 mld dolarów. Skala ta pokazuje szybki wzrost komercyjnego rynku generatywnej AI.",
-    "so_what": "OpenAI umacnia pozycję finansową potrzebną do kosztownego rozwoju modeli i infrastruktury.",
+    "title": "Modele AI wykryły słabości kryptografii",
+    "summary": "OpenAI i Anthropic poinformowały o nowo odkrytych podatnościach kryptograficznych. Firmy oceniają, że nie stanowią one bezpośredniego zagrożenia.",
+    "so_what": "AI może przyspieszyć wykrywanie luk, zmuszając branżę bezpieczeństwa do szybszego wzmacniania zabezpieczeń.",
+    "category": "Safety",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+  },
+  {
+    "title": "YouTube odcina utwory AI od części przychodów",
+    "summary": "YouTube zapowiada wyłączenie utworów stworzonych w całości przez AI z wypłat finansowanych przez subskrypcje. Decyzja uderza w model zarabiania na automatycznie generowanej muzyce.",
+    "so_what": "Platformy zaczynają finansowo rozróżniać treści stworzone przez ludzi i wygenerowane przez AI.",
     "category": "Business",
     "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+    "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
   },
   {
-    "title": "TSMC dokłada 100 mld dolarów do fabryki w Arizonie",
-    "summary": "TSMC zwiększa inwestycję w zakład w Arizonie o 100 mld dolarów. Powodem jest rosnące zapotrzebowanie na układy scalone.",
-    "so_what": "Popyt napędzany przez AI przekłada się na ogromne inwestycje w moce produkcyjne półprzewodników.",
+    "title": "Brytyjscy posłowie badają koszty infrastruktury AI",
+    "summary": "Parlamentarzyści analizują cenę realizacji brytyjskich ambicji infrastrukturalnych w dziedzinie AI. Pod lupę trafia ekonomiczny wymiar krajowych planów.",
+    "so_what": "Dalsze publiczne inwestycje w brytyjską infrastrukturę AI mogą zależeć od wykazania ich opłacalności.",
     "category": "Infrastructure",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+    "source": "The Register",
+    "url": "https://www.theregister.com/on-prem/2026/12/05/mps-probe-the-price-of-britains-ai-infrastructure-ambitions/5314647"
   },
   {
-    "title": "Modele rozumujące trenowane bez opisanych toków rozumowania",
-    "summary": "Google Research przedstawiło metodę commitment tuning. Pozwala ona trenować modele rozumujące bez ręcznie opisanych uzasadnień.",
-    "so_what": "Ograniczenie zależności od kosztownych adnotacji może ułatwić skalowanie treningu modeli rozumujących.",
-    "category": "Models",
-    "source": "Google Research",
-    "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/"
-  },
-  {
-    "title": "Badacze mierzą zmienność odpowiedzi AI",
-    "summary": "Badacze próbują dokładnie określić, jak często systemy AI zmieniają odpowiedzi. Analiza dotyczy niestabilności wyników generowanych przez modele.",
-    "so_what": "Lepszy pomiar zmienności jest niezbędny, jeśli AI ma być niezawodnie stosowana w procesach biznesowych i decyzjach wysokiego ryzyka.",
+    "title": "LLM coraz dokładniej odczytuje wyobrażenia",
+    "summary": "Nowy model analizujący aktywność mózgu ma z dużą dokładnością rozpoznawać treści pojawiające się w wyobraźni. Wynik wskazuje na szybki postęp w łączeniu LLM-ów z odczytem sygnałów mózgowych.",
+    "so_what": "Rozwój takich modeli przybliża nowe interfejsy mózg–komputer, ale zwiększa też znaczenie ochrony prywatności myśli.",
     "category": "Research",
     "source": "The Register",
-    "url": "https://www.theregister.com/ai-and-ml/2026/12/04/researchers-try-and-pin-down-exactly-how-fickle-ai-is-with-its-changing-answers/5314777"
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/04/latest-brain-reading-llm-can-see-into-your-minds-eye-with-startling-accuracy/5314721"
   },
   {
-    "title": "Systemy DoorDash zaatakowane z użyciem narzędzi AI",
-    "summary": "Systemy DoorDash zostały zhakowane przy użyciu zautomatyzowanych narzędzi AI. Incydent pokazuje praktyczne wykorzystanie automatyzacji w cyberatakach.",
-    "so_what": "Firmy muszą przygotować zabezpieczenia na szybsze i bardziej zautomatyzowane ataki wspierane przez AI.",
-    "category": "Safety",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
+    "title": "Sprzedaż Character.AI rodzi pytania o prywatne rozmowy",
+    "summary": "Ewentualna sprzedaż Character.AI wywołuje pytania o ochronę prywatnych czatów użytkowników z całego świata. Niejasne pozostaje, kto odpowiadałby za te dane po zmianie właściciela.",
+    "so_what": "Transakcje dotyczące firm AI mogą przenosić ogromne zbiory intymnych rozmów bez wystarczająco jasnych gwarancji dla użytkowników.",
+    "category": "Society",
+    "source": "Rest of World",
+    "url": "https://restofworld.org/2026/character-ai-bankruptcy-auction-user-data-privacy/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
   }
 ]

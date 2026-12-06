@@ -1,35 +1,5 @@
 [
   {
-    "url": "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/",
-    "title": "Układ fotoniczny uruchamia modele AI",
-    "category": "Infrastructure",
-    "published_on": "2026-11-28"
-  },
-  {
-    "url": "https://www.theregister.com/off-prem/2026/11/27/uk-government-rejects-national-consultation-on-ai-datacenters/5312501",
-    "title": "Brytyjski rząd odrzuca konsultacje o centrach danych AI",
-    "category": "Regulation",
-    "published_on": "2026-11-28"
-  },
-  {
-    "url": "https://www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains/",
-    "title": "Meta nie udostępniła Muse brytyjskiemu nadzorcy",
-    "category": "Safety",
-    "published_on": "2026-11-28"
-  },
-  {
-    "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
-    "title": "Eksmisja po błędnej poradzie asystenta AI",
-    "category": "Society",
-    "published_on": "2026-11-28"
-  },
-  {
-    "url": "https://huggingface.co/blog/video-trainium3",
-    "title": "LTX-2.5 generuje wideo na Trainium3",
-    "category": "Models",
-    "published_on": "2026-11-28"
-  },
-  {
     "url": "https://www.theregister.com/networks/2026/11/27/ai-boom-leaves-network-operators-waiting-up-to-18-months-for-kit/5312366",
     "title": "Boom AI wydłuża dostawy sprzętu sieciowego",
     "category": "Infrastructure",
@@ -238,5 +208,35 @@
     "title": "Systemy DoorDash zaatakowane z użyciem narzędzi AI",
     "category": "Safety",
     "published_on": "2026-12-05"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+    "title": "Modele AI wykryły słabości kryptografii",
+    "category": "Safety",
+    "published_on": "2026-12-06"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+    "title": "YouTube odcina utwory AI od części przychodów",
+    "category": "Business",
+    "published_on": "2026-12-06"
+  },
+  {
+    "url": "https://www.theregister.com/on-prem/2026/12/05/mps-probe-the-price-of-britains-ai-infrastructure-ambitions/5314647",
+    "title": "Brytyjscy posłowie badają koszty infrastruktury AI",
+    "category": "Infrastructure",
+    "published_on": "2026-12-06"
+  },
+  {
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/04/latest-brain-reading-llm-can-see-into-your-minds-eye-with-startling-accuracy/5314721",
+    "title": "LLM coraz dokładniej odczytuje wyobrażenia",
+    "category": "Research",
+    "published_on": "2026-12-06"
+  },
+  {
+    "url": "https://restofworld.org/2026/character-ai-bankruptcy-auction-user-data-privacy/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+    "title": "Sprzedaż Character.AI rodzi pytania o prywatne rozmowy",
+    "category": "Society",
+    "published_on": "2026-12-06"
   }
 ]

@@ -1,75 +1,123 @@
 [
   {
-    "source": "Hacker News",
-    "kind": "community",
-    "org": "Hacker News",
-    "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-    "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-    "date": "2026-12-05T01:56:13+00:00"
-  },
-  {
-    "source": "TechCrunch",
-    "kind": "press",
-    "org": "TechCrunch",
-    "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-    "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-    "date": "2026-12-05T01:29:08+00:00"
-  },
-  {
-    "source": "Hacker News",
-    "kind": "community",
-    "org": "Hacker News",
-    "title": "My OpenAI Dot made a discovery without me asking",
-    "url": "https://echo.ls/dots-cwc/",
-    "date": "2026-12-05T00:32:42+00:00"
-  },
-  {
-    "source": "TechCrunch",
-    "kind": "press",
-    "org": "TechCrunch",
-    "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-    "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-    "date": "2026-12-05T00:14:47+00:00"
+    "source": "Simon Willison",
+    "kind": "analysis",
+    "org": "Simon Willison",
+    "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+    "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+    "date": "2026-12-05T23:57:34+00:00"
   },
   {
     "source": "Simon Willison",
     "kind": "analysis",
     "org": "Simon Willison",
-    "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
-    "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
-    "date": "2026-12-04T23:54:46+00:00"
+    "title": "datasette-llm 0.2a0",
+    "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+    "date": "2026-12-05T23:12:52+00:00"
   },
   {
-    "source": "Simon Willison",
-    "kind": "analysis",
-    "org": "Simon Willison",
-    "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
-    "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
-    "date": "2026-12-04T23:34:10+00:00"
-  },
-  {
-    "source": "TechCrunch",
+    "source": "The Verge",
     "kind": "press",
-    "org": "TechCrunch",
-    "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-    "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-    "date": "2026-12-04T22:07:35+00:00"
+    "org": "The Verge",
+    "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+    "date": "2026-12-05T22:46:47+00:00"
   },
   {
     "source": "Hacker News",
     "kind": "community",
     "org": "Hacker News",
-    "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
-    "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
-    "date": "2026-12-04T22:01:24+00:00"
+    "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+    "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+    "date": "2026-12-05T21:20:56+00:00"
+  },
+  {
+    "source": "Hacker News",
+    "kind": "community",
+    "org": "Hacker News",
+    "title": "Anthropic is not living up to its ideals",
+    "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+    "date": "2026-12-05T20:43:01+00:00"
+  },
+  {
+    "source": "TechCrunch",
+    "kind": "press",
+    "org": "TechCrunch",
+    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+    "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+    "date": "2026-12-05T20:22:40+00:00"
+  },
+  {
+    "source": "The Verge",
+    "kind": "press",
+    "org": "The Verge",
+    "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+    "date": "2026-12-05T19:49:32+00:00"
+  },
+  {
+    "source": "TechCrunch",
+    "kind": "press",
+    "org": "TechCrunch",
+    "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+    "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+    "date": "2026-12-05T18:51:03+00:00"
+  },
+  {
+    "source": "TechCrunch",
+    "kind": "press",
+    "org": "TechCrunch",
+    "title": "Jensen Huang does not recall",
+    "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+    "date": "2026-12-05T16:45:11+00:00"
+  },
+  {
+    "source": "The Verge",
+    "kind": "press",
+    "org": "The Verge",
+    "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+    "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+    "date": "2026-12-05T15:00:00+00:00"
+  },
+  {
+    "source": "Hacker News",
+    "kind": "community",
+    "org": "Hacker News",
+    "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+    "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+    "date": "2026-12-05T14:23:49+00:00"
+  },
+  {
+    "source": "Hacker News",
+    "kind": "community",
+    "org": "Hacker News",
+    "title": "OpenAI mcpfs: MCP Filesystem Tools",
+    "url": "https://github.com/openai/mcpfs",
+    "date": "2026-12-05T13:06:08+00:00"
+  },
+  {
+    "source": "Wired",
+    "kind": "press",
+    "org": "Wired",
+    "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+    "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+    "date": "2026-12-05T13:00:00+00:00"
   },
   {
     "source": "The Register",
     "kind": "press",
     "org": "The Register",
-    "title": "Researchers try and pin down exactly how fickle AI is with its changing answers",
-    "url": "https://www.theregister.com/ai-and-ml/2026/12/04/researchers-try-and-pin-down-exactly-how-fickle-ai-is-with-its-changing-answers/5314777",
-    "date": "2026-12-04T20:46:21+00:00"
+    "title": "MPs probe the price of Britain's AI infrastructure ambitions",
+    "url": "https://www.theregister.com/on-prem/2026/12/05/mps-probe-the-price-of-britains-ai-infrastructure-ambitions/5314647",
+    "date": "2026-12-05T09:24:00+00:00"
+  },
+  {
+    "source": "OpenAI",
+    "kind": "vendor",
+    "org": "OpenAI",
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "date": "2026-12-05T09:00:00+00:00"
   },
   {
     "source": "Ars Technica",
@@ -88,36 +136,12 @@
     "date": "2026-12-04T19:48:39+00:00"
   },
   {
-    "source": "Hacker News",
-    "kind": "community",
-    "org": "Hacker News",
-    "title": "C64 3D first person game written in assembly by an LLM",
-    "url": "https://github.com/needlestack/lest-c64",
-    "date": "2026-12-04T19:33:25+00:00"
-  },
-  {
-    "source": "The Verge",
-    "kind": "press",
-    "org": "The Verge",
-    "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-    "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-    "date": "2026-12-04T18:45:03+00:00"
-  },
-  {
     "source": "The Register",
     "kind": "press",
     "org": "The Register",
     "title": "Latest brain-reading LLM can see into your mind's eye with startling accuracy",
     "url": "https://www.theregister.com/ai-and-ml/2026/12/04/latest-brain-reading-llm-can-see-into-your-minds-eye-with-startling-accuracy/5314721",
     "date": "2026-12-04T18:03:45+00:00"
-  },
-  {
-    "source": "Google Research",
-    "kind": "research",
-    "org": "Google",
-    "title": "Commitment tuning: Training reasoning models without annotated rationales",
-    "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
-    "date": "2026-12-04T16:05:12+00:00"
   },
   {
     "source": "OpenAI",
@@ -136,22 +160,6 @@
     "date": "2026-12-04T15:30:06+00:00"
   },
   {
-    "source": "The Verge",
-    "kind": "press",
-    "org": "The Verge",
-    "title": "DoorDash systems were hacked using ‘automated AI tools’",
-    "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
-    "date": "2026-12-04T13:57:34+00:00"
-  },
-  {
-    "source": "The Verge",
-    "kind": "press",
-    "org": "The Verge",
-    "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
-    "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
-    "date": "2026-12-04T12:00:00+00:00"
-  },
-  {
     "source": "Wired",
     "kind": "press",
     "org": "Wired",
@@ -166,85 +174,5 @@
     "title": "If Character.AI is sold, who protects the private chats of its global users?",
     "url": "https://restofworld.org/2026/character-ai-bankruptcy-auction-user-data-privacy/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
     "date": "2026-12-04T11:00:00+00:00"
-  },
-  {
-    "source": "Wired",
-    "kind": "press",
-    "org": "Wired",
-    "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
-    "url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
-    "date": "2026-12-04T10:30:00+00:00"
-  },
-  {
-    "source": "OpenAI",
-    "kind": "vendor",
-    "org": "OpenAI",
-    "title": "Sierra completes 3 months of work in 2 days with Codex",
-    "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-    "date": "2026-12-04T00:00:00+00:00"
-  },
-  {
-    "source": "NVIDIA",
-    "kind": "vendor",
-    "org": "NVIDIA",
-    "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
-    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
-    "date": "2026-12-03T23:53:06+00:00"
-  },
-  {
-    "source": "MIT News",
-    "kind": "research",
-    "org": "MIT News",
-    "title": "Could AI be used to predict pregnancy complications?",
-    "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
-    "date": "2026-12-03T22:00:00+00:00"
-  },
-  {
-    "source": "MIT News",
-    "kind": "research",
-    "org": "MIT News",
-    "title": "Seeing the future with enterprise AI",
-    "url": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203",
-    "date": "2026-12-03T21:35:00+00:00"
-  },
-  {
-    "source": "Ars Technica",
-    "kind": "press",
-    "org": "Ars Technica",
-    "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
-    "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
-    "date": "2026-12-03T18:39:06+00:00"
-  },
-  {
-    "source": "Google AI",
-    "kind": "vendor",
-    "org": "Google",
-    "title": "Introducing mid-conversation instructions in the Gemini API",
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-    "date": "2026-12-03T18:00:00+00:00"
-  },
-  {
-    "source": "Google AI",
-    "kind": "vendor",
-    "org": "Google",
-    "title": "The latest AI news we announced in November 2026",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-    "date": "2026-12-03T17:00:00+00:00"
-  },
-  {
-    "source": "MIT Technology Review",
-    "kind": "press",
-    "org": "MIT Technology Review",
-    "title": "Rethinking governance for AI at scale",
-    "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
-    "date": "2026-12-03T14:00:00+00:00"
-  },
-  {
-    "source": "MIT Technology Review",
-    "kind": "press",
-    "org": "MIT Technology Review",
-    "title": "Building for two complementary modes of AI work",
-    "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
-    "date": "2026-12-03T14:00:00+00:00"
   }
 ]
