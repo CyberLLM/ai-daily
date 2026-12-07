@@ -1,19 +1,75 @@
 [
   {
-    "source": "Simon Willison",
-    "kind": "analysis",
-    "org": "Simon Willison",
-    "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
-    "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
-    "date": "2026-12-05T23:57:34+00:00"
+    "source": "The Register",
+    "kind": "press",
+    "org": "The Register",
+    "title": "Infosys founder says not hiring entry-level staff due to AI is a business-killer",
+    "url": "https://www.theregister.com/channel/2026/12/07/infosys-founder-says-not-hiring-entry-level-staff-due-to-ai-is-a-business-killer/5314871",
+    "date": "2026-12-07T00:32:33+00:00"
+  },
+  {
+    "source": "TechCrunch",
+    "kind": "press",
+    "org": "TechCrunch",
+    "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+    "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+    "date": "2026-12-06T21:42:49+00:00"
   },
   {
     "source": "Simon Willison",
     "kind": "analysis",
     "org": "Simon Willison",
-    "title": "datasette-llm 0.2a0",
-    "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
-    "date": "2026-12-05T23:12:52+00:00"
+    "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+    "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+    "date": "2026-12-06T21:40:29+00:00"
+  },
+  {
+    "source": "TechCrunch",
+    "kind": "press",
+    "org": "TechCrunch",
+    "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+    "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+    "date": "2026-12-06T21:03:40+00:00"
+  },
+  {
+    "source": "TechCrunch",
+    "kind": "press",
+    "org": "TechCrunch",
+    "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+    "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+    "date": "2026-12-06T20:29:22+00:00"
+  },
+  {
+    "source": "The Verge",
+    "kind": "press",
+    "org": "The Verge",
+    "title": "Apple could build an App Store for AI agents",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+    "date": "2026-12-06T19:11:59+00:00"
+  },
+  {
+    "source": "The Verge",
+    "kind": "press",
+    "org": "The Verge",
+    "title": "YouTube is demonetizing AI music",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+    "date": "2026-12-06T16:21:15+00:00"
+  },
+  {
+    "source": "Wired",
+    "kind": "press",
+    "org": "Wired",
+    "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+    "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+    "date": "2026-12-06T12:00:00+00:00"
+  },
+  {
+    "source": "Simon Willison",
+    "kind": "analysis",
+    "org": "Simon Willison",
+    "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
+    "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+    "date": "2026-12-05T23:57:34+00:00"
   },
   {
     "source": "The Verge",
@@ -24,78 +80,6 @@
     "date": "2026-12-05T22:46:47+00:00"
   },
   {
-    "source": "Hacker News",
-    "kind": "community",
-    "org": "Hacker News",
-    "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-    "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
-    "date": "2026-12-05T21:20:56+00:00"
-  },
-  {
-    "source": "Hacker News",
-    "kind": "community",
-    "org": "Hacker News",
-    "title": "Anthropic is not living up to its ideals",
-    "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
-    "date": "2026-12-05T20:43:01+00:00"
-  },
-  {
-    "source": "TechCrunch",
-    "kind": "press",
-    "org": "TechCrunch",
-    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-    "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-    "date": "2026-12-05T20:22:40+00:00"
-  },
-  {
-    "source": "The Verge",
-    "kind": "press",
-    "org": "The Verge",
-    "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-    "date": "2026-12-05T19:49:32+00:00"
-  },
-  {
-    "source": "TechCrunch",
-    "kind": "press",
-    "org": "TechCrunch",
-    "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-    "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-    "date": "2026-12-05T18:51:03+00:00"
-  },
-  {
-    "source": "TechCrunch",
-    "kind": "press",
-    "org": "TechCrunch",
-    "title": "Jensen Huang does not recall",
-    "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-    "date": "2026-12-05T16:45:11+00:00"
-  },
-  {
-    "source": "The Verge",
-    "kind": "press",
-    "org": "The Verge",
-    "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-    "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-    "date": "2026-12-05T15:00:00+00:00"
-  },
-  {
-    "source": "Hacker News",
-    "kind": "community",
-    "org": "Hacker News",
-    "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
-    "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
-    "date": "2026-12-05T14:23:49+00:00"
-  },
-  {
-    "source": "Hacker News",
-    "kind": "community",
-    "org": "Hacker News",
-    "title": "OpenAI mcpfs: MCP Filesystem Tools",
-    "url": "https://github.com/openai/mcpfs",
-    "date": "2026-12-05T13:06:08+00:00"
-  },
-  {
     "source": "Wired",
     "kind": "press",
     "org": "Wired",
@@ -104,75 +88,11 @@
     "date": "2026-12-05T13:00:00+00:00"
   },
   {
-    "source": "The Register",
-    "kind": "press",
-    "org": "The Register",
-    "title": "MPs probe the price of Britain's AI infrastructure ambitions",
-    "url": "https://www.theregister.com/on-prem/2026/12/05/mps-probe-the-price-of-britains-ai-infrastructure-ambitions/5314647",
-    "date": "2026-12-05T09:24:00+00:00"
-  },
-  {
     "source": "OpenAI",
     "kind": "vendor",
     "org": "OpenAI",
     "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
     "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
     "date": "2026-12-05T09:00:00+00:00"
-  },
-  {
-    "source": "Ars Technica",
-    "kind": "press",
-    "org": "Ars Technica",
-    "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
-    "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
-    "date": "2026-12-04T20:37:49+00:00"
-  },
-  {
-    "source": "Ars Technica",
-    "kind": "press",
-    "org": "Ars Technica",
-    "title": "Ars Live: How to make sure AI benefits society",
-    "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
-    "date": "2026-12-04T19:48:39+00:00"
-  },
-  {
-    "source": "The Register",
-    "kind": "press",
-    "org": "The Register",
-    "title": "Latest brain-reading LLM can see into your mind's eye with startling accuracy",
-    "url": "https://www.theregister.com/ai-and-ml/2026/12/04/latest-brain-reading-llm-can-see-into-your-minds-eye-with-startling-accuracy/5314721",
-    "date": "2026-12-04T18:03:45+00:00"
-  },
-  {
-    "source": "OpenAI",
-    "kind": "vendor",
-    "org": "OpenAI",
-    "title": "Expanding AI access for California’s public servants",
-    "url": "https://openai.com/index/expanding-ai-access-california-government",
-    "date": "2026-12-04T16:00:00+00:00"
-  },
-  {
-    "source": "Hugging Face",
-    "kind": "vendor",
-    "org": "Hugging Face",
-    "title": "Ash: a leading Physical AI model built for the edge",
-    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-    "date": "2026-12-04T15:30:06+00:00"
-  },
-  {
-    "source": "Wired",
-    "kind": "press",
-    "org": "Wired",
-    "title": "AI Kids Toys Are Close to Extinction This Christmas",
-    "url": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
-    "date": "2026-12-04T11:00:00+00:00"
-  },
-  {
-    "source": "Rest of World",
-    "kind": "press",
-    "org": "Rest of World",
-    "title": "If Character.AI is sold, who protects the private chats of its global users?",
-    "url": "https://restofworld.org/2026/character-ai-bankruptcy-auction-user-data-privacy/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-    "date": "2026-12-04T11:00:00+00:00"
   }
 ]

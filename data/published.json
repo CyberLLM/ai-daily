@@ -1,35 +1,5 @@
 [
   {
-    "url": "https://www.theregister.com/networks/2026/11/27/ai-boom-leaves-network-operators-waiting-up-to-18-months-for-kit/5312366",
-    "title": "Boom AI wydłuża dostawy sprzętu sieciowego",
-    "category": "Infrastructure",
-    "published_on": "2026-11-29"
-  },
-  {
-    "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-    "title": "OpenAI pozywa Apple w sporze o dostawców",
-    "category": "Business",
-    "published_on": "2026-11-29"
-  },
-  {
-    "url": "https://www.theregister.com/ai-and-ml/2026/11/27/europes-ai-sovereignty-push-lots-of-cloud-not-much-silver-lining/5312120",
-    "title": "Europejska suwerenność AI opiera się na chmurze",
-    "category": "Regulation",
-    "published_on": "2026-11-29"
-  },
-  {
-    "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-    "title": "Sakana AI widzi szerszą rolę rodzimych modeli",
-    "category": "Models",
-    "published_on": "2026-11-29"
-  },
-  {
-    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-    "title": "Ilustracje AI tworzone kodem mogą być praktyczniejsze",
-    "category": "Tools",
-    "published_on": "2026-11-29"
-  },
-  {
     "url": "https://www.theregister.com/ai-and-ml/2026/11/30/chinese-giants-use-only-local-tech-on-best-open-weight-model-to-date/5313239",
     "title": "Chiński model open-weight oparty wyłącznie na lokalnej technologii",
     "category": "Models",
@@ -238,5 +208,35 @@
     "title": "Sprzedaż Character.AI rodzi pytania o prywatne rozmowy",
     "category": "Society",
     "published_on": "2026-12-06"
+  },
+  {
+    "url": "https://www.theregister.com/channel/2026/12/07/infosys-founder-says-not-hiring-entry-level-staff-due-to-ai-is-a-business-killer/5314871",
+    "title": "Nie zatrudniając juniorów przez AI, firmy ryzykują przyszłość",
+    "category": "Business",
+    "published_on": "2026-12-07"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+    "title": "Startup od vibe codingu zamyka kreator aplikacji",
+    "category": "Business",
+    "published_on": "2026-12-07"
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+    "title": "Apple może stworzyć sklep z agentami AI",
+    "category": "Agents",
+    "published_on": "2026-12-07"
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+    "title": "YouTube odbiera monetyzację muzyce generowanej przez AI",
+    "category": "Society",
+    "published_on": "2026-12-07"
+  },
+  {
+    "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+    "title": "Niejasne komunikaty podsycają obawy o AI i szyfrowanie",
+    "category": "Safety",
+    "published_on": "2026-12-07"
   }
 ]

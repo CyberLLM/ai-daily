@@ -1,42 +1,42 @@
 [
   {
-    "title": "Modele AI wykryły słabości kryptografii",
-    "summary": "OpenAI i Anthropic poinformowały o nowo odkrytych podatnościach kryptograficznych. Firmy oceniają, że nie stanowią one bezpośredniego zagrożenia.",
-    "so_what": "AI może przyspieszyć wykrywanie luk, zmuszając branżę bezpieczeństwa do szybszego wzmacniania zabezpieczeń.",
-    "category": "Safety",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+    "title": "Nie zatrudniając juniorów przez AI, firmy ryzykują przyszłość",
+    "summary": "Założyciel Infosys ostrzega przed rezygnacją z rekrutowania początkujących pracowników na rzecz AI. Jego zdaniem takie podejście może zaszkodzić firmom.",
+    "so_what": "Automatyzacja najprostszych stanowisk może przerwać dopływ przyszłych specjalistów i liderów.",
+    "category": "Business",
+    "source": "The Register",
+    "url": "https://www.theregister.com/channel/2026/12/07/infosys-founder-says-not-hiring-entry-level-staff-due-to-ai-is-a-business-killer/5314871"
   },
   {
-    "title": "YouTube odcina utwory AI od części przychodów",
-    "summary": "YouTube zapowiada wyłączenie utworów stworzonych w całości przez AI z wypłat finansowanych przez subskrypcje. Decyzja uderza w model zarabiania na automatycznie generowanej muzyce.",
-    "so_what": "Platformy zaczynają finansowo rozróżniać treści stworzone przez ludzi i wygenerowane przez AI.",
+    "title": "Startup od vibe codingu zamyka kreator aplikacji",
+    "summary": "Anything zamyka swój kreator aplikacji AI. Dzieje się to rok po osiągnięciu przez startup wyceny 100 mln dolarów.",
+    "so_what": "Wysoka wycena nie gwarantuje trwałego popytu na narzędzia do tworzenia aplikacji za pomocą AI.",
     "category": "Business",
     "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+    "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
   },
   {
-    "title": "Brytyjscy posłowie badają koszty infrastruktury AI",
-    "summary": "Parlamentarzyści analizują cenę realizacji brytyjskich ambicji infrastrukturalnych w dziedzinie AI. Pod lupę trafia ekonomiczny wymiar krajowych planów.",
-    "so_what": "Dalsze publiczne inwestycje w brytyjską infrastrukturę AI mogą zależeć od wykazania ich opłacalności.",
-    "category": "Infrastructure",
-    "source": "The Register",
-    "url": "https://www.theregister.com/on-prem/2026/12/05/mps-probe-the-price-of-britains-ai-infrastructure-ambitions/5314647"
+    "title": "Apple może stworzyć sklep z agentami AI",
+    "summary": "Apple rozważa model sklepu z aplikacjami przeznaczonego dla agentów AI. Taka platforma mogłaby uporządkować ich dystrybucję.",
+    "so_what": "Sklep Apple mógłby stworzyć duży rynek dla agentów AI i narzucić zasady ich publikowania oraz monetyzacji.",
+    "category": "Agents",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
   },
   {
-    "title": "LLM coraz dokładniej odczytuje wyobrażenia",
-    "summary": "Nowy model analizujący aktywność mózgu ma z dużą dokładnością rozpoznawać treści pojawiające się w wyobraźni. Wynik wskazuje na szybki postęp w łączeniu LLM-ów z odczytem sygnałów mózgowych.",
-    "so_what": "Rozwój takich modeli przybliża nowe interfejsy mózg–komputer, ale zwiększa też znaczenie ochrony prywatności myśli.",
-    "category": "Research",
-    "source": "The Register",
-    "url": "https://www.theregister.com/ai-and-ml/2026/12/04/latest-brain-reading-llm-can-see-into-your-minds-eye-with-startling-accuracy/5314721"
-  },
-  {
-    "title": "Sprzedaż Character.AI rodzi pytania o prywatne rozmowy",
-    "summary": "Ewentualna sprzedaż Character.AI wywołuje pytania o ochronę prywatnych czatów użytkowników z całego świata. Niejasne pozostaje, kto odpowiadałby za te dane po zmianie właściciela.",
-    "so_what": "Transakcje dotyczące firm AI mogą przenosić ogromne zbiory intymnych rozmów bez wystarczająco jasnych gwarancji dla użytkowników.",
+    "title": "YouTube odbiera monetyzację muzyce generowanej przez AI",
+    "summary": "YouTube demonetyzuje treści muzyczne tworzone przez AI. Decyzja uderza w twórców wykorzystujących generowanie muzyki do zarabiania na platformie.",
+    "so_what": "Platformy zaczynają ograniczać ekonomiczne zachęty do masowego publikowania muzyki generowanej przez AI.",
     "category": "Society",
-    "source": "Rest of World",
-    "url": "https://restofworld.org/2026/character-ai-bankruptcy-auction-user-data-privacy/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
+  },
+  {
+    "title": "Niejasne komunikaty podsycają obawy o AI i szyfrowanie",
+    "summary": "Ogólnikowe publiczne wypowiedzi napędzają panikę dotyczącą wpływu AI na szyfrowanie. Brak konkretów utrudnia ocenę rzeczywistego zagrożenia.",
+    "so_what": "Doniesienia o przełomach kryptograficznych wymagają precyzyjnych dowodów, zanim wpłyną na decyzje dotyczące bezpieczeństwa.",
+    "category": "Safety",
+    "source": "Wired",
+    "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/"
   }
 ]
