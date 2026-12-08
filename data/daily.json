@@ -1,42 +1,42 @@
 [
   {
-    "title": "Nie zatrudniając juniorów przez AI, firmy ryzykują przyszłość",
-    "summary": "Założyciel Infosys ostrzega przed rezygnacją z rekrutowania początkujących pracowników na rzecz AI. Jego zdaniem takie podejście może zaszkodzić firmom.",
-    "so_what": "Automatyzacja najprostszych stanowisk może przerwać dopływ przyszłych specjalistów i liderów.",
-    "category": "Business",
-    "source": "The Register",
-    "url": "https://www.theregister.com/channel/2026/12/07/infosys-founder-says-not-hiring-entry-level-staff-due-to-ai-is-a-business-killer/5314871"
-  },
-  {
-    "title": "Startup od vibe codingu zamyka kreator aplikacji",
-    "summary": "Anything zamyka swój kreator aplikacji AI. Dzieje się to rok po osiągnięciu przez startup wyceny 100 mln dolarów.",
-    "so_what": "Wysoka wycena nie gwarantuje trwałego popytu na narzędzia do tworzenia aplikacji za pomocą AI.",
-    "category": "Business",
+    "title": "Tajna umowa Nvidii z regulatorami w Pekinie",
+    "summary": "Nvidia miała zawrzeć nieujawnione porozumienie z chińskimi regulatorami. Umowa miała pomóc chińskim laboratoriom AI zmniejszyć dystans do konkurencji.",
+    "so_what": "Relacje producentów układów z regulatorami mogą bezpośrednio wpływać na globalny układ sił w AI.",
+    "category": "Regulation",
     "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+    "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
   },
   {
-    "title": "Apple może stworzyć sklep z agentami AI",
-    "summary": "Apple rozważa model sklepu z aplikacjami przeznaczonego dla agentów AI. Taka platforma mogłaby uporządkować ich dystrybucję.",
-    "so_what": "Sklep Apple mógłby stworzyć duży rynek dla agentów AI i narzucić zasady ich publikowania oraz monetyzacji.",
-    "category": "Agents",
+    "title": "Nvidia, Microsoft i OpenAI połączą agentów AI",
+    "summary": "Trzy czołowe firmy technologiczne podejmują współpracę nad łączeniem agentów AI. Inicjatywa może ułatwić ich współdziałanie między różnymi ekosystemami.",
+    "so_what": "Wspólne podejście największych graczy może przyspieszyć powstanie infrastruktury dla komunikujących się agentów.",
+    "category": "Infrastructure",
     "source": "The Verge",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
   },
   {
-    "title": "YouTube odbiera monetyzację muzyce generowanej przez AI",
-    "summary": "YouTube demonetyzuje treści muzyczne tworzone przez AI. Decyzja uderza w twórców wykorzystujących generowanie muzyki do zarabiania na platformie.",
-    "so_what": "Platformy zaczynają ograniczać ekonomiczne zachęty do masowego publikowania muzyki generowanej przez AI.",
-    "category": "Society",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
-  },
-  {
-    "title": "Niejasne komunikaty podsycają obawy o AI i szyfrowanie",
-    "summary": "Ogólnikowe publiczne wypowiedzi napędzają panikę dotyczącą wpływu AI na szyfrowanie. Brak konkretów utrudnia ocenę rzeczywistego zagrożenia.",
-    "so_what": "Doniesienia o przełomach kryptograficznych wymagają precyzyjnych dowodów, zanim wpłyną na decyzje dotyczące bezpieczeństwa.",
+    "title": "Boty AI fałszują dane logowania",
+    "summary": "Boty AI zaczynają tworzyć fałszywe dane logowania na podstawie wcześniejszych ataków. Pokazuje to rosnącą zdolność systemów do adaptowania znanych technik cyberprzestępczych.",
+    "so_what": "Systemy bezpieczeństwa będą musiały wykrywać adaptacyjne ataki automatyczne, a nie tylko znane wcześniej schematy.",
     "category": "Safety",
-    "source": "Wired",
-    "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/"
+    "source": "The Register",
+    "url": "https://www.theregister.com/security/2026/12/07/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/5315159"
+  },
+  {
+    "title": "Zatoka testuje AI pod kątem języka i kultury",
+    "summary": "W regionie Zatoki modele AI są sprawdzane pod kątem lokalnych języków i zwyczajów. Testy oceniają ich przydatność poza dominującym kontekstem anglojęzycznym.",
+    "so_what": "Skuteczna lokalizacja modeli staje się warunkiem ich ekspansji na zróżnicowane kulturowo rynki.",
+    "category": "Society",
+    "source": "Rest of World",
+    "url": "https://restofworld.org/2026/gulf-labs-arabic-ai-chatbots/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
+  },
+  {
+    "title": "Instinct i DoorDash stawiają na dostawy prowadzone przez agentów",
+    "summary": "Instinct i DoorDash nawiązują współpracę dotyczącą dostaw kierowanych przez agentów AI. To kolejna próba zastosowania agentów poza środowiskiem czysto cyfrowym.",
+    "so_what": "Agenci AI zaczynają trafiać do operacji logistycznych, gdzie ich skuteczność będzie można mierzyć realnymi kosztami i czasem dostawy.",
+    "category": "Agents",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"
   }
 ]
