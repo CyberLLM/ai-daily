@@ -1,35 +1,5 @@
 [
   {
-    "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
-    "title": "AI może zagrozić szyfrowaniu",
-    "category": "Safety",
-    "published_on": "2026-12-01"
-  },
-  {
-    "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
-    "title": "Chiny mogą ograniczyć eksport sprzętu robotycznego",
-    "category": "Regulation",
-    "published_on": "2026-12-01"
-  },
-  {
-    "url": "https://www.theregister.com/public-sector/2026/11/30/nvidia-cracks-down-on-chinese-chip-smuggling-with-new-gpu-tracking-mandate/5313464",
-    "title": "Nvidia wprowadza obowiązek śledzenia GPU",
-    "category": "Infrastructure",
-    "published_on": "2026-12-01"
-  },
-  {
-    "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
-    "title": "Amazon stawia na oprogramowanie z agentami AI",
-    "category": "Agents",
-    "published_on": "2026-12-01"
-  },
-  {
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
-    "title": "OpenAI pozywa Apple w sporze o tajemnice handlowe",
-    "category": "Business",
-    "published_on": "2026-12-01"
-  },
-  {
     "url": "https://www.theregister.com/ai-and-ml/2026/12/02/amazon-is-back-in-the-llm-race-with-open-weights-ergo/5313855",
     "title": "Amazon wraca do wyścigu modeli z Ergo",
     "category": "Models",
@@ -238,5 +208,35 @@
     "title": "Instinct i DoorDash stawiają na dostawy prowadzone przez agentów",
     "category": "Agents",
     "published_on": "2026-12-08"
+  },
+  {
+    "url": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
+    "title": "Zanieczyszczenia centrów danych widoczne z kosmosu",
+    "category": "Infrastructure",
+    "published_on": "2026-12-09"
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+    "title": "Claude z ograniczeniami w badaniach nad kryptografią",
+    "category": "Safety",
+    "published_on": "2026-12-09"
+  },
+  {
+    "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
+    "title": "Amazon ponownie wdraża roboty dostawcze",
+    "category": "Robotics",
+    "published_on": "2026-12-09"
+  },
+  {
+    "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+    "title": "Pozew o wykorzystywanie wiadomości przez Groka",
+    "category": "Business",
+    "published_on": "2026-12-09"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+    "title": "Twórca Pokémon Go zbudował model świata",
+    "category": "Models",
+    "published_on": "2026-12-09"
   }
 ]
