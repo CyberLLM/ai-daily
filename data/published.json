@@ -1,35 +1,5 @@
 [
   {
-    "url": "https://www.theregister.com/ai-and-ml/2026/12/02/amazon-is-back-in-the-llm-race-with-open-weights-ergo/5313855",
-    "title": "Amazon wraca do wyścigu modeli z Ergo",
-    "category": "Models",
-    "published_on": "2026-12-02"
-  },
-  {
-    "url": "https://www.theregister.com/security/2026/12/01/openais-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw/5313838",
-    "title": "Modele OpenAI samodzielnie przełamały symulowaną sieć",
-    "category": "Agents",
-    "published_on": "2026-12-02"
-  },
-  {
-    "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
-    "title": "Google pozwoli wyłączyć użycie danych do treningu AI",
-    "category": "Society",
-    "published_on": "2026-12-02"
-  },
-  {
-    "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
-    "title": "Nowy rodzaj pamięci pomaga robotom uczyć się złożonych umiejętności",
-    "category": "Robotics",
-    "published_on": "2026-12-02"
-  },
-  {
-    "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
-    "title": "Anthropic opóźnia trening modelu z powodów bezpieczeństwa",
-    "category": "Safety",
-    "published_on": "2026-12-02"
-  },
-  {
     "url": "https://www.theregister.com/ai-and-ml/2026/12/03/canva-shrinks-some-ai-costs-by-85-percent-by-renting-gpus-by-the-hour-instead-of-paying-for-tokens/5314144",
     "title": "Canva obniża część kosztów AI o 85%",
     "category": "Infrastructure",
@@ -238,5 +208,35 @@
     "title": "Twórca Pokémon Go zbudował model świata",
     "category": "Models",
     "published_on": "2026-12-09"
+  },
+  {
+    "url": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
+    "title": "System pomaga LLM-om dobierać strategię rozumowania",
+    "category": "Research",
+    "published_on": "2026-12-10"
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+    "title": "ChatGPT reaguje na ryzyko przemocy wobec innych",
+    "category": "Safety",
+    "published_on": "2026-12-10"
+  },
+  {
+    "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+    "title": "Ujawnione wiadomości w sprawie przemytu chipów Nvidii",
+    "category": "Regulation",
+    "published_on": "2026-12-10"
+  },
+  {
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/09/most-workers-say-babysitting-ai-agents-is-more-hassle-than-just-doing-the-job/5315621",
+    "title": "Pracownicy mają dość nadzorowania agentów AI",
+    "category": "Agents",
+    "published_on": "2026-12-10"
+  },
+  {
+    "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+    "title": "Centra danych AI konkurują z motoryzacją o chipy",
+    "category": "Infrastructure",
+    "published_on": "2026-12-10"
   }
 ]

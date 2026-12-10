@@ -3,65 +3,217 @@
     "source": "MIT News",
     "kind": "research",
     "org": "MIT News",
-    "title": "Data centers can produce pollution that is detectable from space, MIT study finds",
-    "url": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
-    "date": "2026-12-09T19:20:00+00:00"
+    "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
+    "url": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
+    "date": "2026-12-10T05:00:00+00:00"
+  },
+  {
+    "source": "TechCrunch",
+    "kind": "press",
+    "org": "TechCrunch",
+    "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+    "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+    "date": "2026-12-10T02:00:00+00:00"
+  },
+  {
+    "source": "Simon Willison",
+    "kind": "analysis",
+    "org": "Simon Willison",
+    "title": "PSF Fundraiser campaign for 2026",
+    "url": "https://simonwillison.net/2026/Dec/10/donate/",
+    "date": "2026-12-10T01:39:20+00:00"
+  },
+  {
+    "source": "TechCrunch",
+    "kind": "press",
+    "org": "TechCrunch",
+    "title": "Nvidia just issued a slew of new warnings about problems with its business",
+    "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+    "date": "2026-12-10T00:38:14+00:00"
+  },
+  {
+    "source": "The Register",
+    "kind": "press",
+    "org": "The Register",
+    "title": "Nvidia blames ransomware gang's leak on third-party supplier",
+    "url": "https://www.theregister.com/security/2026/12/10/nvidia-blames-ransomware-gangs-leak-on-third-party-supplier/5315739",
+    "date": "2026-12-10T00:08:44+00:00"
+  },
+  {
+    "source": "Simon Willison",
+    "kind": "analysis",
+    "org": "Simon Willison",
+    "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+    "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+    "date": "2026-12-09T23:56:27+00:00"
+  },
+  {
+    "source": "The Verge",
+    "kind": "press",
+    "org": "The Verge",
+    "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+    "date": "2026-12-09T23:19:04+00:00"
+  },
+  {
+    "source": "Wired",
+    "kind": "press",
+    "org": "Wired",
+    "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
+    "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
+    "date": "2026-12-09T22:45:59+00:00"
+  },
+  {
+    "source": "Google AI",
+    "kind": "vendor",
+    "org": "Google",
+    "title": "Try your Google AI Ultra plan in eligible coding agents",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+    "date": "2026-12-09T22:30:00+00:00"
+  },
+  {
+    "source": "TechCrunch",
+    "kind": "press",
+    "org": "TechCrunch",
+    "title": "Former product chief at X launches trust infrastructure startup called Foil",
+    "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+    "date": "2026-12-09T22:26:39+00:00"
   },
   {
     "source": "MIT News",
     "kind": "research",
     "org": "MIT News",
-    "title": "Designing deep-learning models that require less memory and power when deployed",
-    "url": "https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209",
-    "date": "2026-12-09T05:00:00+00:00"
+    "title": "Tackling society’s biggest challenges with interdisciplinary expertise",
+    "url": "https://news.mit.edu/2026/tackling-biggest-challenges-with-interdisciplinary-expertise-1209",
+    "date": "2026-12-09T22:15:00+00:00"
   },
   {
-    "source": "Simon Willison",
-    "kind": "analysis",
-    "org": "Simon Willison",
-    "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
-    "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
-    "date": "2026-12-09T04:01:29+00:00"
+    "source": "Hacker News",
+    "kind": "community",
+    "org": "Hacker News",
+    "title": "Anthropic announces Explore, a Claude artifacts app store",
+    "url": "https://claude.com/resources/articles/explore-artifacts",
+    "date": "2026-12-09T21:50:25+00:00"
+  },
+  {
+    "source": "Ars Technica",
+    "kind": "press",
+    "org": "Ars Technica",
+    "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+    "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+    "date": "2026-12-09T21:15:28+00:00"
+  },
+  {
+    "source": "Wired",
+    "kind": "press",
+    "org": "Wired",
+    "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
+    "url": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
+    "date": "2026-12-09T21:00:00+00:00"
+  },
+  {
+    "source": "Hugging Face",
+    "kind": "vendor",
+    "org": "Hugging Face",
+    "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+    "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+    "date": "2026-12-09T19:14:53+00:00"
+  },
+  {
+    "source": "The Verge",
+    "kind": "press",
+    "org": "The Verge",
+    "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
+    "url": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
+    "date": "2026-12-09T18:20:18+00:00"
+  },
+  {
+    "source": "OpenAI",
+    "kind": "vendor",
+    "org": "OpenAI",
+    "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+    "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+    "date": "2026-12-09T18:00:00+00:00"
+  },
+  {
+    "source": "The Verge",
+    "kind": "press",
+    "org": "The Verge",
+    "title": "The transition to post-quantum cryptography is urgent but confusing",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
+    "date": "2026-12-09T17:34:17+00:00"
   },
   {
     "source": "The Register",
     "kind": "press",
     "org": "The Register",
-    "title": "AI may have become dangerously radioactive, Microsoft president warns",
-    "url": "https://www.theregister.com/ai-and-ml/2026/12/09/ai-may-have-become-dangerously-radioactive-microsoft-president-warns/5315457",
-    "date": "2026-12-09T01:55:55+00:00"
+    "title": "Most workers say babysitting AI agents is more hassle than just doing the job",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/09/most-workers-say-babysitting-ai-agents-is-more-hassle-than-just-doing-the-job/5315621",
+    "date": "2026-12-09T17:18:49+00:00"
   },
   {
-    "source": "Simon Willison",
-    "kind": "analysis",
-    "org": "Simon Willison",
-    "title": "The Datasette JSON API (Datasette Advent Day 8)",
-    "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
-    "date": "2026-12-08T23:58:28+00:00"
+    "source": "Hacker News",
+    "kind": "community",
+    "org": "Hacker News",
+    "title": "Anthropic tries to block Claude from being used to crack security systems",
+    "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
+    "date": "2026-12-09T17:06:21+00:00"
   },
   {
-    "source": "TechCrunch",
+    "source": "Hugging Face",
+    "kind": "vendor",
+    "org": "Hugging Face",
+    "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+    "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+    "date": "2026-12-09T17:04:49+00:00"
+  },
+  {
+    "source": "Google AI",
+    "kind": "vendor",
+    "org": "Google",
+    "title": "We’re co-designing an AI research assistant for policymakers.",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+    "date": "2026-12-09T17:00:00+00:00"
+  },
+  {
+    "source": "OpenAI",
+    "kind": "vendor",
+    "org": "OpenAI",
+    "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+    "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+    "date": "2026-12-09T16:00:00+00:00"
+  },
+  {
+    "source": "MIT Technology Review",
     "kind": "press",
-    "org": "TechCrunch",
-    "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
-    "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
-    "date": "2026-12-08T23:54:44+00:00"
+    "org": "MIT Technology Review",
+    "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+    "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+    "date": "2026-12-09T14:54:05+00:00"
   },
   {
-    "source": "The Register",
-    "kind": "press",
-    "org": "The Register",
-    "title": "Disgruntled Claude user gins up benchmark to nab nerfing AIs",
-    "url": "https://www.theregister.com/ai-and-ml/2026/12/08/disgruntled-claude-user-gins-up-benchmark-to-nab-nerfing-ais/5315398",
-    "date": "2026-12-08T23:50:58+00:00"
+    "source": "Hacker News",
+    "kind": "community",
+    "org": "Hacker News",
+    "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
+    "url": "https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/",
+    "date": "2026-12-09T14:33:33+00:00"
   },
   {
-    "source": "TechCrunch",
+    "source": "Hacker News",
+    "kind": "community",
+    "org": "Hacker News",
+    "title": "Why are we taking AI executives seriously?",
+    "url": "https://news.ycombinator.com/item?id=50822944",
+    "date": "2026-12-09T14:23:33+00:00"
+  },
+  {
+    "source": "MIT Technology Review",
     "kind": "press",
-    "org": "TechCrunch",
-    "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
-    "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
-    "date": "2026-12-08T23:06:51+00:00"
+    "org": "MIT Technology Review",
+    "title": "Fraud prevention as a catalyst for growth",
+    "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+    "date": "2026-12-09T14:22:13+00:00"
   },
   {
     "source": "Google Research",
@@ -72,46 +224,6 @@
     "date": "2026-12-08T22:34:04+00:00"
   },
   {
-    "source": "The Verge",
-    "kind": "press",
-    "org": "The Verge",
-    "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-    "date": "2026-12-08T21:31:00+00:00"
-  },
-  {
-    "source": "TechCrunch",
-    "kind": "press",
-    "org": "TechCrunch",
-    "title": "Concept raises $18M to teach AI agents how to be good coworkers",
-    "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
-    "date": "2026-12-08T20:32:13+00:00"
-  },
-  {
-    "source": "Hugging Face",
-    "kind": "vendor",
-    "org": "Hugging Face",
-    "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-    "url": "https://huggingface.co/blog/allenai/specter3",
-    "date": "2026-12-08T20:06:21+00:00"
-  },
-  {
-    "source": "Hacker News",
-    "kind": "community",
-    "org": "Hacker News",
-    "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-    "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-    "date": "2026-12-08T19:57:30+00:00"
-  },
-  {
-    "source": "Ars Technica",
-    "kind": "press",
-    "org": "Ars Technica",
-    "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
-    "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
-    "date": "2026-12-08T19:53:50+00:00"
-  },
-  {
     "source": "Ars Technica",
     "kind": "press",
     "org": "Ars Technica",
@@ -120,123 +232,11 @@
     "date": "2026-12-08T19:44:47+00:00"
   },
   {
-    "source": "The Verge",
-    "kind": "press",
-    "org": "The Verge",
-    "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
-    "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
-    "date": "2026-12-08T19:40:46+00:00"
-  },
-  {
     "source": "Ars Technica",
     "kind": "press",
     "org": "Ars Technica",
-    "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
-    "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
-    "date": "2026-12-08T19:22:29+00:00"
-  },
-  {
-    "source": "The Verge",
-    "kind": "press",
-    "org": "The Verge",
-    "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
-    "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
-    "date": "2026-12-08T18:21:20+00:00"
-  },
-  {
-    "source": "Hacker News",
-    "kind": "community",
-    "org": "Hacker News",
-    "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
-    "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
-    "date": "2026-12-08T18:09:27+00:00"
-  },
-  {
-    "source": "OpenAI",
-    "kind": "vendor",
-    "org": "OpenAI",
-    "title": "Scaling a coordinated response to critical vulnerabilities",
-    "url": "https://openai.com/index/vulnerability-response-with-ai",
-    "date": "2026-12-08T18:00:00+00:00"
-  },
-  {
-    "source": "Hacker News",
-    "kind": "community",
-    "org": "Hacker News",
-    "title": "State of AI, 2026",
-    "url": "https://openrouter.ai/state-of-ai/2026",
-    "date": "2026-12-08T17:00:16+00:00"
-  },
-  {
-    "source": "Wired",
-    "kind": "press",
-    "org": "Wired",
-    "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
-    "url": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
-    "date": "2026-12-08T17:00:00+00:00"
-  },
-  {
-    "source": "MIT Technology Review",
-    "kind": "press",
-    "org": "MIT Technology Review",
-    "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-    "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-    "date": "2026-12-08T17:00:00+00:00"
-  },
-  {
-    "source": "Google AI",
-    "kind": "vendor",
-    "org": "Google",
-    "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-    "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-    "date": "2026-12-08T17:00:00+00:00"
-  },
-  {
-    "source": "Google AI",
-    "kind": "vendor",
-    "org": "Google",
-    "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-    "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-    "date": "2026-12-08T17:00:00+00:00"
-  },
-  {
-    "source": "NVIDIA",
-    "kind": "vendor",
-    "org": "NVIDIA",
-    "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
-    "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
-    "date": "2026-12-08T16:12:03+00:00"
-  },
-  {
-    "source": "Hacker News",
-    "kind": "community",
-    "org": "Hacker News",
-    "title": "Anthropic makes first payment in record £1.1B settlement",
-    "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
-    "date": "2026-12-08T15:34:23+00:00"
-  },
-  {
-    "source": "Wired",
-    "kind": "press",
-    "org": "Wired",
-    "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
-    "url": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
-    "date": "2026-12-08T08:53:06+00:00"
-  },
-  {
-    "source": "OpenAI",
-    "kind": "vendor",
-    "org": "OpenAI",
-    "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-    "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-    "date": "2026-12-08T08:00:00+00:00"
-  },
-  {
-    "source": "MIT Technology Review",
-    "kind": "press",
-    "org": "MIT Technology Review",
-    "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-    "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
-    "date": "2026-12-07T18:28:21+00:00"
+    "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
+    "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+    "date": "2026-12-08T17:53:05+00:00"
   }
 ]

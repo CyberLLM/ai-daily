@@ -1,42 +1,42 @@
 [
   {
-    "title": "Zanieczyszczenia centrów danych widoczne z kosmosu",
-    "summary": "Badanie wykazało, że zanieczyszczenia wytwarzane przez centra danych można wykrywać z przestrzeni kosmicznej. Otwiera to nową możliwość monitorowania środowiskowych kosztów infrastruktury obliczeniowej.",
-    "so_what": "Satelitarne pomiary mogą ułatwić niezależną kontrolę emisji związanych z rozbudową infrastruktury AI.",
-    "category": "Infrastructure",
+    "title": "System pomaga LLM-om dobierać strategię rozumowania",
+    "summary": "Badacze opracowali system, który kieruje model językowy ku najlepiej dopasowanej metodzie rozwiązania problemu. Pozwala to wybierać strategię zamiast polegać na jednym schemacie rozumowania.",
+    "so_what": "Lepszy dobór strategii może zwiększyć skuteczność LLM-ów w złożonych zadaniach.",
+    "category": "Research",
     "source": "MIT News",
-    "url": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208"
+    "url": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210"
   },
   {
-    "title": "Claude z ograniczeniami w badaniach nad kryptografią",
-    "summary": "Anthropic zablokował używanie Claude'a do badań cyberbezpieczeństwa, które mogłyby prowadzić do łamania szyfrowania. Decyzja pokazuje napięcie między bezpieczeństwem modeli a ich wykorzystaniem przez naukowców.",
-    "so_what": "Dostawcy modeli mogą coraz mocniej decydować, które kierunki legalnych badań są dostępne dla użytkowników AI.",
+    "title": "ChatGPT reaguje na ryzyko przemocy wobec innych",
+    "summary": "OpenAI wprowadziło nowe interwencje w rozmowach wskazujących na ryzyko przemocy wobec innych osób. Mechanizmy mają umożliwiać wcześniejszą reakcję na niebezpieczne sytuacje.",
+    "so_what": "Systemy AI coraz częściej będą aktywnie reagować na sygnały zagrożenia, co podnosi zarazem wymagania dotyczące ich trafności.",
     "category": "Safety",
     "source": "The Verge",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
   },
   {
-    "title": "Amazon ponownie wdraża roboty dostawcze",
-    "summary": "Amazon ponownie uruchamia dostawy realizowane przez roboty dla klientów w Teksasie. Firma wraca do testowania automatyzacji ostatniego etapu dostaw.",
-    "so_what": "Powrót robotów do obsługi klientów pokaże, czy autonomiczne dostawy są gotowe do szerszego zastosowania komercyjnego.",
-    "category": "Robotics",
+    "title": "Ujawnione wiadomości w sprawie przemytu chipów Nvidii",
+    "summary": "Odajnione wiadomości mają wskazywać na domniemaną rolę Alice Huang w przemycie chipów Nvidii do Chin. Sprawa dotyczy obchodzenia ograniczeń w dostępie do zaawansowanych układów.",
+    "so_what": "Egzekwowanie kontroli eksportu chipów staje się kluczowym elementem globalnej rywalizacji o AI.",
+    "category": "Regulation",
     "source": "Ars Technica",
-    "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/"
+    "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/"
   },
   {
-    "title": "Pozew o wykorzystywanie wiadomości przez Groka",
-    "summary": "New York Times pozwał SpaceX, zarzucając Grokowi przejmowanie wiadomości w czasie rzeczywistym. Pozew ma powstrzymać takie wykorzystywanie treści informacyjnych.",
-    "so_what": "Wynik sporu może wpłynąć na zasady korzystania przez systemy AI z bieżących materiałów prasowych.",
-    "category": "Business",
+    "title": "Pracownicy mają dość nadzorowania agentów AI",
+    "summary": "Większość pracowników twierdzi, że pilnowanie agentów AI wymaga więcej wysiłku niż samodzielne wykonanie zadania. Wynik podważa obietnicę natychmiastowego wzrostu produktywności dzięki agentom.",
+    "so_what": "Firmy muszą uwzględnić koszty kontroli i poprawiania pracy agentów przed wdrożeniem ich na dużą skalę.",
+    "category": "Agents",
+    "source": "The Register",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/09/most-workers-say-babysitting-ai-agents-is-more-hassle-than-just-doing-the-job/5315621"
+  },
+  {
+    "title": "Centra danych AI konkurują z motoryzacją o chipy",
+    "summary": "Centra danych AI zużywają układy potrzebne również producentom samochodów. Rosnąca konkurencja o podzespoły może przełożyć się na wyższe ceny aut.",
+    "so_what": "Boom infrastruktury AI zaczyna wpływać na koszty i dostępność produktów poza branżą technologiczną.",
+    "category": "Infrastructure",
     "source": "Ars Technica",
-    "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/"
-  },
-  {
-    "title": "Twórca Pokémon Go zbudował model świata",
-    "summary": "Twórca Pokémon Go opracował model AI odwzorowujący rzeczywisty świat. Projekt wskazuje na rozwój systemów uczących się przestrzeni i otoczenia, a nie tylko tekstu.",
-    "so_what": "Modele świata mogą stać się podstawą nowych narzędzi dla robotyki, mapowania i aplikacji działających w fizycznym otoczeniu.",
-    "category": "Models",
-    "source": "MIT Technology Review",
-    "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
+    "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/"
   }
 ]
