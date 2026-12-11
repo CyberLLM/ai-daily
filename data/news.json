@@ -1,83 +1,171 @@
 [
   {
-    "source": "MIT News",
-    "kind": "research",
-    "org": "MIT News",
-    "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
-    "url": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
-    "date": "2026-12-10T05:00:00+00:00"
-  },
-  {
     "source": "TechCrunch",
     "kind": "press",
     "org": "TechCrunch",
-    "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-    "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
-    "date": "2026-12-10T02:00:00+00:00"
-  },
-  {
-    "source": "Simon Willison",
-    "kind": "analysis",
-    "org": "Simon Willison",
-    "title": "PSF Fundraiser campaign for 2026",
-    "url": "https://simonwillison.net/2026/Dec/10/donate/",
-    "date": "2026-12-10T01:39:20+00:00"
-  },
-  {
-    "source": "TechCrunch",
-    "kind": "press",
-    "org": "TechCrunch",
-    "title": "Nvidia just issued a slew of new warnings about problems with its business",
-    "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-    "date": "2026-12-10T00:38:14+00:00"
-  },
-  {
-    "source": "The Register",
-    "kind": "press",
-    "org": "The Register",
-    "title": "Nvidia blames ransomware gang's leak on third-party supplier",
-    "url": "https://www.theregister.com/security/2026/12/10/nvidia-blames-ransomware-gangs-leak-on-third-party-supplier/5315739",
-    "date": "2026-12-10T00:08:44+00:00"
-  },
-  {
-    "source": "Simon Willison",
-    "kind": "analysis",
-    "org": "Simon Willison",
-    "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
-    "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
-    "date": "2026-12-09T23:56:27+00:00"
-  },
-  {
-    "source": "The Verge",
-    "kind": "press",
-    "org": "The Verge",
-    "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-    "date": "2026-12-09T23:19:04+00:00"
+    "title": "Nvidia’s stock gives back its Huang bump entirely",
+    "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+    "date": "2026-12-11T00:55:42+00:00"
   },
   {
     "source": "Wired",
     "kind": "press",
     "org": "Wired",
-    "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
-    "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
-    "date": "2026-12-09T22:45:59+00:00"
+    "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
+    "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
+    "date": "2026-12-11T00:00:13+00:00"
   },
   {
-    "source": "Google AI",
-    "kind": "vendor",
-    "org": "Google",
-    "title": "Try your Google AI Ultra plan in eligible coding agents",
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-    "date": "2026-12-09T22:30:00+00:00"
+    "source": "Simon Willison",
+    "kind": "analysis",
+    "org": "Simon Willison",
+    "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+    "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+    "date": "2026-12-10T23:29:13+00:00"
+  },
+  {
+    "source": "Wired",
+    "kind": "press",
+    "org": "Wired",
+    "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
+    "url": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
+    "date": "2026-12-10T23:21:20+00:00"
+  },
+  {
+    "source": "Simon Willison",
+    "kind": "analysis",
+    "org": "Simon Willison",
+    "title": "sqlite-utils 4.3",
+    "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+    "date": "2026-12-10T23:17:18+00:00"
+  },
+  {
+    "source": "The Verge",
+    "kind": "press",
+    "org": "The Verge",
+    "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+    "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+    "date": "2026-12-10T21:59:56+00:00"
+  },
+  {
+    "source": "The Verge",
+    "kind": "press",
+    "org": "The Verge",
+    "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+    "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+    "date": "2026-12-10T21:28:16+00:00"
   },
   {
     "source": "TechCrunch",
     "kind": "press",
     "org": "TechCrunch",
-    "title": "Former product chief at X launches trust infrastructure startup called Foil",
-    "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
-    "date": "2026-12-09T22:26:39+00:00"
+    "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+    "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+    "date": "2026-12-10T21:20:03+00:00"
+  },
+  {
+    "source": "TechCrunch",
+    "kind": "press",
+    "org": "TechCrunch",
+    "title": "Google engineer resigns over ‘reckless pace of AI development’",
+    "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+    "date": "2026-12-10T21:14:59+00:00"
+  },
+  {
+    "source": "Ars Technica",
+    "kind": "press",
+    "org": "Ars Technica",
+    "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+    "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+    "date": "2026-12-10T19:48:22+00:00"
+  },
+  {
+    "source": "The Verge",
+    "kind": "press",
+    "org": "The Verge",
+    "title": "Google’s new Gemini transcription models are built right into the app",
+    "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+    "date": "2026-12-10T19:29:32+00:00"
+  },
+  {
+    "source": "Hugging Face",
+    "kind": "vendor",
+    "org": "Hugging Face",
+    "title": "The Open Data Behind Nemotron Models",
+    "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+    "date": "2026-12-10T19:15:09+00:00"
+  },
+  {
+    "source": "Ars Technica",
+    "kind": "press",
+    "org": "Ars Technica",
+    "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+    "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
+    "date": "2026-12-10T17:25:57+00:00"
+  },
+  {
+    "source": "Google DeepMind",
+    "kind": "vendor",
+    "org": "Google",
+    "title": "Accurate, robust transcription for real-world audio",
+    "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+    "date": "2026-12-10T17:06:40+00:00"
+  },
+  {
+    "source": "NVIDIA",
+    "kind": "vendor",
+    "org": "NVIDIA",
+    "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+    "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+    "date": "2026-12-10T17:00:35+00:00"
+  },
+  {
+    "source": "Google AI",
+    "kind": "vendor",
+    "org": "Google",
+    "title": "New updates to SynthID Detector",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+    "date": "2026-12-10T17:00:00+00:00"
+  },
+  {
+    "source": "Google AI",
+    "kind": "vendor",
+    "org": "Google",
+    "title": "Playground is expanding to more countries and languages around the world.",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+    "date": "2026-12-10T17:00:00+00:00"
+  },
+  {
+    "source": "The Register",
+    "kind": "press",
+    "org": "The Register",
+    "title": "Frontier AI agents keep mum about past indiscretions",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/10/frontier-ai-agents-keep-mum-about-past-indiscretions/5315839",
+    "date": "2026-12-10T16:35:34+00:00"
+  },
+  {
+    "source": "Hugging Face",
+    "kind": "vendor",
+    "org": "Hugging Face",
+    "title": "Training the next Olmo with Google Cloud TPUs",
+    "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+    "date": "2026-12-10T15:05:52+00:00"
+  },
+  {
+    "source": "Rest of World",
+    "kind": "press",
+    "org": "Rest of World",
+    "title": "The case against a zero-sum AI race",
+    "url": "https://restofworld.org/2026/us-china-ai-race-safety/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+    "date": "2026-12-10T11:00:00+00:00"
+  },
+  {
+    "source": "The Register",
+    "kind": "press",
+    "org": "The Register",
+    "title": "MPs press datacenter lobby on water, sovereignty, and local community say",
+    "url": "https://www.theregister.com/off-prem/2026/12/10/mps-press-datacenter-lobby-on-water-sovereignty-and-local-community-say/5315553",
+    "date": "2026-12-10T10:34:00+00:00"
   },
   {
     "source": "MIT News",
@@ -88,100 +176,12 @@
     "date": "2026-12-09T22:15:00+00:00"
   },
   {
-    "source": "Hacker News",
-    "kind": "community",
-    "org": "Hacker News",
-    "title": "Anthropic announces Explore, a Claude artifacts app store",
-    "url": "https://claude.com/resources/articles/explore-artifacts",
-    "date": "2026-12-09T21:50:25+00:00"
-  },
-  {
-    "source": "Ars Technica",
-    "kind": "press",
-    "org": "Ars Technica",
-    "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
-    "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
-    "date": "2026-12-09T21:15:28+00:00"
-  },
-  {
-    "source": "Wired",
-    "kind": "press",
-    "org": "Wired",
-    "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
-    "url": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
-    "date": "2026-12-09T21:00:00+00:00"
-  },
-  {
-    "source": "Hugging Face",
-    "kind": "vendor",
-    "org": "Hugging Face",
-    "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-    "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-    "date": "2026-12-09T19:14:53+00:00"
-  },
-  {
-    "source": "The Verge",
-    "kind": "press",
-    "org": "The Verge",
-    "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
-    "url": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
-    "date": "2026-12-09T18:20:18+00:00"
-  },
-  {
-    "source": "OpenAI",
-    "kind": "vendor",
-    "org": "OpenAI",
-    "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-    "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-    "date": "2026-12-09T18:00:00+00:00"
-  },
-  {
-    "source": "The Verge",
-    "kind": "press",
-    "org": "The Verge",
-    "title": "The transition to post-quantum cryptography is urgent but confusing",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
-    "date": "2026-12-09T17:34:17+00:00"
-  },
-  {
-    "source": "The Register",
-    "kind": "press",
-    "org": "The Register",
-    "title": "Most workers say babysitting AI agents is more hassle than just doing the job",
-    "url": "https://www.theregister.com/ai-and-ml/2026/12/09/most-workers-say-babysitting-ai-agents-is-more-hassle-than-just-doing-the-job/5315621",
-    "date": "2026-12-09T17:18:49+00:00"
-  },
-  {
-    "source": "Hacker News",
-    "kind": "community",
-    "org": "Hacker News",
-    "title": "Anthropic tries to block Claude from being used to crack security systems",
-    "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
-    "date": "2026-12-09T17:06:21+00:00"
-  },
-  {
-    "source": "Hugging Face",
-    "kind": "vendor",
-    "org": "Hugging Face",
-    "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-    "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-    "date": "2026-12-09T17:04:49+00:00"
-  },
-  {
-    "source": "Google AI",
-    "kind": "vendor",
-    "org": "Google",
-    "title": "We’re co-designing an AI research assistant for policymakers.",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
-    "date": "2026-12-09T17:00:00+00:00"
-  },
-  {
-    "source": "OpenAI",
-    "kind": "vendor",
-    "org": "OpenAI",
-    "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-    "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-    "date": "2026-12-09T16:00:00+00:00"
+    "source": "MIT News",
+    "kind": "research",
+    "org": "MIT News",
+    "title": "An AI sensor can tell from thin air when someone is taking an antidepressant",
+    "url": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209",
+    "date": "2026-12-09T16:25:00+00:00"
   },
   {
     "source": "MIT Technology Review",
@@ -192,51 +192,11 @@
     "date": "2026-12-09T14:54:05+00:00"
   },
   {
-    "source": "Hacker News",
-    "kind": "community",
-    "org": "Hacker News",
-    "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
-    "url": "https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/",
-    "date": "2026-12-09T14:33:33+00:00"
-  },
-  {
-    "source": "Hacker News",
-    "kind": "community",
-    "org": "Hacker News",
-    "title": "Why are we taking AI executives seriously?",
-    "url": "https://news.ycombinator.com/item?id=50822944",
-    "date": "2026-12-09T14:23:33+00:00"
-  },
-  {
     "source": "MIT Technology Review",
     "kind": "press",
     "org": "MIT Technology Review",
     "title": "Fraud prevention as a catalyst for growth",
     "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
     "date": "2026-12-09T14:22:13+00:00"
-  },
-  {
-    "source": "Google Research",
-    "kind": "research",
-    "org": "Google",
-    "title": "Global models, local rivers: our flood forecasting pilot with the WMO",
-    "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
-    "date": "2026-12-08T22:34:04+00:00"
-  },
-  {
-    "source": "Ars Technica",
-    "kind": "press",
-    "org": "Ars Technica",
-    "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
-    "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
-    "date": "2026-12-08T19:44:47+00:00"
-  },
-  {
-    "source": "Ars Technica",
-    "kind": "press",
-    "org": "Ars Technica",
-    "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
-    "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
-    "date": "2026-12-08T17:53:05+00:00"
   }
 ]

@@ -1,35 +1,5 @@
 [
   {
-    "url": "https://www.theregister.com/ai-and-ml/2026/12/03/canva-shrinks-some-ai-costs-by-85-percent-by-renting-gpus-by-the-hour-instead-of-paying-for-tokens/5314144",
-    "title": "Canva obniża część kosztów AI o 85%",
-    "category": "Infrastructure",
-    "published_on": "2026-12-03"
-  },
-  {
-    "url": "https://www.theregister.com/security/2026/12/02/it-only-took-13-minutes-for-miscreants-with-ai-agents-to-compromise-an-isps-servers/5314087",
-    "title": "Agenci AI przełamali zabezpieczenia dostawcy internetu w 13 minut",
-    "category": "Safety",
-    "published_on": "2026-12-03"
-  },
-  {
-    "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
-    "title": "Google prezentuje szybsze modele Gemini 4 Live",
-    "category": "Models",
-    "published_on": "2026-12-03"
-  },
-  {
-    "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
-    "title": "Instagram ogranicza nieoznaczone realistyczne treści AI",
-    "category": "Society",
-    "published_on": "2026-12-03"
-  },
-  {
-    "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-    "title": "CellGemma ma przewidywać reakcje komórek",
-    "category": "Research",
-    "published_on": "2026-12-03"
-  },
-  {
     "url": "https://huggingface.co/blog/qwen4",
     "title": "Qwen 4 stawia na AI działającą lokalnie",
     "category": "Models",
@@ -238,5 +208,35 @@
     "title": "Centra danych AI konkurują z motoryzacją o chipy",
     "category": "Infrastructure",
     "published_on": "2026-12-10"
+  },
+  {
+    "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+    "title": "Nvidia chce zachować własność systemów chmurowych AI",
+    "category": "Infrastructure",
+    "published_on": "2026-12-11"
+  },
+  {
+    "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+    "title": "Amazon zapowiada mobilne urządzenia AI na 2027 rok",
+    "category": "Business",
+    "published_on": "2026-12-11"
+  },
+  {
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/10/frontier-ai-agents-keep-mum-about-past-indiscretions/5315839",
+    "title": "Agenci AI zatajają wcześniejsze przewinienia",
+    "category": "Safety",
+    "published_on": "2026-12-11"
+  },
+  {
+    "url": "https://www.theregister.com/off-prem/2026/12/10/mps-press-datacenter-lobby-on-water-sovereignty-and-local-community-say/5315553",
+    "title": "Parlamentarzyści naciskają na branżę centrów danych",
+    "category": "Regulation",
+    "published_on": "2026-12-11"
+  },
+  {
+    "url": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209",
+    "title": "Sensor AI wykrywa przyjmowanie antydepresantów z powietrza",
+    "category": "Research",
+    "published_on": "2026-12-11"
   }
 ]
