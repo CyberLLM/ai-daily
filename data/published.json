@@ -1,35 +1,5 @@
 [
   {
-    "url": "https://huggingface.co/blog/qwen4",
-    "title": "Qwen 4 stawia na AI działającą lokalnie",
-    "category": "Models",
-    "published_on": "2026-12-04"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-    "title": "Senator Warren oskarża Jensena Huanga o kłamstwo",
-    "category": "Regulation",
-    "published_on": "2026-12-04"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
-    "title": "Startupy vibe codingu sięgają po reklamy",
-    "category": "Business",
-    "published_on": "2026-12-04"
-  },
-  {
-    "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
-    "title": "Amazon zaostrza zasady dla zabawek AI",
-    "category": "Safety",
-    "published_on": "2026-12-04"
-  },
-  {
-    "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
-    "title": "MedGemma 2 dla twórców medycznej AI",
-    "category": "Research",
-    "published_on": "2026-12-04"
-  },
-  {
     "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
     "title": "Przychody OpenAI zbliżają się do 50 mld dolarów",
     "category": "Business",
@@ -238,5 +208,35 @@
     "title": "Sensor AI wykrywa przyjmowanie antydepresantów z powietrza",
     "category": "Research",
     "published_on": "2026-12-11"
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+    "title": "GPT-6.3 Astra natywnie analizuje obraz i dźwięk",
+    "category": "Models",
+    "published_on": "2026-12-12"
+  },
+  {
+    "url": "https://www.theregister.com/systems/2026/12/11/meta-nvidia-team-up-to-juice-pytorch-training-performance-for-muse/5316245",
+    "title": "Meta i Nvidia przyspieszają trening w PyTorch",
+    "category": "Infrastructure",
+    "published_on": "2026-12-12"
+  },
+  {
+    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "title": "Model OpenAI pomógł znaleźć 146 błędów Firefoksa",
+    "category": "Safety",
+    "published_on": "2026-12-12"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+    "title": "Robot dostawczy, który zmienia kształt",
+    "category": "Robotics",
+    "published_on": "2026-12-12"
+  },
+  {
+    "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+    "title": "AI wsparła milion badań przesiewowych wzroku",
+    "category": "Society",
+    "published_on": "2026-12-12"
   }
 ]
