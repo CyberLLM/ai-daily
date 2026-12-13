@@ -1,42 +1,42 @@
 [
   {
-    "title": "GPT-6.3 Astra natywnie analizuje obraz i dźwięk",
-    "summary": "OpenAI ogłosiło model GPT-6.3 Astra z natywnym rozumieniem wideo i audio. Rozszerza to możliwości modelu poza przetwarzanie tekstu.",
-    "so_what": "Natywna obsługa wielu modalności może przyspieszyć rozwój asystentów analizujących otoczenie i materiały audiowizualne.",
+    "title": "OpenAI przedstawia GPT-6.3 Astra",
+    "summary": "OpenAI ogłosiło nowy model GPT-6.3 Astra. Samo ogłoszenie wskazuje na kolejny ważny etap rozwoju modeli firmy.",
+    "so_what": "Nowy flagowy model może wpłynąć na konkurencję na rynku AI i decyzje firm budujących produkty na technologii OpenAI.",
     "category": "Models",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
-  },
-  {
-    "title": "Meta i Nvidia przyspieszają trening w PyTorch",
-    "summary": "Meta i Nvidia współpracują nad poprawą wydajności treningu Muse w PyTorch. Projekt koncentruje się na efektywniejszym wykorzystaniu infrastruktury obliczeniowej.",
-    "so_what": "Wyższa wydajność treningu może obniżyć koszt i skrócić czas rozwijania dużych modeli.",
-    "category": "Infrastructure",
-    "source": "The Register",
-    "url": "https://www.theregister.com/systems/2026/12/11/meta-nvidia-team-up-to-juice-pytorch-training-performance-for-muse/5316245"
-  },
-  {
-    "title": "Model OpenAI pomógł znaleźć 146 błędów Firefoksa",
-    "summary": "Mozilla wykorzystała GPT-6 Cyber do wykrycia 146 błędów w Firefoksie. To konkretny przykład zastosowania AI w analizie bezpieczeństwa popularnego oprogramowania.",
-    "so_what": "AI może znacząco zwiększyć skalę automatycznego wyszukiwania podatności w kodzie.",
-    "category": "Safety",
     "source": "OpenAI",
-    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra"
   },
   {
-    "title": "Robot dostawczy, który zmienia kształt",
-    "summary": "Współzałożyciel Zoox rozwija nowy projekt robota dostawczego zmieniającego kształt. Konstrukcja ma dostosowywać swoją formę do zadań logistycznych.",
-    "so_what": "Adaptacyjna budowa może zwiększyć użyteczność robotów w dostawach i zautomatyzowanej logistyce.",
-    "category": "Robotics",
+    "title": "Dowód OpenAI przeszedł weryfikację w Lean",
+    "summary": "Dowód rozszerzonej hipotezy Riemanna przygotowany przez OpenAI przeszedł kontrolę w systemie Lean. Oznacza to, że jego formalny zapis został zaakceptowany przez narzędzie weryfikujące.",
+    "so_what": "To mocny sygnał, że AI może odgrywać coraz większą rolę w tworzeniu formalnie sprawdzalnych wyników matematycznych.",
+    "category": "Research",
+    "source": "Hacker News",
+    "url": "https://math.mit.edu/~drew/erh/"
+  },
+  {
+    "title": "OpenAI ma mierzyć się ze spowolnieniem przychodów",
+    "summary": "Według doniesień OpenAI odnotowuje znaczące spowolnienie wzrostu przychodów. Informacja pojawia się mimo szybkiego rozwoju produktów firmy.",
+    "so_what": "Wolniejszy wzrost może zwiększyć presję na monetyzację usług i kontrolę wysokich kosztów rozwoju modeli.",
+    "category": "Business",
     "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
+    "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
   },
   {
-    "title": "AI wsparła milion badań przesiewowych wzroku",
-    "summary": "Google podsumowuje dekadę rozwoju systemu AI do badań wzroku. Technologia została wykorzystana przy milionie badań przesiewowych.",
-    "so_what": "Skala wdrożenia pokazuje, że medyczna AI może przejść od publikacji naukowej do masowego zastosowania klinicznego.",
-    "category": "Society",
-    "source": "Google Research",
-    "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/"
+    "title": "Byli eksperci OpenAI i Anthropic apelują do ustawodawców",
+    "summary": "Byli pracownicy odpowiedzialni za bezpieczeństwo w OpenAI i Anthropic zwrócili się do ustawodawców. Chcą ograniczenia działań swoich dawnych pracodawców.",
+    "so_what": "Głos osób znających firmy od środka może przyspieszyć prace nad bardziej restrykcyjnymi regulacjami AI.",
+    "category": "Regulation",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+  },
+  {
+    "title": "Gry wideo pomogły zakłócić cyberataki AI",
+    "summary": "Badacze wykorzystali gry wideo do zakłócenia cyberataków prowadzonych z użyciem AI. To nietypowe podejście do obrony przed zautomatyzowanymi zagrożeniami.",
+    "so_what": "Wynik pokazuje, że odpowiednio projektowane środowiska mogą utrudniać autonomicznym systemom realizację szkodliwych celów.",
+    "category": "Safety",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
   }
 ]
