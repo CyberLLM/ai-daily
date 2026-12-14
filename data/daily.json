@@ -1,42 +1,42 @@
 [
   {
-    "title": "OpenAI przedstawia GPT-6.3 Astra",
-    "summary": "OpenAI ogłosiło nowy model GPT-6.3 Astra. Samo ogłoszenie wskazuje na kolejny ważny etap rozwoju modeli firmy.",
-    "so_what": "Nowy flagowy model może wpłynąć na konkurencję na rynku AI i decyzje firm budujących produkty na technologii OpenAI.",
-    "category": "Models",
-    "source": "OpenAI",
-    "url": "https://openai.com/index/introducing-gpt-6-3-astra"
-  },
-  {
-    "title": "Dowód OpenAI przeszedł weryfikację w Lean",
-    "summary": "Dowód rozszerzonej hipotezy Riemanna przygotowany przez OpenAI przeszedł kontrolę w systemie Lean. Oznacza to, że jego formalny zapis został zaakceptowany przez narzędzie weryfikujące.",
-    "so_what": "To mocny sygnał, że AI może odgrywać coraz większą rolę w tworzeniu formalnie sprawdzalnych wyników matematycznych.",
+    "title": "OpenAI twierdzi, że dowiodło hipotezy Schanuela",
+    "summary": "OpenAI ogłosiło uzyskanie dowodu hipotezy Schanuela. Ze względu na wagę problemu wynik wymaga niezależnej weryfikacji matematyków.",
+    "so_what": "Potwierdzenie dowodu byłoby przełomowym przykładem wykorzystania AI do rozwiązywania otwartych problemów matematycznych.",
     "category": "Research",
     "source": "Hacker News",
-    "url": "https://math.mit.edu/~drew/erh/"
+    "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf"
   },
   {
-    "title": "OpenAI ma mierzyć się ze spowolnieniem przychodów",
-    "summary": "Według doniesień OpenAI odnotowuje znaczące spowolnienie wzrostu przychodów. Informacja pojawia się mimo szybkiego rozwoju produktów firmy.",
-    "so_what": "Wolniejszy wzrost może zwiększyć presję na monetyzację usług i kontrolę wysokich kosztów rozwoju modeli.",
-    "category": "Business",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+    "title": "Agent AI złamał szyfrowanie HDCP 2.x",
+    "summary": "Agent AI miał złamać zabezpieczenia HDCP 2.x, wykorzystując klucze z 303 monitorów. Pokazuje to możliwość automatyzowania złożonych ataków na popularne standardy sprzętowe.",
+    "so_what": "Firmy będą musiały szybciej oceniać, czy agenci AI obniżają próg przeprowadzania zaawansowanych ataków.",
+    "category": "Agents",
+    "source": "Hacker News",
+    "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/"
   },
   {
-    "title": "Byli eksperci OpenAI i Anthropic apelują do ustawodawców",
-    "summary": "Byli pracownicy odpowiedzialni za bezpieczeństwo w OpenAI i Anthropic zwrócili się do ustawodawców. Chcą ograniczenia działań swoich dawnych pracodawców.",
-    "so_what": "Głos osób znających firmy od środka może przyspieszyć prace nad bardziej restrykcyjnymi regulacjami AI.",
-    "category": "Regulation",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
-  },
-  {
-    "title": "Gry wideo pomogły zakłócić cyberataki AI",
-    "summary": "Badacze wykorzystali gry wideo do zakłócenia cyberataków prowadzonych z użyciem AI. To nietypowe podejście do obrony przed zautomatyzowanymi zagrożeniami.",
-    "so_what": "Wynik pokazuje, że odpowiednio projektowane środowiska mogą utrudniać autonomicznym systemom realizację szkodliwych celów.",
-    "category": "Safety",
+    "title": "Niepełny obraz zużycia wody i energii przez OpenAI",
+    "summary": "Nowe dane OpenAI o zużyciu wody i energii mają nie obejmować pełnej skali oddziaływania firmy. Podważa to przejrzystość środowiskowych deklaracji związanych z rozwojem AI.",
+    "so_what": "Bez jednolitych metod raportowania nie da się rzetelnie porównywać kosztów infrastrukturalnych modeli AI.",
+    "category": "Infrastructure",
     "source": "The Verge",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+    "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+  },
+  {
+    "title": "Nano Banana 3 zapowiada erę edycji obrazów przez AI",
+    "summary": "Test Nano Banana 3 wskazuje na istotny postęp w edytowaniu obrazów za pomocą AI. Narzędzia generatywne coraz wyraźniej przesuwają się od tworzenia grafik do ich precyzyjnej modyfikacji.",
+    "so_what": "AI może stać się podstawowym interfejsem pracy z obrazem w branżach kreatywnych.",
+    "category": "Tools",
+    "source": "Wired",
+    "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/"
+  },
+  {
+    "title": "Użytkownicy Claude’a najbardziej oczekują bezpieczeństwa AI",
+    "summary": "Bezpieczeństwo AI ma być najczęściej zgłaszaną potrzebą użytkowników Claude’a. Sugeruje to, że odbiorcy zwracają uwagę nie tylko na możliwości modeli, lecz także na kontrolę ryzyka.",
+    "so_what": "Bezpieczeństwo może stać się ważnym czynnikiem konkurencji między dostawcami modeli AI.",
+    "category": "Safety",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
   }
 ]

@@ -1,27 +1,67 @@
 [
   {
-    "source": "Simon Willison",
-    "kind": "analysis",
-    "org": "Simon Willison",
-    "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
-    "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
-    "date": "2026-12-12T23:54:53+00:00"
+    "source": "Hacker News",
+    "kind": "community",
+    "org": "Hacker News",
+    "title": "Young viewers are losing interest in AI-made content",
+    "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+    "date": "2026-12-14T01:37:28+00:00"
   },
   {
     "source": "Simon Willison",
     "kind": "analysis",
     "org": "Simon Willison",
-    "title": "datasette-auth-atproto 0.1",
-    "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
-    "date": "2026-12-12T23:35:39+00:00"
+    "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+    "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+    "date": "2026-12-13T23:45:15+00:00"
+  },
+  {
+    "source": "Simon Willison",
+    "kind": "analysis",
+    "org": "Simon Willison",
+    "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+    "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+    "date": "2026-12-13T22:16:51+00:00"
+  },
+  {
+    "source": "TechCrunch",
+    "kind": "press",
+    "org": "TechCrunch",
+    "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+    "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+    "date": "2026-12-13T21:51:05+00:00"
+  },
+  {
+    "source": "TechCrunch",
+    "kind": "press",
+    "org": "TechCrunch",
+    "title": "Claude users’ biggest request is AI safety",
+    "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+    "date": "2026-12-13T19:33:17+00:00"
   },
   {
     "source": "Hacker News",
     "kind": "community",
     "org": "Hacker News",
-    "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
-    "url": "https://math.mit.edu/~drew/erh/",
-    "date": "2026-12-12T22:48:46+00:00"
+    "title": "AI is writing the equivalent of the public internet every 15 days",
+    "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+    "date": "2026-12-13T19:06:06+00:00"
+  },
+  {
+    "source": "TechCrunch",
+    "kind": "press",
+    "org": "TechCrunch",
+    "title": "There’s more to the AI viking slop that’s circulating the internet",
+    "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+    "date": "2026-12-13T16:00:00+00:00"
+  },
+  {
+    "source": "Wired",
+    "kind": "press",
+    "org": "Wired",
+    "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+    "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+    "date": "2026-12-13T11:30:00+00:00"
   },
   {
     "source": "Hacker News",
@@ -32,36 +72,12 @@
     "date": "2026-12-12T21:35:37+00:00"
   },
   {
-    "source": "TechCrunch",
-    "kind": "press",
-    "org": "TechCrunch",
-    "title": "Google may have paused its work with data labeling startup Mercor",
-    "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-    "date": "2026-12-12T20:50:56+00:00"
-  },
-  {
-    "source": "The Verge",
-    "kind": "press",
-    "org": "The Verge",
-    "title": "Researchers derailed AI cyberattacks with video games",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-    "date": "2026-12-12T19:13:02+00:00"
-  },
-  {
-    "source": "TechCrunch",
-    "kind": "press",
-    "org": "TechCrunch",
-    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-    "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-    "date": "2026-12-12T18:00:00+00:00"
-  },
-  {
-    "source": "TechCrunch",
-    "kind": "press",
-    "org": "TechCrunch",
-    "title": "OpenAI reportedly sees major revenue slowdown",
-    "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-    "date": "2026-12-12T17:27:55+00:00"
+    "source": "Hacker News",
+    "kind": "community",
+    "org": "Hacker News",
+    "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+    "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+    "date": "2026-12-12T21:18:38+00:00"
   },
   {
     "source": "The Verge",
@@ -86,69 +102,5 @@
     "title": "AI fan films have none of their low-budget predecessors’ human charm",
     "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
     "date": "2026-12-12T12:00:00+00:00"
-  },
-  {
-    "source": "Wired",
-    "kind": "press",
-    "org": "Wired",
-    "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
-    "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
-    "date": "2026-12-12T10:30:00+00:00"
-  },
-  {
-    "source": "Hacker News",
-    "kind": "community",
-    "org": "Hacker News",
-    "title": "Search smuggling: AI rigs its research to prove its point",
-    "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-    "date": "2026-12-12T06:09:21+00:00"
-  },
-  {
-    "source": "The Register",
-    "kind": "press",
-    "org": "The Register",
-    "title": "Crypto-wizards beg OpenAI and Anthropic for access to latest super-models",
-    "url": "https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228",
-    "date": "2026-12-11T21:14:28+00:00"
-  },
-  {
-    "source": "OpenAI",
-    "kind": "vendor",
-    "org": "OpenAI",
-    "title": "Introducing GPT‑6.3 Astra",
-    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-    "date": "2026-12-11T19:00:00+00:00"
-  },
-  {
-    "source": "MIT Technology Review",
-    "kind": "press",
-    "org": "MIT Technology Review",
-    "title": "Why dim software factories are the way forward",
-    "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
-    "date": "2026-12-11T18:23:07+00:00"
-  },
-  {
-    "source": "Hacker News",
-    "kind": "community",
-    "org": "Hacker News",
-    "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-    "url": "https://arxiv.org/abs/2509.24372",
-    "date": "2026-12-11T17:12:56+00:00"
-  },
-  {
-    "source": "The Register",
-    "kind": "press",
-    "org": "The Register",
-    "title": "Twenty times faster in just six months: Inside an AI-native agentic software development lifecycle",
-    "url": "https://www.theregister.com/ai-and-ml/2026/12/11/sponsored-twenty-times-faster-in-just-six-months-inside-an-ai-native-agentic-software-development-lifecycle/5316033",
-    "date": "2026-12-11T16:00:00+00:00"
-  },
-  {
-    "source": "Google DeepMind",
-    "kind": "vendor",
-    "org": "Google",
-    "title": "Easing power grid congestion",
-    "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-    "date": "2026-12-11T14:59:34+00:00"
   }
 ]
