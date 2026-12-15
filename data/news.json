@@ -1,106 +1,170 @@
 [
   {
-    "source": "Hacker News",
-    "kind": "community",
-    "org": "Hacker News",
-    "title": "Young viewers are losing interest in AI-made content",
-    "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
-    "date": "2026-12-14T01:37:28+00:00"
+    "source": "TechCrunch",
+    "kind": "press",
+    "org": "TechCrunch",
+    "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
+    "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+    "date": "2026-12-15T00:46:47+00:00"
+  },
+  {
+    "source": "The Register",
+    "kind": "press",
+    "org": "The Register",
+    "title": "Pack a parachute: OpenAI Skydive aims to get you jumping into agentic PC ops",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/15/pack-a-parachute-openai-skydive-aims-to-get-you-jumping-into-agentic-pc-ops/5316574",
+    "date": "2026-12-15T00:02:29+00:00"
   },
   {
     "source": "Simon Willison",
     "kind": "analysis",
     "org": "Simon Willison",
-    "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
-    "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
-    "date": "2026-12-13T23:45:15+00:00"
+    "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+    "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+    "date": "2026-12-14T23:52:55+00:00"
   },
   {
     "source": "Simon Willison",
     "kind": "analysis",
     "org": "Simon Willison",
-    "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-    "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-    "date": "2026-12-13T22:16:51+00:00"
+    "title": "Quoting Sarah Drasner",
+    "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+    "date": "2026-12-14T23:01:10+00:00"
+  },
+  {
+    "source": "The Register",
+    "kind": "press",
+    "org": "The Register",
+    "title": "Meta is ripping books apart to scan them in a desperate bid to catch up with AI competitors",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/14/meta-is-ripping-books-apart-to-scan-them-in-a-desperate-bid-to-catch-up-with-ai-competitors/5316523",
+    "date": "2026-12-14T22:02:00+00:00"
+  },
+  {
+    "source": "Hugging Face",
+    "kind": "vendor",
+    "org": "Hugging Face",
+    "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+    "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+    "date": "2026-12-14T21:49:44+00:00"
   },
   {
     "source": "TechCrunch",
     "kind": "press",
     "org": "TechCrunch",
-    "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-    "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-    "date": "2026-12-13T21:51:05+00:00"
+    "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+    "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+    "date": "2026-12-14T20:41:52+00:00"
+  },
+  {
+    "source": "OpenAI",
+    "kind": "vendor",
+    "org": "OpenAI",
+    "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+    "url": "https://openai.com/index/norad-tracks-santa-2026",
+    "date": "2026-12-14T20:00:00+00:00"
   },
   {
     "source": "TechCrunch",
     "kind": "press",
     "org": "TechCrunch",
-    "title": "Claude users’ biggest request is AI safety",
-    "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-    "date": "2026-12-13T19:33:17+00:00"
-  },
-  {
-    "source": "Hacker News",
-    "kind": "community",
-    "org": "Hacker News",
-    "title": "AI is writing the equivalent of the public internet every 15 days",
-    "url": "https://www.sid.ai/research/llm-output-vs-human-text",
-    "date": "2026-12-13T19:06:06+00:00"
-  },
-  {
-    "source": "TechCrunch",
-    "kind": "press",
-    "org": "TechCrunch",
-    "title": "There’s more to the AI viking slop that’s circulating the internet",
-    "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
-    "date": "2026-12-13T16:00:00+00:00"
-  },
-  {
-    "source": "Wired",
-    "kind": "press",
-    "org": "Wired",
-    "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
-    "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
-    "date": "2026-12-13T11:30:00+00:00"
-  },
-  {
-    "source": "Hacker News",
-    "kind": "community",
-    "org": "Hacker News",
-    "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
-    "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
-    "date": "2026-12-12T21:35:37+00:00"
-  },
-  {
-    "source": "Hacker News",
-    "kind": "community",
-    "org": "Hacker News",
-    "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-    "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
-    "date": "2026-12-12T21:18:38+00:00"
+    "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+    "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+    "date": "2026-12-14T19:38:11+00:00"
   },
   {
     "source": "The Verge",
     "kind": "press",
     "org": "The Verge",
-    "title": "OpenAI’s new water and power numbers are missing the big picture",
-    "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-    "date": "2026-12-12T17:24:57+00:00"
-  },
-  {
-    "source": "Wired",
-    "kind": "press",
-    "org": "Wired",
-    "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
-    "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
-    "date": "2026-12-12T13:00:00+00:00"
+    "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+    "date": "2026-12-14T19:00:00+00:00"
   },
   {
     "source": "The Verge",
     "kind": "press",
     "org": "The Verge",
-    "title": "AI fan films have none of their low-budget predecessors’ human charm",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-    "date": "2026-12-12T12:00:00+00:00"
+    "title": "Apple’s iOS 27.3 update expands Siri AI",
+    "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+    "date": "2026-12-14T18:32:19+00:00"
+  },
+  {
+    "source": "MIT Technology Review",
+    "kind": "press",
+    "org": "MIT Technology Review",
+    "title": "The AI clone economy",
+    "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+    "date": "2026-12-14T18:07:49+00:00"
+  },
+  {
+    "source": "OpenAI",
+    "kind": "vendor",
+    "org": "OpenAI",
+    "title": "Meet Skydive",
+    "url": "https://openai.com/index/meet-skydive",
+    "date": "2026-12-14T18:00:00+00:00"
+  },
+  {
+    "source": "MIT News",
+    "kind": "research",
+    "org": "MIT News",
+    "title": "Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing",
+    "url": "https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214",
+    "date": "2026-12-14T18:00:00+00:00"
+  },
+  {
+    "source": "The Verge",
+    "kind": "press",
+    "org": "The Verge",
+    "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+    "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+    "date": "2026-12-14T17:37:01+00:00"
+  },
+  {
+    "source": "NVIDIA",
+    "kind": "vendor",
+    "org": "NVIDIA",
+    "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+    "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+    "date": "2026-12-14T17:00:57+00:00"
+  },
+  {
+    "source": "Ars Technica",
+    "kind": "press",
+    "org": "Ars Technica",
+    "title": "The free Gemini Agent begins rolling out in Gemini app today",
+    "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+    "date": "2026-12-14T17:00:04+00:00"
+  },
+  {
+    "source": "Ars Technica",
+    "kind": "press",
+    "org": "Ars Technica",
+    "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
+    "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+    "date": "2026-12-14T12:00:59+00:00"
+  },
+  {
+    "source": "Wired",
+    "kind": "press",
+    "org": "Wired",
+    "title": "That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
+    "url": "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/",
+    "date": "2026-12-14T12:00:00+00:00"
+  },
+  {
+    "source": "Wired",
+    "kind": "press",
+    "org": "Wired",
+    "title": "Is Your AI Employee Struggling? Try Saying ‘I Love You’",
+    "url": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/",
+    "date": "2026-12-14T11:30:00+00:00"
+  },
+  {
+    "source": "MIT Technology Review",
+    "kind": "press",
+    "org": "MIT Technology Review",
+    "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+    "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+    "date": "2026-12-14T10:00:00+00:00"
   }
 ]

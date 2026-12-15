@@ -1,35 +1,5 @@
 [
   {
-    "url": "https://www.theregister.com/channel/2026/12/07/infosys-founder-says-not-hiring-entry-level-staff-due-to-ai-is-a-business-killer/5314871",
-    "title": "Nie zatrudniając juniorów przez AI, firmy ryzykują przyszłość",
-    "category": "Business",
-    "published_on": "2026-12-07"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-    "title": "Startup od vibe codingu zamyka kreator aplikacji",
-    "category": "Business",
-    "published_on": "2026-12-07"
-  },
-  {
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-    "title": "Apple może stworzyć sklep z agentami AI",
-    "category": "Agents",
-    "published_on": "2026-12-07"
-  },
-  {
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
-    "title": "YouTube odbiera monetyzację muzyce generowanej przez AI",
-    "category": "Society",
-    "published_on": "2026-12-07"
-  },
-  {
-    "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
-    "title": "Niejasne komunikaty podsycają obawy o AI i szyfrowanie",
-    "category": "Safety",
-    "published_on": "2026-12-07"
-  },
-  {
     "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
     "title": "Tajna umowa Nvidii z regulatorami w Pekinie",
     "category": "Regulation",
@@ -238,5 +208,35 @@
     "title": "Użytkownicy Claude’a najbardziej oczekują bezpieczeństwa AI",
     "category": "Safety",
     "published_on": "2026-12-14"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+    "title": "Oracle deklaruje finansowanie infrastruktury AI do 2030 roku",
+    "category": "Infrastructure",
+    "published_on": "2026-12-15"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+    "title": "Perplexity pozyskuje kapitał przy wycenie 35 mld dolarów",
+    "category": "Business",
+    "published_on": "2026-12-15"
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+    "title": "Skydive ma przyspieszyć obsługę komputera przez ChatGPT",
+    "category": "Agents",
+    "published_on": "2026-12-15"
+  },
+  {
+    "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+    "title": "Żądania AI kompilowane do samoweryfikujących się programów",
+    "category": "Research",
+    "published_on": "2026-12-15"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+    "title": "Lekarze zarabiają 500 dolarów za godzinę na tworzeniu klonów AI",
+    "category": "Society",
+    "published_on": "2026-12-15"
   }
 ]
