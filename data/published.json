@@ -1,35 +1,5 @@
 [
   {
-    "url": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
-    "title": "Zanieczyszczenia centrów danych widoczne z kosmosu",
-    "category": "Infrastructure",
-    "published_on": "2026-12-09"
-  },
-  {
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-    "title": "Claude z ograniczeniami w badaniach nad kryptografią",
-    "category": "Safety",
-    "published_on": "2026-12-09"
-  },
-  {
-    "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
-    "title": "Amazon ponownie wdraża roboty dostawcze",
-    "category": "Robotics",
-    "published_on": "2026-12-09"
-  },
-  {
-    "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
-    "title": "Pozew o wykorzystywanie wiadomości przez Groka",
-    "category": "Business",
-    "published_on": "2026-12-09"
-  },
-  {
-    "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-    "title": "Twórca Pokémon Go zbudował model świata",
-    "category": "Models",
-    "published_on": "2026-12-09"
-  },
-  {
     "url": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
     "title": "System pomaga LLM-om dobierać strategię rozumowania",
     "category": "Research",
@@ -238,5 +208,35 @@
     "title": "Roboty muszą nauczyć się sprawnie poruszać",
     "category": "Robotics",
     "published_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165",
+    "title": "Cztery stany pozywają czołowe laboratoria AI",
+    "category": "Regulation",
+    "published_on": "2026-12-17"
+  },
+  {
+    "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+    "title": "Polityka AI w szkołach kosztuje Google miliard dolarów",
+    "category": "Business",
+    "published_on": "2026-12-17"
+  },
+  {
+    "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+    "title": "Google rozwija naturalne rozmowy z Gemini",
+    "category": "Models",
+    "published_on": "2026-12-17"
+  },
+  {
+    "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+    "title": "Rosja używała narzędzi AI do werbunku na wojnę",
+    "category": "Safety",
+    "published_on": "2026-12-17"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+    "title": "Dane potwierdzają dominację botów w internecie",
+    "category": "Society",
+    "published_on": "2026-12-17"
   }
 ]

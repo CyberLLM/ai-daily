@@ -1,42 +1,42 @@
 [
   {
-    "title": "Atak z użyciem AI sparaliżował Allstate",
-    "summary": "Allstate przyznało, że za poważną awarią technologiczną stały cyberataki wspomagane przez AI. Incydent pokazuje rosnącą skuteczność automatyzacji działań ofensywnych.",
-    "so_what": "Firmy muszą przygotować infrastrukturę i procedury reagowania na szybsze, skalowalne ataki wykorzystujące AI.",
-    "category": "Safety",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
+    "title": "Cztery stany pozywają czołowe laboratoria AI",
+    "summary": "Czterech stanowych prokuratorów generalnych zarzuca czołowym laboratoriom AI niebezpieczne działania. Zarzuty znalazły się we wspólnym pozwie.",
+    "so_what": "Sprawa może zwiększyć presję prawną na laboratoria, by zaostrzyły standardy bezpieczeństwa.",
+    "category": "Regulation",
+    "source": "The Register",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165"
   },
   {
-    "title": "The New York Times zawiera umowę licencyjną dotyczącą AI",
-    "summary": "The New York Times osiągnął z Google porozumienie licencyjne związane ze sztuczną inteligencją. To kolejny przypadek formalizowania zasad wykorzystania treści przez firmy rozwijające AI.",
-    "so_what": "Licencjonowanie może stać się podstawowym modelem dostępu firm AI do profesjonalnych treści wydawców.",
+    "title": "Polityka AI w szkołach kosztuje Google miliard dolarów",
+    "summary": "Twarde stanowisko Google wobec wyszukiwania opartego na AI w szkołach miało kosztować firmę miliard dolarów. Pokazuje to finansową skalę sporu o wdrażanie AI w edukacji.",
+    "so_what": "Zasady używania AI mogą już bezpośrednio przesądzać o kontraktach wartych miliardy dolarów.",
     "category": "Business",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
-  },
-  {
-    "title": "AI potraja koszty Wikipedii",
-    "summary": "Rosnące zapotrzebowanie na sprzęt potroiło koszty Wikipedii. Jednocześnie masowe pobieranie danych obciąża jej serwery.",
-    "so_what": "Rozwój AI przenosi część kosztów infrastrukturalnych na organizacje utrzymujące otwarte zasoby wiedzy.",
-    "category": "Infrastructure",
     "source": "Ars Technica",
-    "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/"
+    "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/"
   },
   {
-    "title": "Lyria 4 daje większą kontrolę nad muzyką generowaną przez AI",
-    "summary": "Zapowiedziano Lyria 4, nowe narzędzie AI do generowania muzyki. Jego wyróżnikiem ma być większa kontrola twórcza użytkownika.",
-    "so_what": "Generatory muzyki przesuwają się od prostego tworzenia utworów w stronę narzędzi do świadomej współprodukcji.",
+    "title": "Google rozwija naturalne rozmowy z Gemini",
+    "summary": "Google zaprezentowało Gemini Live 1 oraz Gemini Live Duplex 1. Modele mają przesuwać granice naturalnych rozmów z AI.",
+    "so_what": "Jakość konwersacji staje się jednym z głównych pól rywalizacji między dostawcami modeli AI.",
     "category": "Models",
-    "source": "Ars Technica",
-    "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/"
+    "source": "Google DeepMind",
+    "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
   },
   {
-    "title": "Roboty muszą nauczyć się sprawnie poruszać",
-    "summary": "AI poprawiła zdolność robotów do rozumowania i podejmowania decyzji. Wyzwaniem pozostaje przełożenie tych możliwości na sprawny ruch w świecie fizycznym.",
-    "so_what": "Dalszy rozwój robotyki zależy nie tylko od inteligentniejszych modeli, ale też od opanowania sterowania i działania w realnym otoczeniu.",
-    "category": "Robotics",
+    "title": "Rosja używała narzędzi AI do werbunku na wojnę",
+    "summary": "Rosja miała wykorzystywać narzędzia AI z Doliny Krzemowej do werbowania cudzoziemców. Celem było nakłonienie ich do walki w Ukrainie.",
+    "so_what": "Dostawcy AI muszą skuteczniej wykrywać użycie swoich narzędzi do manipulacji i rekrutacji wojennej.",
+    "category": "Safety",
+    "source": "Ars Technica",
+    "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/"
+  },
+  {
+    "title": "Dane potwierdzają dominację botów w internecie",
+    "summary": "Boty osiągnęły w internecie skalę, której nie można już uznać za marginalną. Analiza danych ma potwierdzać ich dominującą obecność.",
+    "so_what": "Serwisy internetowe będą musiały lepiej odróżniać ludzi od automatów i inaczej interpretować dane o aktywności.",
+    "category": "Society",
     "source": "MIT Technology Review",
-    "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/"
+    "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/"
   }
 ]

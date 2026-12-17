@@ -3,232 +3,224 @@
     "source": "TechCrunch",
     "kind": "press",
     "org": "TechCrunch",
-    "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-    "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-    "date": "2026-12-16T03:42:00+00:00"
-  },
-  {
-    "source": "The Register",
-    "kind": "press",
-    "org": "The Register",
-    "title": "OpenAI floats a technique that makes exploits become more effective as they run",
-    "url": "https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880",
-    "date": "2026-12-16T00:27:41+00:00"
+    "title": "How Higgsfield built a fast-growing business around AI video",
+    "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+    "date": "2026-12-17T04:53:24+00:00"
   },
   {
     "source": "TechCrunch",
     "kind": "press",
     "org": "TechCrunch",
-    "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-    "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-    "date": "2026-12-15T23:48:41+00:00"
+    "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+    "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+    "date": "2026-12-17T01:09:22+00:00"
   },
   {
     "source": "TechCrunch",
     "kind": "press",
     "org": "TechCrunch",
-    "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-    "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-    "date": "2026-12-15T23:35:00+00:00"
+    "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+    "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+    "date": "2026-12-17T00:21:58+00:00"
   },
   {
     "source": "Simon Willison",
     "kind": "analysis",
     "org": "Simon Willison",
-    "title": "datasette-agent-sandbox 0.1a0",
-    "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
-    "date": "2026-12-15T22:50:58+00:00"
-  },
-  {
-    "source": "Simon Willison",
-    "kind": "analysis",
-    "org": "Simon Willison",
-    "title": "datasette-secrets 0.3a1",
-    "url": "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
-    "date": "2026-12-15T22:27:05+00:00"
+    "title": "Datasette Enrichments (Datasette Advent Day 16)",
+    "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+    "date": "2026-12-16T23:54:15+00:00"
   },
   {
     "source": "Hacker News",
     "kind": "community",
     "org": "Hacker News",
-    "title": "AI was cheap until we couldn't work without it",
-    "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-    "date": "2026-12-15T21:57:34+00:00"
+    "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+    "url": "https://wisdomtable.ai/",
+    "date": "2026-12-16T23:02:25+00:00"
   },
   {
-    "source": "The Verge",
-    "kind": "press",
-    "org": "The Verge",
-    "title": "Gemini’s computer use is now free on Mac",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-    "date": "2026-12-15T21:45:14+00:00"
-  },
-  {
-    "source": "The Verge",
-    "kind": "press",
-    "org": "The Verge",
-    "title": "The New York Times reaches AI licensing deal with Google",
-    "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-    "date": "2026-12-15T21:09:49+00:00"
+    "source": "Simon Willison",
+    "kind": "analysis",
+    "org": "Simon Willison",
+    "title": "xkcd 3338: Internet Friends",
+    "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+    "date": "2026-12-16T22:17:40+00:00"
   },
   {
     "source": "The Register",
     "kind": "press",
     "org": "The Register",
-    "title": "I spy with my little AI",
-    "url": "https://www.theregister.com/ai-and-ml/2026/12/15/i-spy-with-my-little-ai/5316838",
-    "date": "2026-12-15T21:08:31+00:00"
+    "title": "AI's leading labs are acting unsafely, 4 state AGs say in group lawsuit",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165",
+    "date": "2026-12-16T22:06:52+00:00"
   },
   {
     "source": "Google Research",
     "kind": "research",
     "org": "Google",
-    "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
-    "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
-    "date": "2026-12-15T20:59:02+00:00"
+    "title": "Building planetary resilience against disease outbreaks",
+    "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
+    "date": "2026-12-16T21:50:44+00:00"
   },
   {
-    "source": "The Verge",
+    "source": "Wired",
     "kind": "press",
-    "org": "The Verge",
-    "title": "AI is getting smarter — and better at hiding what it’s up to",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
-    "date": "2026-12-15T19:00:00+00:00"
-  },
-  {
-    "source": "Ars Technica",
-    "kind": "press",
-    "org": "Ars Technica",
-    "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
-    "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
-    "date": "2026-12-15T18:49:20+00:00"
+    "org": "Wired",
+    "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
+    "url": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
+    "date": "2026-12-16T20:45:00+00:00"
   },
   {
     "source": "Google DeepMind",
     "kind": "vendor",
     "org": "Google",
-    "title": "Lyria 4: Evolving music generation into co-production",
-    "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-    "date": "2026-12-15T18:01:30+00:00"
-  },
-  {
-    "source": "Hugging Face",
-    "kind": "vendor",
-    "org": "Hugging Face",
-    "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-    "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-    "date": "2026-12-15T18:00:53+00:00"
+    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+    "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+    "date": "2026-12-16T20:03:38+00:00"
   },
   {
     "source": "Ars Technica",
     "kind": "press",
     "org": "Ars Technica",
-    "title": "Google announces Lyria 4 music AI with more \"creative control\"",
-    "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
-    "date": "2026-12-15T18:00:31+00:00"
+    "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+    "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+    "date": "2026-12-16T18:47:34+00:00"
   },
   {
-    "source": "OpenAI",
-    "kind": "vendor",
-    "org": "OpenAI",
-    "title": "The judgement bubble",
-    "url": "https://openai.com/index/the-judgement-bubble",
-    "date": "2026-12-15T18:00:00+00:00"
+    "source": "The Verge",
+    "kind": "press",
+    "org": "The Verge",
+    "title": "Google scraps plan to force schools to allow AI summaries to use search",
+    "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+    "date": "2026-12-16T18:20:59+00:00"
   },
   {
-    "source": "OpenAI",
-    "kind": "vendor",
-    "org": "OpenAI",
-    "title": "Dynamic Weird Machine Programming",
-    "url": "https://openai.com/index/dynamic-weird-machine-programming",
-    "date": "2026-12-15T18:00:00+00:00"
+    "source": "The Register",
+    "kind": "press",
+    "org": "The Register",
+    "title": "Nvidia cargo theft bust by Cali cops, $200M-plus in stolen chips recovered",
+    "url": "https://www.theregister.com/offbeat/2026/12/16/nvidia-cargo-theft-bust-by-cali-cops-200m-plus-in-stolen-chips-recovered/5317105",
+    "date": "2026-12-16T18:08:14+00:00"
+  },
+  {
+    "source": "Ars Technica",
+    "kind": "press",
+    "org": "Ars Technica",
+    "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+    "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+    "date": "2026-12-16T17:49:10+00:00"
+  },
+  {
+    "source": "Hacker News",
+    "kind": "community",
+    "org": "Hacker News",
+    "title": "Why I believe Anthropic is not trustworthy",
+    "url": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
+    "date": "2026-12-16T17:29:10+00:00"
+  },
+  {
+    "source": "Hacker News",
+    "kind": "community",
+    "org": "Hacker News",
+    "title": "Ask HN: Why is there such glee for AI subsuming humanity?",
+    "url": "https://news.ycombinator.com/item?id=50922488",
+    "date": "2026-12-16T17:10:35+00:00"
+  },
+  {
+    "source": "The Verge",
+    "kind": "press",
+    "org": "The Verge",
+    "title": "OpenAI thinks AI agents need to get simpler",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+    "date": "2026-12-16T16:33:19+00:00"
+  },
+  {
+    "source": "Hacker News",
+    "kind": "community",
+    "org": "Hacker News",
+    "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+    "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+    "date": "2026-12-16T16:24:50+00:00"
   },
   {
     "source": "Google AI",
     "kind": "vendor",
     "org": "Google",
-    "title": "A more helpful creative agent in Google Flow",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-    "date": "2026-12-15T18:00:00+00:00"
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "date": "2026-12-16T16:00:00+00:00"
   },
   {
-    "source": "Hacker News",
-    "kind": "community",
-    "org": "Hacker News",
-    "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-    "url": "https://jo3-l.dev/posts/chonky-sdk/",
-    "date": "2026-12-15T16:19:24+00:00"
+    "source": "MIT Technology Review",
+    "kind": "press",
+    "org": "MIT Technology Review",
+    "title": "Bots have taken over the internet. The data confirms it",
+    "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+    "date": "2026-12-16T14:00:00+00:00"
+  },
+  {
+    "source": "MIT Technology Review",
+    "kind": "press",
+    "org": "MIT Technology Review",
+    "title": "Modernizing enterprise infrastructure for AI",
+    "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+    "date": "2026-12-16T13:30:00+00:00"
+  },
+  {
+    "source": "The Verge",
+    "kind": "press",
+    "org": "The Verge",
+    "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+    "date": "2026-12-16T13:13:06+00:00"
   },
   {
     "source": "Hugging Face",
     "kind": "vendor",
     "org": "Hugging Face",
-    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-    "date": "2026-12-15T15:47:52+00:00"
-  },
-  {
-    "source": "Hacker News",
-    "kind": "community",
-    "org": "Hacker News",
-    "title": "Go Contributions in the LLM Era",
-    "url": "https://go.dev/blog/llm-era",
-    "date": "2026-12-15T14:53:47+00:00"
-  },
-  {
-    "source": "Wired",
-    "kind": "press",
-    "org": "Wired",
-    "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
-    "url": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
-    "date": "2026-12-15T10:00:00+00:00"
-  },
-  {
-    "source": "MIT Technology Review",
-    "kind": "press",
-    "org": "MIT Technology Review",
-    "title": "AI taught robots to think. Now they need to learn to move.",
-    "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-    "date": "2026-12-15T08:24:23+00:00"
-  },
-  {
-    "source": "Hacker News",
-    "kind": "community",
-    "org": "Hacker News",
-    "title": "Brazil's Nubank will provide an MCP server for AI agents",
-    "url": "https://nu-mcp.nubank.com.br/?lang=en",
-    "date": "2026-12-15T01:24:02+00:00"
-  },
-  {
-    "source": "MIT Technology Review",
-    "kind": "press",
-    "org": "MIT Technology Review",
-    "title": "We might be easier to clone than we think",
-    "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
-    "date": "2026-12-14T18:07:49+00:00"
-  },
-  {
-    "source": "MIT News",
-    "kind": "research",
-    "org": "MIT News",
-    "title": "Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing",
-    "url": "https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214",
-    "date": "2026-12-14T18:00:00+00:00"
+    "title": "Hugging Face Memo Series",
+    "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+    "date": "2026-12-16T12:20:44+00:00"
   },
   {
     "source": "Ars Technica",
     "kind": "press",
     "org": "Ars Technica",
-    "title": "The free Gemini Agent begins rolling out in Gemini app today",
-    "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
-    "date": "2026-12-14T17:00:04+00:00"
+    "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+    "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+    "date": "2026-12-16T12:15:53+00:00"
   },
   {
     "source": "Wired",
     "kind": "press",
     "org": "Wired",
-    "title": "That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
-    "url": "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/",
-    "date": "2026-12-14T12:00:00+00:00"
+    "title": "Meta’s Big Data Center Push Is Off to a Rocky Start",
+    "url": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
+    "date": "2026-12-16T11:45:00+00:00"
+  },
+  {
+    "source": "OpenAI",
+    "kind": "vendor",
+    "org": "OpenAI",
+    "title": "How Deutsche Telekom turns conversation into connection",
+    "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+    "date": "2026-12-16T00:00:00+00:00"
+  },
+  {
+    "source": "OpenAI",
+    "kind": "vendor",
+    "org": "OpenAI",
+    "title": "How Brex is testing Daybreak to speed up security reviews",
+    "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+    "date": "2026-12-16T00:00:00+00:00"
+  },
+  {
+    "source": "Hugging Face",
+    "kind": "vendor",
+    "org": "Hugging Face",
+    "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+    "url": "https://huggingface.co/blog/tokenizers-v1-release",
+    "date": "2026-12-16T00:00:00+00:00"
   }
 ]
