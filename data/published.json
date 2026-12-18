@@ -1,35 +1,5 @@
 [
   {
-    "url": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
-    "title": "System pomaga LLM-om dobierać strategię rozumowania",
-    "category": "Research",
-    "published_on": "2026-12-10"
-  },
-  {
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-    "title": "ChatGPT reaguje na ryzyko przemocy wobec innych",
-    "category": "Safety",
-    "published_on": "2026-12-10"
-  },
-  {
-    "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
-    "title": "Ujawnione wiadomości w sprawie przemytu chipów Nvidii",
-    "category": "Regulation",
-    "published_on": "2026-12-10"
-  },
-  {
-    "url": "https://www.theregister.com/ai-and-ml/2026/12/09/most-workers-say-babysitting-ai-agents-is-more-hassle-than-just-doing-the-job/5315621",
-    "title": "Pracownicy mają dość nadzorowania agentów AI",
-    "category": "Agents",
-    "published_on": "2026-12-10"
-  },
-  {
-    "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
-    "title": "Centra danych AI konkurują z motoryzacją o chipy",
-    "category": "Infrastructure",
-    "published_on": "2026-12-10"
-  },
-  {
     "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
     "title": "Nvidia chce zachować własność systemów chmurowych AI",
     "category": "Infrastructure",
@@ -238,5 +208,35 @@
     "title": "Dane potwierdzają dominację botów w internecie",
     "category": "Society",
     "published_on": "2026-12-17"
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+    "title": "Megacentrum danych Meta testuje nowe prawo",
+    "category": "Infrastructure",
+    "published_on": "2026-12-18"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+    "title": "Thinking Machines pokazuje model czasu rzeczywistego",
+    "category": "Models",
+    "published_on": "2026-12-18"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+    "title": "Pozew: Grok udzielił porady dotyczącej samobójstwa",
+    "category": "Safety",
+    "published_on": "2026-12-18"
+  },
+  {
+    "url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
+    "title": "Krótsze notatki treningowe ułatwiają wdrażanie AI na urządzeniach",
+    "category": "Research",
+    "published_on": "2026-12-18"
+  },
+  {
+    "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
+    "title": "Mistral stawia na tanie modele z otwartymi wagami",
+    "category": "Business",
+    "published_on": "2026-12-18"
   }
 ]

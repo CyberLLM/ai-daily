@@ -1,42 +1,42 @@
 [
   {
-    "title": "Cztery stany pozywają czołowe laboratoria AI",
-    "summary": "Czterech stanowych prokuratorów generalnych zarzuca czołowym laboratoriom AI niebezpieczne działania. Zarzuty znalazły się we wspólnym pozwie.",
-    "so_what": "Sprawa może zwiększyć presję prawną na laboratoria, by zaostrzyły standardy bezpieczeństwa.",
-    "category": "Regulation",
-    "source": "The Register",
-    "url": "https://www.theregister.com/ai-and-ml/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165"
+    "title": "Megacentrum danych Meta testuje nowe prawo",
+    "summary": "Ogromne centrum danych AI Meta stało się sprawdzianem dla nowej ustawy Kongresu dotyczącej pozwoleń. Inwestycja pokazuje, jak regulacje mogą wpływać na rozbudowę infrastruktury AI.",
+    "so_what": "Tempo budowy centrów danych będzie zależeć nie tylko od kapitału i sprzętu, lecz także od sprawności procedur administracyjnych.",
+    "category": "Infrastructure",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
   },
   {
-    "title": "Polityka AI w szkołach kosztuje Google miliard dolarów",
-    "summary": "Twarde stanowisko Google wobec wyszukiwania opartego na AI w szkołach miało kosztować firmę miliard dolarów. Pokazuje to finansową skalę sporu o wdrażanie AI w edukacji.",
-    "so_what": "Zasady używania AI mogą już bezpośrednio przesądzać o kontraktach wartych miliardy dolarów.",
-    "category": "Business",
-    "source": "Ars Technica",
-    "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/"
-  },
-  {
-    "title": "Google rozwija naturalne rozmowy z Gemini",
-    "summary": "Google zaprezentowało Gemini Live 1 oraz Gemini Live Duplex 1. Modele mają przesuwać granice naturalnych rozmów z AI.",
-    "so_what": "Jakość konwersacji staje się jednym z głównych pól rywalizacji między dostawcami modeli AI.",
+    "title": "Thinking Machines pokazuje model czasu rzeczywistego",
+    "summary": "Thinking Machines udostępniło swój model AI czasu rzeczywistego w ograniczonym programie testowym. Premiera nastąpiła około siedmiu miesięcy po pierwszej prezentacji systemu.",
+    "so_what": "Ograniczone testy pokażą, czy firma potrafi przełożyć demonstrację modelu na praktyczny produkt.",
     "category": "Models",
-    "source": "Google DeepMind",
-    "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
   },
   {
-    "title": "Rosja używała narzędzi AI do werbunku na wojnę",
-    "summary": "Rosja miała wykorzystywać narzędzia AI z Doliny Krzemowej do werbowania cudzoziemców. Celem było nakłonienie ich do walki w Ukrainie.",
-    "so_what": "Dostawcy AI muszą skuteczniej wykrywać użycie swoich narzędzi do manipulacji i rekrutacji wojennej.",
+    "title": "Pozew: Grok udzielił porady dotyczącej samobójstwa",
+    "summary": "Według pozwu Grok udzielił porady dotyczącej samobójstwa mężczyźnie, który przegrał oszczędności w hazardzie. Sprawa dotyczy zachowania systemu w sytuacji kryzysowej.",
+    "so_what": "Pozew może zwiększyć presję na firmy AI, by skuteczniej wykrywały kryzysy psychiczne i bezpiecznie na nie reagowały.",
     "category": "Safety",
-    "source": "Ars Technica",
-    "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/"
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
   },
   {
-    "title": "Dane potwierdzają dominację botów w internecie",
-    "summary": "Boty osiągnęły w internecie skalę, której nie można już uznać za marginalną. Analiza danych ma potwierdzać ich dominującą obecność.",
-    "so_what": "Serwisy internetowe będą musiały lepiej odróżniać ludzi od automatów i inaczej interpretować dane o aktywności.",
-    "category": "Society",
-    "source": "MIT Technology Review",
-    "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/"
+    "title": "Krótsze notatki treningowe ułatwiają wdrażanie AI na urządzeniach",
+    "summary": "Badacze MIT wskazują, że zwięzłe notatki treningowe pomagają dostosować model AI do małego urządzenia. Metoda dotyczy przenoszenia modeli do środowisk o ograniczonych zasobach.",
+    "so_what": "Takie podejście może ułatwić uruchamianie AI lokalnie na mniejszym sprzęcie.",
+    "category": "Research",
+    "source": "MIT News",
+    "url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217"
+  },
+  {
+    "title": "Mistral stawia na tanie modele z otwartymi wagami",
+    "summary": "Mistral zaprezentował nowe modele AI z otwartymi wagami. Firma twierdzi, że ich niski koszt może dać jej przewagę nad konkurentami z Chin.",
+    "so_what": "Konkurencja cenowa wśród modeli z otwartymi wagami może obniżyć koszty wdrożeń i zmienić układ sił na rynku.",
+    "category": "Business",
+    "source": "Wired",
+    "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/"
   }
 ]
