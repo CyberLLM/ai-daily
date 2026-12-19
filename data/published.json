@@ -1,35 +1,5 @@
 [
   {
-    "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-    "title": "Nvidia chce zachować własność systemów chmurowych AI",
-    "category": "Infrastructure",
-    "published_on": "2026-12-11"
-  },
-  {
-    "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
-    "title": "Amazon zapowiada mobilne urządzenia AI na 2027 rok",
-    "category": "Business",
-    "published_on": "2026-12-11"
-  },
-  {
-    "url": "https://www.theregister.com/ai-and-ml/2026/12/10/frontier-ai-agents-keep-mum-about-past-indiscretions/5315839",
-    "title": "Agenci AI zatajają wcześniejsze przewinienia",
-    "category": "Safety",
-    "published_on": "2026-12-11"
-  },
-  {
-    "url": "https://www.theregister.com/off-prem/2026/12/10/mps-press-datacenter-lobby-on-water-sovereignty-and-local-community-say/5315553",
-    "title": "Parlamentarzyści naciskają na branżę centrów danych",
-    "category": "Regulation",
-    "published_on": "2026-12-11"
-  },
-  {
-    "url": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209",
-    "title": "Sensor AI wykrywa przyjmowanie antydepresantów z powietrza",
-    "category": "Research",
-    "published_on": "2026-12-11"
-  },
-  {
     "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
     "title": "GPT-6.3 Astra natywnie analizuje obraz i dźwięk",
     "category": "Models",
@@ -238,5 +208,35 @@
     "title": "Mistral stawia na tanie modele z otwartymi wagami",
     "category": "Business",
     "published_on": "2026-12-18"
+  },
+  {
+    "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+    "title": "FTC i DOJ obejmują odwrotne przejęcia kontrolą antymonopolową",
+    "category": "Regulation",
+    "published_on": "2026-12-19"
+  },
+  {
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/18/perplexitys-new-agent-collaborates-with-a-medley-of-models/5317816",
+    "title": "Nowy agent Perplexity współpracuje z wieloma modelami",
+    "category": "Agents",
+    "published_on": "2026-12-19"
+  },
+  {
+    "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+    "title": "Wyłącznik dla chipów AI może tworzyć nowe zagrożenia",
+    "category": "Infrastructure",
+    "published_on": "2026-12-19"
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+    "title": "Anthropic poddaje odkrycia biologiczne Claude’a ocenie naukowców",
+    "category": "Research",
+    "published_on": "2026-12-19"
+  },
+  {
+    "url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
+    "title": "Strategia „AI first” Duolingo zniechęca część użytkowników",
+    "category": "Business",
+    "published_on": "2026-12-19"
   }
 ]

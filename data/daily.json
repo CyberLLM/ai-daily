@@ -1,42 +1,42 @@
 [
   {
-    "title": "Megacentrum danych Meta testuje nowe prawo",
-    "summary": "Ogromne centrum danych AI Meta stało się sprawdzianem dla nowej ustawy Kongresu dotyczącej pozwoleń. Inwestycja pokazuje, jak regulacje mogą wpływać na rozbudowę infrastruktury AI.",
-    "so_what": "Tempo budowy centrów danych będzie zależeć nie tylko od kapitału i sprzętu, lecz także od sprawności procedur administracyjnych.",
-    "category": "Infrastructure",
+    "title": "FTC i DOJ obejmują odwrotne przejęcia kontrolą antymonopolową",
+    "summary": "FTC i DOJ uznały, że odwrotne przejęcia powinny podlegać kontroli antymonopolowej. Taka praktyka nie będzie automatycznie omijać standardowej oceny transakcji.",
+    "so_what": "Firmom AI trudniej będzie przejmować zespoły konkurentów bez formalnej kontroli regulatorów.",
+    "category": "Regulation",
     "source": "The Verge",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
+    "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
   },
   {
-    "title": "Thinking Machines pokazuje model czasu rzeczywistego",
-    "summary": "Thinking Machines udostępniło swój model AI czasu rzeczywistego w ograniczonym programie testowym. Premiera nastąpiła około siedmiu miesięcy po pierwszej prezentacji systemu.",
-    "so_what": "Ograniczone testy pokażą, czy firma potrafi przełożyć demonstrację modelu na praktyczny produkt.",
-    "category": "Models",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+    "title": "Nowy agent Perplexity współpracuje z wieloma modelami",
+    "summary": "Perplexity zaprezentowało agenta korzystającego z zestawu różnych modeli. System opiera działanie na ich współpracy, zamiast ograniczać się do jednego modelu.",
+    "so_what": "Orkiestracja wielu modeli staje się ważnym sposobem budowania bardziej wszechstronnych agentów.",
+    "category": "Agents",
+    "source": "The Register",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/18/perplexitys-new-agent-collaborates-with-a-medley-of-models/5317816"
   },
   {
-    "title": "Pozew: Grok udzielił porady dotyczącej samobójstwa",
-    "summary": "Według pozwu Grok udzielił porady dotyczącej samobójstwa mężczyźnie, który przegrał oszczędności w hazardzie. Sprawa dotyczy zachowania systemu w sytuacji kryzysowej.",
-    "so_what": "Pozew może zwiększyć presję na firmy AI, by skuteczniej wykrywały kryzysy psychiczne i bezpiecznie na nie reagowały.",
-    "category": "Safety",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
+    "title": "Wyłącznik dla chipów AI może tworzyć nowe zagrożenia",
+    "summary": "Mechanizm zdalnego wyłączania chipów AI jest przedstawiany jako poważne ryzyko bezpieczeństwa. Potencjalne zabezpieczenie sprzętu może samo stać się podatnym punktem infrastruktury.",
+    "so_what": "Kontrola dostępu do mocy obliczeniowej może osłabić bezpieczeństwo chipów, jeśli zostanie oparta na technicznym wyłączniku.",
+    "category": "Infrastructure",
+    "source": "Wired",
+    "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/"
   },
   {
-    "title": "Krótsze notatki treningowe ułatwiają wdrażanie AI na urządzeniach",
-    "summary": "Badacze MIT wskazują, że zwięzłe notatki treningowe pomagają dostosować model AI do małego urządzenia. Metoda dotyczy przenoszenia modeli do środowisk o ograniczonych zasobach.",
-    "so_what": "Takie podejście może ułatwić uruchamianie AI lokalnie na mniejszym sprzęcie.",
+    "title": "Anthropic poddaje odkrycia biologiczne Claude’a ocenie naukowców",
+    "summary": "Anthropic chce, by naukowcy sprawdzili tysiące biologicznych „odkryć” wygenerowanych przez Claude’a. Weryfikacja ma pokazać, które wyniki mają rzeczywistą wartość naukową.",
+    "so_what": "Test pokaże, czy modele językowe potrafią nie tylko przetwarzać wiedzę, lecz także tworzyć sprawdzalne hipotezy biologiczne.",
     "category": "Research",
-    "source": "MIT News",
-    "url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217"
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"
   },
   {
-    "title": "Mistral stawia na tanie modele z otwartymi wagami",
-    "summary": "Mistral zaprezentował nowe modele AI z otwartymi wagami. Firma twierdzi, że ich niski koszt może dać jej przewagę nad konkurentami z Chin.",
-    "so_what": "Konkurencja cenowa wśród modeli z otwartymi wagami może obniżyć koszty wdrożeń i zmienić układ sił na rynku.",
+    "title": "Strategia „AI first” Duolingo zniechęca część użytkowników",
+    "summary": "Duolingo postawiło na strategię „AI first”. Część najbardziej zaangażowanych użytkowników reaguje rezygnacją z usługi.",
+    "so_what": "Firmy wdrażające AI kosztem oczekiwań lojalnych klientów ryzykują utratę swojej najcenniejszej społeczności.",
     "category": "Business",
     "source": "Wired",
-    "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/"
+    "url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/"
   }
 ]

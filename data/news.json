@@ -1,5 +1,197 @@
 [
   {
+    "source": "Hacker News",
+    "kind": "community",
+    "org": "Hacker News",
+    "title": "Expanding our safeguards on AI research",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "date": "2026-12-19T01:45:19+00:00"
+  },
+  {
+    "source": "TechCrunch",
+    "kind": "press",
+    "org": "TechCrunch",
+    "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+    "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+    "date": "2026-12-18T23:43:27+00:00"
+  },
+  {
+    "source": "Hacker News",
+    "kind": "community",
+    "org": "Hacker News",
+    "title": "Three bugs in Anthropic's verified Rattle parser",
+    "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+    "date": "2026-12-18T23:17:24+00:00"
+  },
+  {
+    "source": "The Verge",
+    "kind": "press",
+    "org": "The Verge",
+    "title": "ChatGPT’s Skydive voice control is now on Windows",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+    "date": "2026-12-18T23:04:08+00:00"
+  },
+  {
+    "source": "The Verge",
+    "kind": "press",
+    "org": "The Verge",
+    "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+    "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+    "date": "2026-12-18T22:37:33+00:00"
+  },
+  {
+    "source": "TechCrunch",
+    "kind": "press",
+    "org": "TechCrunch",
+    "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+    "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+    "date": "2026-12-18T22:19:44+00:00"
+  },
+  {
+    "source": "Google Research",
+    "kind": "research",
+    "org": "Google",
+    "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+    "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+    "date": "2026-12-18T22:05:00+00:00"
+  },
+  {
+    "source": "Ars Technica",
+    "kind": "press",
+    "org": "Ars Technica",
+    "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+    "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+    "date": "2026-12-18T21:59:31+00:00"
+  },
+  {
+    "source": "The Register",
+    "kind": "press",
+    "org": "The Register",
+    "title": "Perplexity's new agent collaborates with a medley of models",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/18/perplexitys-new-agent-collaborates-with-a-medley-of-models/5317816",
+    "date": "2026-12-18T21:24:17+00:00"
+  },
+  {
+    "source": "TechCrunch",
+    "kind": "press",
+    "org": "TechCrunch",
+    "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+    "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+    "date": "2026-12-18T20:48:26+00:00"
+  },
+  {
+    "source": "Hacker News",
+    "kind": "community",
+    "org": "Hacker News",
+    "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+    "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+    "date": "2026-12-18T20:30:37+00:00"
+  },
+  {
+    "source": "Simon Willison",
+    "kind": "analysis",
+    "org": "Simon Willison",
+    "title": "datasette-import-from-url 0.1a1",
+    "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+    "date": "2026-12-18T19:58:31+00:00"
+  },
+  {
+    "source": "Simon Willison",
+    "kind": "analysis",
+    "org": "Simon Willison",
+    "title": "datasette-open-data-search 0.1a0",
+    "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+    "date": "2026-12-18T19:54:46+00:00"
+  },
+  {
+    "source": "Hacker News",
+    "kind": "community",
+    "org": "Hacker News",
+    "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+    "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+    "date": "2026-12-18T18:16:57+00:00"
+  },
+  {
+    "source": "Ars Technica",
+    "kind": "press",
+    "org": "Ars Technica",
+    "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+    "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+    "date": "2026-12-18T17:59:32+00:00"
+  },
+  {
+    "source": "Ars Technica",
+    "kind": "press",
+    "org": "Ars Technica",
+    "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+    "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+    "date": "2026-12-18T17:00:22+00:00"
+  },
+  {
+    "source": "The Register",
+    "kind": "press",
+    "org": "The Register",
+    "title": "If Google can turn off AI Overviews for school kids, what about the rest of us?",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/18/if-google-can-turn-off-ai-overviews-for-school-kids-what-about-the-rest-of-us/5317788",
+    "date": "2026-12-18T16:55:00+00:00"
+  },
+  {
+    "source": "Wired",
+    "kind": "press",
+    "org": "Wired",
+    "title": "A Kill Switch for AI Chips Is a Security Nightmare",
+    "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+    "date": "2026-12-18T16:00:00+00:00"
+  },
+  {
+    "source": "Google AI",
+    "kind": "vendor",
+    "org": "Google",
+    "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+    "date": "2026-12-18T16:00:00+00:00"
+  },
+  {
+    "source": "MIT News",
+    "kind": "research",
+    "org": "MIT News",
+    "title": "Concerto Biosciences is tapping into the power of microbial communities",
+    "url": "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218",
+    "date": "2026-12-18T16:00:00+00:00"
+  },
+  {
+    "source": "The Verge",
+    "kind": "press",
+    "org": "The Verge",
+    "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+    "date": "2026-12-18T13:00:03+00:00"
+  },
+  {
+    "source": "Wired",
+    "kind": "press",
+    "org": "Wired",
+    "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
+    "url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
+    "date": "2026-12-18T12:00:00+00:00"
+  },
+  {
+    "source": "OpenAI",
+    "kind": "vendor",
+    "org": "OpenAI",
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "url": "https://openai.com/index/human-oversight-of-ai-research",
+    "date": "2026-12-18T11:30:00+00:00"
+  },
+  {
+    "source": "OpenAI",
+    "kind": "vendor",
+    "org": "OpenAI",
+    "title": "How we built Intelligent UI in ChatGPT",
+    "url": "https://openai.com/index/how-we-built-intelligent-ui",
+    "date": "2026-12-18T08:00:00+00:00"
+  },
+  {
     "source": "Hugging Face",
     "kind": "vendor",
     "org": "Hugging Face",
@@ -8,140 +200,12 @@
     "date": "2026-12-18T05:00:13+00:00"
   },
   {
-    "source": "The Verge",
-    "kind": "press",
-    "org": "The Verge",
-    "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-    "date": "2026-12-18T02:01:55+00:00"
-  },
-  {
-    "source": "TechCrunch",
-    "kind": "press",
-    "org": "TechCrunch",
-    "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
-    "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-    "date": "2026-12-18T01:32:25+00:00"
-  },
-  {
-    "source": "TechCrunch",
-    "kind": "press",
-    "org": "TechCrunch",
-    "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-    "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-    "date": "2026-12-18T01:02:00+00:00"
-  },
-  {
-    "source": "The Register",
-    "kind": "press",
-    "org": "The Register",
-    "title": "How AI Enables Proactive Prevention: Introducing 'Frontier Virtual Patching'",
-    "url": "https://www.theregister.com/security/2026/12/18/sponsored-how-ai-enables-proactive-prevention-introducing-frontier-virtual-patching/5317061",
-    "date": "2026-12-18T01:00:00+00:00"
-  },
-  {
-    "source": "The Register",
-    "kind": "press",
-    "org": "The Register",
-    "title": "From AI compute to AI factory: what it takes to put ASUS AI POD with NVIDIA Vera Rubin NVL72 into production",
-    "url": "https://www.theregister.com/ai-and-ml/2026/12/18/sponsored-from-ai-compute-to-ai-factory-what-it-takes-to-put-asus-ai-pod-with-nvidia-vera-rubin-nvl72-into-production/5316457",
-    "date": "2026-12-18T01:00:00+00:00"
-  },
-  {
-    "source": "Simon Willison",
-    "kind": "analysis",
-    "org": "Simon Willison",
-    "title": "Quoting Gilad Edelman",
-    "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
-    "date": "2026-12-18T00:27:27+00:00"
-  },
-  {
-    "source": "Simon Willison",
-    "kind": "analysis",
-    "org": "Simon Willison",
-    "title": "UK mountains in the Grand Canyon",
-    "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
-    "date": "2026-12-17T22:32:19+00:00"
-  },
-  {
-    "source": "TechCrunch",
-    "kind": "press",
-    "org": "TechCrunch",
-    "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-    "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-    "date": "2026-12-17T22:16:36+00:00"
-  },
-  {
-    "source": "The Verge",
-    "kind": "press",
-    "org": "The Verge",
-    "title": "Congress found a guy they’re madder at than Jensen Huang",
-    "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-    "date": "2026-12-17T21:56:23+00:00"
-  },
-  {
-    "source": "Ars Technica",
-    "kind": "press",
-    "org": "Ars Technica",
-    "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
-    "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
-    "date": "2026-12-17T21:45:45+00:00"
-  },
-  {
-    "source": "Hacker News",
-    "kind": "community",
-    "org": "Hacker News",
-    "title": "AI companies said the quiet part out loud",
-    "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
-    "date": "2026-12-17T21:33:07+00:00"
-  },
-  {
-    "source": "Wired",
-    "kind": "press",
-    "org": "Wired",
-    "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
-    "url": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/",
-    "date": "2026-12-17T21:19:42+00:00"
-  },
-  {
-    "source": "MIT News",
-    "kind": "research",
-    "org": "MIT News",
-    "title": "To adapt an AI model to a small device, keep its training notes concise",
-    "url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
-    "date": "2026-12-17T21:00:00+00:00"
-  },
-  {
     "source": "Hugging Face",
     "kind": "vendor",
     "org": "Hugging Face",
-    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-    "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-    "date": "2026-12-17T19:24:18+00:00"
-  },
-  {
-    "source": "Ars Technica",
-    "kind": "press",
-    "org": "Ars Technica",
-    "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
-    "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
-    "date": "2026-12-17T19:18:22+00:00"
-  },
-  {
-    "source": "The Verge",
-    "kind": "press",
-    "org": "The Verge",
-    "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-    "date": "2026-12-17T18:53:08+00:00"
-  },
-  {
-    "source": "Wired",
-    "kind": "press",
-    "org": "Wired",
-    "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
-    "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
-    "date": "2026-12-17T18:42:51+00:00"
+    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+    "date": "2026-12-18T00:00:00+00:00"
   },
   {
     "source": "NVIDIA",
@@ -150,46 +214,6 @@
     "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
     "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
     "date": "2026-12-17T17:00:35+00:00"
-  },
-  {
-    "source": "OpenAI",
-    "kind": "vendor",
-    "org": "OpenAI",
-    "title": "Global post-election report",
-    "url": "https://openai.com/index/global-post-election-report",
-    "date": "2026-12-17T17:00:00+00:00"
-  },
-  {
-    "source": "Google AI",
-    "kind": "vendor",
-    "org": "Google",
-    "title": "Introducing EmbeddingGemma for Biomedicine",
-    "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-    "date": "2026-12-17T17:00:00+00:00"
-  },
-  {
-    "source": "Google AI",
-    "kind": "vendor",
-    "org": "Google",
-    "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-    "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-    "date": "2026-12-17T17:00:00+00:00"
-  },
-  {
-    "source": "Hacker News",
-    "kind": "community",
-    "org": "Hacker News",
-    "title": "If AI takes all the jobs, what will people do all day?",
-    "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
-    "date": "2026-12-17T13:40:46+00:00"
-  },
-  {
-    "source": "Ars Technica",
-    "kind": "press",
-    "org": "Ars Technica",
-    "title": "Open models had a moment this year: Here's what you need to know about them.",
-    "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
-    "date": "2026-12-17T12:00:05+00:00"
   },
   {
     "source": "Rest of World",
@@ -206,37 +230,5 @@
     "title": "These 10 charts show what changed in AI in 2026",
     "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
     "date": "2026-12-17T09:40:09+00:00"
-  },
-  {
-    "source": "Hacker News",
-    "kind": "community",
-    "org": "Hacker News",
-    "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
-    "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
-    "date": "2026-12-17T04:20:49+00:00"
-  },
-  {
-    "source": "Hacker News",
-    "kind": "community",
-    "org": "Hacker News",
-    "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-    "url": "https://wisdomtable.ai/",
-    "date": "2026-12-16T23:02:25+00:00"
-  },
-  {
-    "source": "Google Research",
-    "kind": "research",
-    "org": "Google",
-    "title": "Building planetary resilience against disease outbreaks",
-    "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
-    "date": "2026-12-16T21:50:44+00:00"
-  },
-  {
-    "source": "MIT Technology Review",
-    "kind": "press",
-    "org": "MIT Technology Review",
-    "title": "Modernizing enterprise infrastructure for AI",
-    "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-    "date": "2026-12-16T13:30:00+00:00"
   }
 ]
