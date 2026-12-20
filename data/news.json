@@ -1,5 +1,101 @@
 [
   {
+    "source": "Simon Willison",
+    "kind": "analysis",
+    "org": "Simon Willison",
+    "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+    "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+    "date": "2026-12-19T23:56:01+00:00"
+  },
+  {
+    "source": "Simon Willison",
+    "kind": "analysis",
+    "org": "Simon Willison",
+    "title": "Quoting Maciej Cegłowski",
+    "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+    "date": "2026-12-19T21:53:24+00:00"
+  },
+  {
+    "source": "Hacker News",
+    "kind": "community",
+    "org": "Hacker News",
+    "title": "Cancel Claude and Keep AI Research Open",
+    "url": "https://dumpclaude.com/",
+    "date": "2026-12-19T21:29:21+00:00"
+  },
+  {
+    "source": "TechCrunch",
+    "kind": "press",
+    "org": "TechCrunch",
+    "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+    "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+    "date": "2026-12-19T20:43:28+00:00"
+  },
+  {
+    "source": "TechCrunch",
+    "kind": "press",
+    "org": "TechCrunch",
+    "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+    "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+    "date": "2026-12-19T20:05:57+00:00"
+  },
+  {
+    "source": "The Verge",
+    "kind": "press",
+    "org": "The Verge",
+    "title": "The year AI got better, and the backlash got worse",
+    "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+    "date": "2026-12-19T15:00:00+00:00"
+  },
+  {
+    "source": "Hacker News",
+    "kind": "community",
+    "org": "Hacker News",
+    "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+    "url": "https://twitter.com/mark_k/status/2134189805395120497",
+    "date": "2026-12-19T14:06:24+00:00"
+  },
+  {
+    "source": "The Verge",
+    "kind": "press",
+    "org": "The Verge",
+    "title": "Of course AI can’t make GTA VI",
+    "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+    "date": "2026-12-19T14:00:00+00:00"
+  },
+  {
+    "source": "Hacker News",
+    "kind": "community",
+    "org": "Hacker News",
+    "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+    "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+    "date": "2026-12-19T13:39:22+00:00"
+  },
+  {
+    "source": "The Verge",
+    "kind": "press",
+    "org": "The Verge",
+    "title": "Our favorite Installer things of 2026",
+    "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+    "date": "2026-12-19T13:00:00+00:00"
+  },
+  {
+    "source": "Wired",
+    "kind": "press",
+    "org": "Wired",
+    "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
+    "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+    "date": "2026-12-19T13:00:00+00:00"
+  },
+  {
+    "source": "Wired",
+    "kind": "press",
+    "org": "Wired",
+    "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
+    "url": "https://www.wired.com/story/dune-ai-weapons-warfare/",
+    "date": "2026-12-19T11:00:00+00:00"
+  },
+  {
     "source": "Hacker News",
     "kind": "community",
     "org": "Hacker News",
@@ -16,38 +112,6 @@
     "date": "2026-12-18T23:43:27+00:00"
   },
   {
-    "source": "Hacker News",
-    "kind": "community",
-    "org": "Hacker News",
-    "title": "Three bugs in Anthropic's verified Rattle parser",
-    "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-    "date": "2026-12-18T23:17:24+00:00"
-  },
-  {
-    "source": "The Verge",
-    "kind": "press",
-    "org": "The Verge",
-    "title": "ChatGPT’s Skydive voice control is now on Windows",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-    "date": "2026-12-18T23:04:08+00:00"
-  },
-  {
-    "source": "The Verge",
-    "kind": "press",
-    "org": "The Verge",
-    "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-    "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-    "date": "2026-12-18T22:37:33+00:00"
-  },
-  {
-    "source": "TechCrunch",
-    "kind": "press",
-    "org": "TechCrunch",
-    "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-    "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-    "date": "2026-12-18T22:19:44+00:00"
-  },
-  {
     "source": "Google Research",
     "kind": "research",
     "org": "Google",
@@ -62,54 +126,6 @@
     "title": "Mom sues Google, says Gemini urged teen daughter to run away",
     "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
     "date": "2026-12-18T21:59:31+00:00"
-  },
-  {
-    "source": "The Register",
-    "kind": "press",
-    "org": "The Register",
-    "title": "Perplexity's new agent collaborates with a medley of models",
-    "url": "https://www.theregister.com/ai-and-ml/2026/12/18/perplexitys-new-agent-collaborates-with-a-medley-of-models/5317816",
-    "date": "2026-12-18T21:24:17+00:00"
-  },
-  {
-    "source": "TechCrunch",
-    "kind": "press",
-    "org": "TechCrunch",
-    "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-    "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-    "date": "2026-12-18T20:48:26+00:00"
-  },
-  {
-    "source": "Hacker News",
-    "kind": "community",
-    "org": "Hacker News",
-    "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
-    "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
-    "date": "2026-12-18T20:30:37+00:00"
-  },
-  {
-    "source": "Simon Willison",
-    "kind": "analysis",
-    "org": "Simon Willison",
-    "title": "datasette-import-from-url 0.1a1",
-    "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
-    "date": "2026-12-18T19:58:31+00:00"
-  },
-  {
-    "source": "Simon Willison",
-    "kind": "analysis",
-    "org": "Simon Willison",
-    "title": "datasette-open-data-search 0.1a0",
-    "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
-    "date": "2026-12-18T19:54:46+00:00"
-  },
-  {
-    "source": "Hacker News",
-    "kind": "community",
-    "org": "Hacker News",
-    "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
-    "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
-    "date": "2026-12-18T18:16:57+00:00"
   },
   {
     "source": "Ars Technica",
@@ -136,12 +152,12 @@
     "date": "2026-12-18T16:55:00+00:00"
   },
   {
-    "source": "Wired",
+    "source": "The Register",
     "kind": "press",
-    "org": "Wired",
-    "title": "A Kill Switch for AI Chips Is a Security Nightmare",
-    "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
-    "date": "2026-12-18T16:00:00+00:00"
+    "org": "The Register",
+    "title": "Anthropic offers scientists $100 million to find out whether its AI is talking nonsense",
+    "url": "https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779",
+    "date": "2026-12-18T16:23:46+00:00"
   },
   {
     "source": "Google AI",
@@ -160,22 +176,6 @@
     "date": "2026-12-18T16:00:00+00:00"
   },
   {
-    "source": "The Verge",
-    "kind": "press",
-    "org": "The Verge",
-    "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-    "date": "2026-12-18T13:00:03+00:00"
-  },
-  {
-    "source": "Wired",
-    "kind": "press",
-    "org": "Wired",
-    "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
-    "url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
-    "date": "2026-12-18T12:00:00+00:00"
-  },
-  {
     "source": "OpenAI",
     "kind": "vendor",
     "org": "OpenAI",
@@ -190,45 +190,5 @@
     "title": "How we built Intelligent UI in ChatGPT",
     "url": "https://openai.com/index/how-we-built-intelligent-ui",
     "date": "2026-12-18T08:00:00+00:00"
-  },
-  {
-    "source": "Hugging Face",
-    "kind": "vendor",
-    "org": "Hugging Face",
-    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-    "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-    "date": "2026-12-18T05:00:13+00:00"
-  },
-  {
-    "source": "Hugging Face",
-    "kind": "vendor",
-    "org": "Hugging Face",
-    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-    "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-    "date": "2026-12-18T00:00:00+00:00"
-  },
-  {
-    "source": "NVIDIA",
-    "kind": "vendor",
-    "org": "NVIDIA",
-    "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-    "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-    "date": "2026-12-17T17:00:35+00:00"
-  },
-  {
-    "source": "Rest of World",
-    "kind": "press",
-    "org": "Rest of World",
-    "title": "This is how smaller nations can check the AI superpowers",
-    "url": "https://restofworld.org/2026/ai-safety-verification-smaller-nations/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-    "date": "2026-12-17T11:00:00+00:00"
-  },
-  {
-    "source": "MIT Technology Review",
-    "kind": "press",
-    "org": "MIT Technology Review",
-    "title": "These 10 charts show what changed in AI in 2026",
-    "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-    "date": "2026-12-17T09:40:09+00:00"
   }
 ]
