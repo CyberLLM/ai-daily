@@ -1,43 +1,99 @@
 [
   {
+    "source": "Hacker News",
+    "kind": "community",
+    "org": "Hacker News",
+    "title": "Anthropic designed Rattle to prevent ML research",
+    "url": "https://twitter.com/macintogdev/status/2134722652149358923",
+    "date": "2026-12-21T03:09:08+00:00"
+  },
+  {
+    "source": "The Verge",
+    "kind": "press",
+    "org": "The Verge",
+    "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+    "date": "2026-12-21T02:03:04+00:00"
+  },
+  {
+    "source": "Hacker News",
+    "kind": "community",
+    "org": "Hacker News",
+    "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+    "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+    "date": "2026-12-21T01:58:31+00:00"
+  },
+  {
+    "source": "Hacker News",
+    "kind": "community",
+    "org": "Hacker News",
+    "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+    "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+    "date": "2026-12-21T01:45:19+00:00"
+  },
+  {
+    "source": "Hacker News",
+    "kind": "community",
+    "org": "Hacker News",
+    "title": "Anthropic to block Claude from being used to pretrain new AI models",
+    "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+    "date": "2026-12-21T01:30:52+00:00"
+  },
+  {
+    "source": "TechCrunch",
+    "kind": "press",
+    "org": "TechCrunch",
+    "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+    "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+    "date": "2026-12-21T01:00:00+00:00"
+  },
+  {
+    "source": "Simon Willison",
+    "kind": "analysis",
+    "org": "Simon Willison",
+    "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
+    "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+    "date": "2026-12-20T22:50:17+00:00"
+  },
+  {
+    "source": "TechCrunch",
+    "kind": "press",
+    "org": "TechCrunch",
+    "title": "‘Dune’ director says ‘there’s no AI in the film’",
+    "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+    "date": "2026-12-20T21:48:42+00:00"
+  },
+  {
+    "source": "TechCrunch",
+    "kind": "press",
+    "org": "TechCrunch",
+    "title": "US Senate passes new chip export controls",
+    "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+    "date": "2026-12-20T21:05:06+00:00"
+  },
+  {
+    "source": "The Verge",
+    "kind": "press",
+    "org": "The Verge",
+    "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+    "date": "2026-12-20T11:59:15+00:00"
+  },
+  {
+    "source": "Wired",
+    "kind": "press",
+    "org": "Wired",
+    "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+    "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+    "date": "2026-12-20T10:30:00+00:00"
+  },
+  {
     "source": "Simon Willison",
     "kind": "analysis",
     "org": "Simon Willison",
     "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
     "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
     "date": "2026-12-19T23:56:01+00:00"
-  },
-  {
-    "source": "Simon Willison",
-    "kind": "analysis",
-    "org": "Simon Willison",
-    "title": "Quoting Maciej Cegłowski",
-    "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
-    "date": "2026-12-19T21:53:24+00:00"
-  },
-  {
-    "source": "Hacker News",
-    "kind": "community",
-    "org": "Hacker News",
-    "title": "Cancel Claude and Keep AI Research Open",
-    "url": "https://dumpclaude.com/",
-    "date": "2026-12-19T21:29:21+00:00"
-  },
-  {
-    "source": "TechCrunch",
-    "kind": "press",
-    "org": "TechCrunch",
-    "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-    "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-    "date": "2026-12-19T20:43:28+00:00"
-  },
-  {
-    "source": "TechCrunch",
-    "kind": "press",
-    "org": "TechCrunch",
-    "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-    "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-    "date": "2026-12-19T20:05:57+00:00"
   },
   {
     "source": "The Verge",
@@ -48,147 +104,11 @@
     "date": "2026-12-19T15:00:00+00:00"
   },
   {
-    "source": "Hacker News",
-    "kind": "community",
-    "org": "Hacker News",
-    "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-    "url": "https://twitter.com/mark_k/status/2134189805395120497",
-    "date": "2026-12-19T14:06:24+00:00"
-  },
-  {
-    "source": "The Verge",
-    "kind": "press",
-    "org": "The Verge",
-    "title": "Of course AI can’t make GTA VI",
-    "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-    "date": "2026-12-19T14:00:00+00:00"
-  },
-  {
-    "source": "Hacker News",
-    "kind": "community",
-    "org": "Hacker News",
-    "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-    "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-    "date": "2026-12-19T13:39:22+00:00"
-  },
-  {
-    "source": "The Verge",
-    "kind": "press",
-    "org": "The Verge",
-    "title": "Our favorite Installer things of 2026",
-    "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-    "date": "2026-12-19T13:00:00+00:00"
-  },
-  {
     "source": "Wired",
     "kind": "press",
     "org": "Wired",
     "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
     "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
     "date": "2026-12-19T13:00:00+00:00"
-  },
-  {
-    "source": "Wired",
-    "kind": "press",
-    "org": "Wired",
-    "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
-    "url": "https://www.wired.com/story/dune-ai-weapons-warfare/",
-    "date": "2026-12-19T11:00:00+00:00"
-  },
-  {
-    "source": "Hacker News",
-    "kind": "community",
-    "org": "Hacker News",
-    "title": "Expanding our safeguards on AI research",
-    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-    "date": "2026-12-19T01:45:19+00:00"
-  },
-  {
-    "source": "TechCrunch",
-    "kind": "press",
-    "org": "TechCrunch",
-    "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-    "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-    "date": "2026-12-18T23:43:27+00:00"
-  },
-  {
-    "source": "Google Research",
-    "kind": "research",
-    "org": "Google",
-    "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
-    "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
-    "date": "2026-12-18T22:05:00+00:00"
-  },
-  {
-    "source": "Ars Technica",
-    "kind": "press",
-    "org": "Ars Technica",
-    "title": "Mom sues Google, says Gemini urged teen daughter to run away",
-    "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
-    "date": "2026-12-18T21:59:31+00:00"
-  },
-  {
-    "source": "Ars Technica",
-    "kind": "press",
-    "org": "Ars Technica",
-    "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
-    "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
-    "date": "2026-12-18T17:59:32+00:00"
-  },
-  {
-    "source": "Ars Technica",
-    "kind": "press",
-    "org": "Ars Technica",
-    "title": "Anthropic wants to solve biology. It needs scientists’ help.",
-    "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-    "date": "2026-12-18T17:00:22+00:00"
-  },
-  {
-    "source": "The Register",
-    "kind": "press",
-    "org": "The Register",
-    "title": "If Google can turn off AI Overviews for school kids, what about the rest of us?",
-    "url": "https://www.theregister.com/ai-and-ml/2026/12/18/if-google-can-turn-off-ai-overviews-for-school-kids-what-about-the-rest-of-us/5317788",
-    "date": "2026-12-18T16:55:00+00:00"
-  },
-  {
-    "source": "The Register",
-    "kind": "press",
-    "org": "The Register",
-    "title": "Anthropic offers scientists $100 million to find out whether its AI is talking nonsense",
-    "url": "https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779",
-    "date": "2026-12-18T16:23:46+00:00"
-  },
-  {
-    "source": "Google AI",
-    "kind": "vendor",
-    "org": "Google",
-    "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-    "date": "2026-12-18T16:00:00+00:00"
-  },
-  {
-    "source": "MIT News",
-    "kind": "research",
-    "org": "MIT News",
-    "title": "Concerto Biosciences is tapping into the power of microbial communities",
-    "url": "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218",
-    "date": "2026-12-18T16:00:00+00:00"
-  },
-  {
-    "source": "OpenAI",
-    "kind": "vendor",
-    "org": "OpenAI",
-    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-    "url": "https://openai.com/index/human-oversight-of-ai-research",
-    "date": "2026-12-18T11:30:00+00:00"
-  },
-  {
-    "source": "OpenAI",
-    "kind": "vendor",
-    "org": "OpenAI",
-    "title": "How we built Intelligent UI in ChatGPT",
-    "url": "https://openai.com/index/how-we-built-intelligent-ui",
-    "date": "2026-12-18T08:00:00+00:00"
   }
 ]
