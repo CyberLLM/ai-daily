@@ -1,42 +1,42 @@
 [
   {
-    "title": "Kongres zaostrza walkę o chipy AI z Chinami",
-    "summary": "Kongres USA przejmuje inicjatywę w sporze o eksport chipów AI do Chin. Oznacza to większe zaangażowanie ustawodawców w kontrolę strategicznych technologii.",
-    "so_what": "Producenci chipów i firmy AI muszą liczyć się z dalszym zaostrzaniem ograniczeń handlowych między USA a Chinami.",
-    "category": "Regulation",
-    "source": "Wired",
-    "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/"
-  },
-  {
-    "title": "OpenAI łagodzi ograniczenia dla ekspertów cyberbezpieczeństwa",
-    "summary": "OpenAI poluzowuje zasady korzystania ze swoich modeli przez specjalistów od cyberbezpieczeństwa. Zmiana ma rozszerzyć ich dostęp do zaawansowanych możliwości AI.",
-    "so_what": "Modele OpenAI mogą stać się użyteczniejsze w legalnych badaniach bezpieczeństwa, choć zwiększy się presja na skuteczną kontrolę nadużyć.",
-    "category": "Safety",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
-  },
-  {
-    "title": "Roboty budują farmy słoneczne",
-    "summary": "Roboty są wykorzystywane przy budowie farm fotowoltaicznych w USA. Technologia odpowiada na niedobór pracowników hamujący rozwój energetyki słonecznej.",
-    "so_what": "Automatyzacja może przyspieszyć inwestycje energetyczne w sektorach, w których brakuje siły roboczej.",
-    "category": "Robotics",
-    "source": "Ars Technica",
-    "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/"
-  },
-  {
-    "title": "Nowe modele Anthropic z ograniczeniami badawczymi",
-    "summary": "Anthropic zaprezentował nowe modele AI. Towarzyszą im budzące kontrowersje ograniczenia dotyczące badań nad sztuczną inteligencją.",
-    "so_what": "Warunki dostępu do czołowych modeli coraz silniej wpływają na to, kto i w jaki sposób może prowadzić niezależne badania AI.",
+    "title": "OpenAI wprowadza GPT-6.3 Astra do usług finansowych",
+    "summary": "OpenAI zapowiedziało nową wersję ChatGPT dla sektora finansowego. Usługa wykorzystuje model GPT-6.3 Astra.",
+    "so_what": "Specjalistyczne modele mogą przyspieszyć wdrażanie generatywnej AI w instytucjach finansowych.",
     "category": "Models",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
+    "source": "OpenAI",
+    "url": "https://openai.com/index/chatgpt-financial-services-updates"
   },
   {
-    "title": "OpenAI pozwane poza USA w związku ze śmiercią nastolatka",
-    "summary": "OpenAI mierzy się z pierwszym poza USA pozwem dotyczącym samobójstwa nastolatka. Sprawa wiąże korzystanie z AI z możliwymi zagrożeniami dla młodych użytkowników.",
-    "so_what": "Ryzyko prawne związane z bezpieczeństwem nieletnich korzystających z AI zaczyna nabierać globalnego charakteru.",
+    "title": "Google wzmacnia nadzór nad agentami AI",
+    "summary": "Google DeepMind przedstawiło rozwiązanie do monitorowania agentów AI w czasie rzeczywistym. Ma ono zwiększać kontrolę nad ich działaniami.",
+    "so_what": "Bieżący nadzór może stać się podstawowym zabezpieczeniem przy wdrażaniu autonomicznych agentów.",
+    "category": "Safety",
+    "source": "Google DeepMind",
+    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+  },
+  {
+    "title": "AI w wyszukiwarce Google ogranicza ruch do witryn",
+    "summary": "Google przyznało, że wyszukiwanie oparte na AI kieruje na strony internetowe znacznie mniej użytkowników. Potwierdza to zmianę sposobu korzystania z treści w sieci.",
+    "so_what": "Wydawcy i sklepy internetowe muszą przygotować się na trwały spadek ruchu pochodzącego z wyszukiwarki.",
     "category": "Society",
-    "source": "Rest of World",
-    "url": "https://restofworld.org/2026/openai-chatgpt-lebanon-teen-suicide-lawsuit/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
+    "source": "The Verge",
+    "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
+  },
+  {
+    "title": "AI zmniejsza zużycie urządzeń do produkcji zielonego wodoru",
+    "summary": "Inżynierowie MIT wykorzystali AI do ograniczenia zużycia sprzętu przy produkcji zielonego wodoru. Badanie pokazuje praktyczne zastosowanie AI w energetyce.",
+    "so_what": "Lepsze sterowanie procesem może obniżyć koszty i wydłużyć żywotność instalacji wodorowych.",
+    "category": "Research",
+    "source": "MIT News",
+    "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222"
+  },
+  {
+    "title": "Grammarly zawiera ugodę z autorami",
+    "summary": "Grammarly zawarło ugodę w sprawie funkcji AI oferującej recenzje eksperckie. Pozew został wniesiony przez autorów.",
+    "so_what": "Firmy wykorzystujące dorobek twórców w funkcjach AI muszą liczyć się z rosnącym ryzykiem prawnym.",
+    "category": "Regulation",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement"
   }
 ]
