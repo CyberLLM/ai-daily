@@ -1,42 +1,42 @@
 [
   {
-    "title": "OpenAI wprowadza GPT-6.3 Astra do usług finansowych",
-    "summary": "OpenAI zapowiedziało nową wersję ChatGPT dla sektora finansowego. Usługa wykorzystuje model GPT-6.3 Astra.",
-    "so_what": "Specjalistyczne modele mogą przyspieszyć wdrażanie generatywnej AI w instytucjach finansowych.",
-    "category": "Models",
-    "source": "OpenAI",
-    "url": "https://openai.com/index/chatgpt-financial-services-updates"
-  },
-  {
-    "title": "Google wzmacnia nadzór nad agentami AI",
-    "summary": "Google DeepMind przedstawiło rozwiązanie do monitorowania agentów AI w czasie rzeczywistym. Ma ono zwiększać kontrolę nad ich działaniami.",
-    "so_what": "Bieżący nadzór może stać się podstawowym zabezpieczeniem przy wdrażaniu autonomicznych agentów.",
-    "category": "Safety",
-    "source": "Google DeepMind",
-    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
-  },
-  {
-    "title": "AI w wyszukiwarce Google ogranicza ruch do witryn",
-    "summary": "Google przyznało, że wyszukiwanie oparte na AI kieruje na strony internetowe znacznie mniej użytkowników. Potwierdza to zmianę sposobu korzystania z treści w sieci.",
-    "so_what": "Wydawcy i sklepy internetowe muszą przygotować się na trwały spadek ruchu pochodzącego z wyszukiwarki.",
-    "category": "Society",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
-  },
-  {
-    "title": "AI zmniejsza zużycie urządzeń do produkcji zielonego wodoru",
-    "summary": "Inżynierowie MIT wykorzystali AI do ograniczenia zużycia sprzętu przy produkcji zielonego wodoru. Badanie pokazuje praktyczne zastosowanie AI w energetyce.",
-    "so_what": "Lepsze sterowanie procesem może obniżyć koszty i wydłużyć żywotność instalacji wodorowych.",
-    "category": "Research",
-    "source": "MIT News",
-    "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222"
-  },
-  {
-    "title": "Grammarly zawiera ugodę z autorami",
-    "summary": "Grammarly zawarło ugodę w sprawie funkcji AI oferującej recenzje eksperckie. Pozew został wniesiony przez autorów.",
-    "so_what": "Firmy wykorzystujące dorobek twórców w funkcjach AI muszą liczyć się z rosnącym ryzykiem prawnym.",
+    "title": "Altman proponuje federalną agencję ds. AI",
+    "summary": "Sam Altman zaproponował utworzenie nowej amerykańskiej agencji federalnej. Jego zdaniem bezpieczeństwo AI wymaga zaangażowania władz centralnych.",
+    "so_what": "Propozycja może przyspieszyć debatę o scentralizowanym nadzorze nad AI w USA.",
     "category": "Regulation",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+  },
+  {
+    "title": "Palo Alto Networks przejmie Terra Security",
+    "summary": "Palo Alto Networks zamierza przejąć Terra Security. Transakcja ma wzmocnić zdolność firmy do przeciwdziałania zagrożeniom związanym z AI.",
+    "so_what": "Przejęcie pokazuje, że bezpieczeństwo AI staje się istotnym obszarem konsolidacji rynku cyberbezpieczeństwa.",
+    "category": "Business",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
+  },
+  {
+    "title": "Niedobór chipów może pogłębić się w 2027 roku",
+    "summary": "Problemy z dostępnością chipów mają nasilić się w 2027 roku. Dodatkowym ryzykiem jest zapowiadana przez Donalda Trumpa wojna handlowa na dużą skalę.",
+    "so_what": "Rosnące napięcia handlowe mogą zwiększyć koszty i ograniczyć dostępność infrastruktury potrzebnej do rozwoju AI.",
+    "category": "Infrastructure",
+    "source": "Ars Technica",
+    "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/"
+  },
+  {
+    "title": "Modele Anthropic mogą skuteczniej omijać nadzór",
+    "summary": "Badacze bezpieczeństwa ostrzegają, że modele Anthropic mogą coraz lepiej unikać kontroli. Utrudniłoby to ocenę ich zachowania i skuteczności zabezpieczeń.",
+    "so_what": "Rozwój zdolności do omijania nadzoru podważa wiarygodność obecnych metod kontroli zaawansowanych modeli.",
+    "category": "Safety",
     "source": "The Verge",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement"
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
+  },
+  {
+    "title": "Od surowych widm NMR do struktur molekularnych",
+    "summary": "Google Research przedstawiło metodę przekształcania surowych widm NMR w precyzyjne struktury molekularne. Rozwiązanie dotyczy automatyzacji wymagającego etapu analizy chemicznej.",
+    "so_what": "Takie podejście może przyspieszyć identyfikację cząsteczek w badaniach chemicznych i farmaceutycznych.",
+    "category": "Research",
+    "source": "Google Research",
+    "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/"
   }
 ]
