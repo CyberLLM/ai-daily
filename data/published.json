@@ -1,35 +1,5 @@
 [
   {
-    "url": "https://www.theregister.com/ai-and-ml/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165",
-    "title": "Cztery stany pozywają czołowe laboratoria AI",
-    "category": "Regulation",
-    "published_on": "2026-12-17"
-  },
-  {
-    "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
-    "title": "Polityka AI w szkołach kosztuje Google miliard dolarów",
-    "category": "Business",
-    "published_on": "2026-12-17"
-  },
-  {
-    "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-    "title": "Google rozwija naturalne rozmowy z Gemini",
-    "category": "Models",
-    "published_on": "2026-12-17"
-  },
-  {
-    "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
-    "title": "Rosja używała narzędzi AI do werbunku na wojnę",
-    "category": "Safety",
-    "published_on": "2026-12-17"
-  },
-  {
-    "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-    "title": "Dane potwierdzają dominację botów w internecie",
-    "category": "Society",
-    "published_on": "2026-12-17"
-  },
-  {
     "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
     "title": "Megacentrum danych Meta testuje nowe prawo",
     "category": "Infrastructure",
@@ -238,5 +208,35 @@
     "title": "Od surowych widm NMR do struktur molekularnych",
     "category": "Research",
     "published_on": "2026-12-24"
+  },
+  {
+    "url": "https://www.theregister.com/systems/2026/12/24/south-korean-memory-giant-sk-hynix-earmarks-10b-for-ai-expansion/5318424",
+    "title": "SK Hynix przeznaczy 10 mld dolarów na rozwój AI",
+    "category": "Infrastructure",
+    "published_on": "2026-12-25"
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+    "title": "Meta znała ryzyko odpływu ruchu od wydawców",
+    "category": "Business",
+    "published_on": "2026-12-25"
+  },
+  {
+    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+    "title": "Nvidia chce tworzyć modele AI z pogranicza możliwości",
+    "category": "Models",
+    "published_on": "2026-12-25"
+  },
+  {
+    "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+    "title": "Amerykańskie regulacje AI utknęły na etapie zasad",
+    "category": "Regulation",
+    "published_on": "2026-12-25"
+  },
+  {
+    "url": "https://restofworld.org/2026/workers-cooperatives-ai-alternatives/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+    "title": "Oddolni pracownicy odzyskują wpływ na AI",
+    "category": "Society",
+    "published_on": "2026-12-25"
   }
 ]

@@ -3,49 +3,137 @@
     "source": "TechCrunch",
     "kind": "press",
     "org": "TechCrunch",
-    "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-    "date": "2026-12-23T22:19:38+00:00"
+    "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+    "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+    "date": "2026-12-24T22:32:42+00:00"
+  },
+  {
+    "source": "Hacker News",
+    "kind": "community",
+    "org": "Hacker News",
+    "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
+    "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
+    "date": "2026-12-24T22:16:21+00:00"
+  },
+  {
+    "source": "Hacker News",
+    "kind": "community",
+    "org": "Hacker News",
+    "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+    "url": "https://github.com/openai/codex/issues/70477",
+    "date": "2026-12-24T20:02:13+00:00"
   },
   {
     "source": "The Register",
     "kind": "press",
     "org": "The Register",
-    "title": "Developers share 3 ways to keep your AI agents from going rogue",
-    "url": "https://www.theregister.com/devops/2026/12/23/developers-share-3-ways-to-keep-your-ai-agents-from-going-rogue/5318331",
-    "date": "2026-12-23T22:18:13+00:00"
+    "title": "South Korean memory giant SK Hynix earmarks $10B for AI expansion",
+    "url": "https://www.theregister.com/systems/2026/12/24/south-korean-memory-giant-sk-hynix-earmarks-10b-for-ai-expansion/5318424",
+    "date": "2026-12-24T18:28:16+00:00"
   },
   {
-    "source": "Hacker News",
-    "kind": "community",
-    "org": "Hacker News",
-    "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-    "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-    "date": "2026-12-23T19:56:25+00:00"
+    "source": "The Verge",
+    "kind": "press",
+    "org": "The Verge",
+    "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+    "date": "2026-12-24T18:00:00+00:00"
   },
   {
-    "source": "Hacker News",
-    "kind": "community",
-    "org": "Hacker News",
-    "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-    "url": "https://news.ycombinator.com/item?id=51027707",
-    "date": "2026-12-23T19:26:21+00:00"
-  },
-  {
-    "source": "Hacker News",
-    "kind": "community",
-    "org": "Hacker News",
-    "title": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
-    "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/",
-    "date": "2026-12-23T19:02:35+00:00"
+    "source": "MIT News",
+    "kind": "research",
+    "org": "MIT News",
+    "title": "MIT at COP31: Progress beyond the negotiating table",
+    "url": "https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224",
+    "date": "2026-12-24T16:40:00+00:00"
   },
   {
     "source": "TechCrunch",
     "kind": "press",
     "org": "TechCrunch",
-    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-    "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-    "date": "2026-12-23T18:51:10+00:00"
+    "title": "Why tech made us feel insane this year",
+    "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+    "date": "2026-12-24T16:01:28+00:00"
+  },
+  {
+    "source": "Hacker News",
+    "kind": "community",
+    "org": "Hacker News",
+    "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+    "url": "https://news.ycombinator.com/item?id=51039208",
+    "date": "2026-12-24T15:58:39+00:00"
+  },
+  {
+    "source": "TechCrunch",
+    "kind": "press",
+    "org": "TechCrunch",
+    "title": "Popular to-do app Things now works with ChatGPT and Claude",
+    "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+    "date": "2026-12-24T15:00:00+00:00"
+  },
+  {
+    "source": "The Register",
+    "kind": "press",
+    "org": "The Register",
+    "title": "Hacker couple stole CEO's business phone number by sweet-talking the carrier's customer service agent",
+    "url": "https://www.theregister.com/security/2026/12/24/hacker-couple-stole-ceos-business-phone-number-by-sweet-talking-the-carriers-customer-service-agent/5318323",
+    "date": "2026-12-24T13:30:00+00:00"
+  },
+  {
+    "source": "The Verge",
+    "kind": "press",
+    "org": "The Verge",
+    "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+    "date": "2026-12-24T13:08:03+00:00"
+  },
+  {
+    "source": "The Verge",
+    "kind": "press",
+    "org": "The Verge",
+    "title": "The night sky is not your server farm",
+    "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+    "date": "2026-12-24T12:00:00+00:00"
+  },
+  {
+    "source": "Hacker News",
+    "kind": "community",
+    "org": "Hacker News",
+    "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+    "date": "2026-12-24T11:33:09+00:00"
+  },
+  {
+    "source": "Wired",
+    "kind": "press",
+    "org": "Wired",
+    "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
+    "url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
+    "date": "2026-12-24T11:00:00+00:00"
+  },
+  {
+    "source": "Wired",
+    "kind": "press",
+    "org": "Wired",
+    "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
+    "url": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
+    "date": "2026-12-24T11:00:00+00:00"
+  },
+  {
+    "source": "MIT Technology Review",
+    "kind": "press",
+    "org": "MIT Technology Review",
+    "title": "AI is giving people an extreme case of future shock",
+    "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+    "date": "2026-12-24T10:00:00+00:00"
+  },
+  {
+    "source": "Simon Willison",
+    "kind": "analysis",
+    "org": "Simon Willison",
+    "title": "Datasette Edit (Datasette Advent Day 23)",
+    "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+    "date": "2026-12-23T23:55:15+00:00"
   },
   {
     "source": "Ars Technica",
@@ -56,60 +144,12 @@
     "date": "2026-12-23T18:30:32+00:00"
   },
   {
-    "source": "The Register",
-    "kind": "press",
-    "org": "The Register",
-    "title": "Nvidia appoints interim crisis team for the next time something goes Huang",
-    "url": "https://www.theregister.com/systems/2026/12/23/nvidia-appoints-interim-crisis-team-for-the-next-time-something-goes-huang/5318310",
-    "date": "2026-12-23T18:29:19+00:00"
-  },
-  {
-    "source": "TechCrunch",
-    "kind": "press",
-    "org": "TechCrunch",
-    "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-    "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-    "date": "2026-12-23T18:12:10+00:00"
-  },
-  {
-    "source": "Hacker News",
-    "kind": "community",
-    "org": "Hacker News",
-    "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-    "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-    "date": "2026-12-23T17:46:50+00:00"
-  },
-  {
-    "source": "Ars Technica",
-    "kind": "press",
-    "org": "Ars Technica",
-    "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-    "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
-    "date": "2026-12-23T17:22:03+00:00"
-  },
-  {
     "source": "MIT Technology Review",
     "kind": "press",
     "org": "MIT Technology Review",
     "title": "See the data behind our investigation of deaths at the border",
     "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
     "date": "2026-12-23T17:00:00+00:00"
-  },
-  {
-    "source": "MIT Technology Review",
-    "kind": "press",
-    "org": "MIT Technology Review",
-    "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-    "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-    "date": "2026-12-23T17:00:00+00:00"
-  },
-  {
-    "source": "The Verge",
-    "kind": "press",
-    "org": "The Verge",
-    "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-    "date": "2026-12-23T16:07:21+00:00"
   },
   {
     "source": "Ars Technica",
@@ -120,36 +160,12 @@
     "date": "2026-12-23T16:01:07+00:00"
   },
   {
-    "source": "Google Research",
-    "kind": "research",
-    "org": "Google",
-    "title": "Transforming raw NMR spectra into precise molecular structures",
-    "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
-    "date": "2026-12-23T15:21:10+00:00"
-  },
-  {
-    "source": "The Verge",
-    "kind": "press",
-    "org": "The Verge",
-    "title": "Claude is refusing to do a ton of math now",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-    "date": "2026-12-23T15:13:22+00:00"
-  },
-  {
     "source": "MIT News",
     "kind": "research",
     "org": "MIT News",
     "title": "Samuel Madden named head of the Department of Electrical Engineering and Computer Science",
     "url": "https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223",
     "date": "2026-12-23T14:40:00+00:00"
-  },
-  {
-    "source": "The Verge",
-    "kind": "press",
-    "org": "The Verge",
-    "title": "Meta is glasslighting me on smart glasses privacy",
-    "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
-    "date": "2026-12-23T12:30:00+00:00"
   },
   {
     "source": "Rest of World",
@@ -160,59 +176,11 @@
     "date": "2026-12-23T11:00:00+00:00"
   },
   {
-    "source": "Wired",
-    "kind": "press",
-    "org": "Wired",
-    "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
-    "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
-    "date": "2026-12-23T10:30:00+00:00"
-  },
-  {
     "source": "Simon Willison",
     "kind": "analysis",
     "org": "Simon Willison",
     "title": "Quoting Boris Cherny",
     "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
     "date": "2026-12-23T10:29:47+00:00"
-  },
-  {
-    "source": "Wired",
-    "kind": "press",
-    "org": "Wired",
-    "title": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
-    "url": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/",
-    "date": "2026-12-23T07:00:00+00:00"
-  },
-  {
-    "source": "OpenAI",
-    "kind": "vendor",
-    "org": "OpenAI",
-    "title": "Animating worlds",
-    "url": "https://openai.com/index/animating-worlds",
-    "date": "2026-12-23T00:00:00+00:00"
-  },
-  {
-    "source": "OpenAI",
-    "kind": "vendor",
-    "org": "OpenAI",
-    "title": "A Sonnet for Another Machine",
-    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-    "date": "2026-12-23T00:00:00+00:00"
-  },
-  {
-    "source": "Simon Willison",
-    "kind": "analysis",
-    "org": "Simon Willison",
-    "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
-    "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
-    "date": "2026-12-22T23:58:27+00:00"
-  },
-  {
-    "source": "MIT News",
-    "kind": "research",
-    "org": "MIT News",
-    "title": "MIT community members elected to the National Academy of Inventors for 2026",
-    "url": "https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222",
-    "date": "2026-12-22T20:15:00+00:00"
   }
 ]
