@@ -128,51 +128,105 @@ Bez ```json.
 
 Format:
 
-[
-  {{
-    "id": 0,
-    "title": "...",
-    "summary": "...",
-    "so_what": "...",
-    "category": "..."
-  }}
-]
+{{
+  "news": [
+    {{
+      "id": 0,
+      "title": "...",
+      "summary": "...",
+      "so_what": "...",
+      "category": "..."
+    }}
+  ]
+}}
 
 NEWSY:
 
 {pool}
 """
 
-response = client.chat.completions.create(
-    model="gpt-5.6",
-    messages=[
-        {
-            "role": "user",
-            "content": prompt
-        }
-    ]
-)
+# =========================================================
+# ZAPYTANIE DO MODELU
+#
+# Schemat wymusza poprawny JSON po stronie API. Sama prośba
+# w prompcie nie wystarczyła: 26.12.2026 model otworzył tytuł
+# polskim cudzysłowem zamiast zwykłego i wydanie nie wyszło.
+# Ponawianie zostaje na wypadek uciętej albo pustej odpowiedzi.
+# =========================================================
 
-text = response.choices[0].message.content.strip()
+MAX_ATTEMPTS = 3
 
-# Awaryjne usunięcie bloków markdown, gdyby model mimo instrukcji ich użył
-text = text.replace("```json", "").replace("```", "").strip()
+RESPONSE_FORMAT = {
+    "type": "json_schema",
+    "json_schema": {
+        "name": "wydanie",
+        "strict": True,
+        "schema": {
+            "type": "object",
+            "properties": {
+                "news": {
+                    "type": "array",
+                    "items": {
+                        "type": "object",
+                        "properties": {
+                            "id": {"type": "integer"},
+                            "title": {"type": "string"},
+                            "summary": {"type": "string"},
+                            "so_what": {"type": "string"},
+                            "category": {"type": "string"},
+                        },
+                        "required": ["id", "title", "summary", "so_what", "category"],
+                        "additionalProperties": False,
+                    },
+                },
+            },
+            "required": ["news"],
+            "additionalProperties": False,
+        },
+    },
+}
 
-try:
-    chosen = json.loads(text)
-except json.JSONDecodeError:
-    print("Błąd: model nie zwrócił poprawnego JSON-a.")
-    print("\nOdpowiedź modelu:\n")
-    print(text)
-    raise
 
-if not isinstance(chosen, list):
-    raise ValueError("Odpowiedź modelu nie jest listą.")
-
-if len(chosen) != DAILY_COUNT:
-    raise ValueError(
-        f"Model zwrócił {len(chosen)} newsów zamiast dokładnie {DAILY_COUNT}."
+def ask_model():
+    response = client.chat.completions.create(
+        model="gpt-5.6",
+        messages=[
+            {
+                "role": "user",
+                "content": prompt
+            }
+        ],
+        response_format=RESPONSE_FORMAT,
     )
+
+    text = (response.choices[0].message.content or "").strip()
+
+    try:
+        result = json.loads(text)["news"]
+    except (json.JSONDecodeError, KeyError, TypeError) as e:
+        print("Odpowiedź modelu:\n")
+        print(text)
+        raise ValueError(f"model nie zwrócił poprawnego JSON-a ({e!r})")
+
+    if not isinstance(result, list):
+        raise ValueError("odpowiedź modelu nie zawiera listy newsów")
+
+    if len(result) != DAILY_COUNT:
+        raise ValueError(
+            f"model zwrócił {len(result)} newsów zamiast dokładnie {DAILY_COUNT}"
+        )
+
+    return result
+
+
+for attempt in range(1, MAX_ATTEMPTS + 1):
+    try:
+        chosen = ask_model()
+        break
+    except ValueError as e:
+        print(f"Próba {attempt} z {MAX_ATTEMPTS} nieudana: {e}")
+        if attempt == MAX_ATTEMPTS:
+            raise
 
 
 # =========================================================

@@ -1,35 +1,5 @@
 [
   {
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-    "title": "Megacentrum danych Meta testuje nowe prawo",
-    "category": "Infrastructure",
-    "published_on": "2026-12-18"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-    "title": "Thinking Machines pokazuje model czasu rzeczywistego",
-    "category": "Models",
-    "published_on": "2026-12-18"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-    "title": "Pozew: Grok udzielił porady dotyczącej samobójstwa",
-    "category": "Safety",
-    "published_on": "2026-12-18"
-  },
-  {
-    "url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
-    "title": "Krótsze notatki treningowe ułatwiają wdrażanie AI na urządzeniach",
-    "category": "Research",
-    "published_on": "2026-12-18"
-  },
-  {
-    "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
-    "title": "Mistral stawia na tanie modele z otwartymi wagami",
-    "category": "Business",
-    "published_on": "2026-12-18"
-  },
-  {
     "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
     "title": "FTC i DOJ obejmują odwrotne przejęcia kontrolą antymonopolową",
     "category": "Regulation",
@@ -238,5 +208,35 @@
     "title": "Oddolni pracownicy odzyskują wpływ na AI",
     "category": "Society",
     "published_on": "2026-12-25"
+  },
+  {
+    "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+    "title": "Gemini Gems zmieniają się w bezpłatne Skills",
+    "category": "Tools",
+    "published_on": "2026-12-26"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+    "title": "„Pace-quitting” odpowiedzią pracowników na tempo AI",
+    "category": "Society",
+    "published_on": "2026-12-26"
+  },
+  {
+    "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+    "title": "Pracownik Anthropic o nadmiernej ostrożności Opus 5.6",
+    "category": "Safety",
+    "published_on": "2026-12-26"
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+    "title": "Jensen Huang i ciemna strona mitu założyciela",
+    "category": "Business",
+    "published_on": "2026-12-26"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+    "title": "W obronie antykapitalistycznych agentów-poetów OpenAI",
+    "category": "Agents",
+    "published_on": "2026-12-26"
   }
 ]

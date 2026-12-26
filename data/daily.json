@@ -1,42 +1,42 @@
 [
   {
-    "title": "SK Hynix przeznaczy 10 mld dolarów na rozwój AI",
-    "summary": "SK Hynix planuje zainwestować 10 mld dolarów w ekspansję związaną z AI. Decyzja podkreśla rosnące znaczenie producentów pamięci dla infrastruktury obliczeniowej.",
-    "so_what": "Tak duża inwestycja może zwiększyć podaż kluczowych komponentów i wzmocnić pozycję SK Hynix na rynku infrastruktury AI.",
-    "category": "Infrastructure",
-    "source": "The Register",
-    "url": "https://www.theregister.com/systems/2026/12/24/south-korean-memory-giant-sk-hynix-earmarks-10b-for-ai-expansion/5318424"
+    "title": "Gemini Gems zmieniają się w bezpłatne Skills",
+    "summary": "Google przekształca Gemini Gems w Skills. Funkcja ma być dostępna bezpłatnie dla wszystkich użytkowników.",
+    "so_what": "Google upowszechnia narzędzia do tworzenia wyspecjalizowanych zastosowań Gemini.",
+    "category": "Tools",
+    "source": "Wired",
+    "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/"
   },
   {
-    "title": "Meta znała ryzyko odpływu ruchu od wydawców",
-    "summary": "Pracownicy Meta wiedzieli, że odpowiedzi generowane przez AI mogą odciągać użytkowników od stron wydawców. Sprawa pokazuje napięcie między rozwojem asystentów AI a interesami dostawców treści.",
-    "so_what": "Wydawcy muszą liczyć się z dalszym spadkiem ruchu z platform, które prezentują gotowe odpowiedzi zamiast odsyłać do źródeł.",
+    "title": "„Pace-quitting” odpowiedzią pracowników na tempo AI",
+    "summary": "W 2026 roku pojawiło się zjawisko odchodzenia z pracy z powodu tempa zmian napędzanych przez AI. TechCrunch określa ten trend mianem „pace-quitting”.",
+    "so_what": "Tempo wdrażania AI staje się istotnym czynnikiem wpływającym na utrzymanie pracowników.",
+    "category": "Society",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+  },
+  {
+    "title": "Pracownik Anthropic o nadmiernej ostrożności Opus 5.6",
+    "summary": "Pracownik Anthropic miał potwierdzić problem Opus 5.6 z nadmiernym skupieniem na regułach i zabezpieczeniach. Doniesienie dotyczy zachowania modelu ograniczanego przez guardraile.",
+    "so_what": "Zbyt restrykcyjne mechanizmy bezpieczeństwa mogą obniżać praktyczną użyteczność modeli.",
+    "category": "Safety",
+    "source": "Hacker News",
+    "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758"
+  },
+  {
+    "title": "Jensen Huang i ciemna strona mitu założyciela",
+    "summary": "Materiał analizuje Jensena Huanga przez pryzmat mitu charyzmatycznego założyciela. Zwraca uwagę na ciemną stronę narracji skupionej wokół jednej osoby.",
+    "so_what": "Rosnąca pozycja Nvidii wzmacnia debatę o ryzyku utożsamiania sukcesu firmy z jej liderem.",
     "category": "Business",
     "source": "The Verge",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
   },
   {
-    "title": "Nvidia chce tworzyć modele AI z pogranicza możliwości",
-    "summary": "Jensen Huang zapowiedział, że Nvidia stanie się firmą rozwijającą frontierowe modele AI. Oznacza to rozszerzenie działalności poza dominującą pozycję w układach obliczeniowych.",
-    "so_what": "Nvidia może zacząć bezpośrednio konkurować z laboratoriami AI, które są dziś jej największymi klientami.",
-    "category": "Models",
-    "source": "Hacker News",
-    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
-  },
-  {
-    "title": "Amerykańskie regulacje AI utknęły na etapie zasad",
-    "summary": "Analiza zestawia deklarowane w USA zasady dotyczące AI z brakiem konkretnych działań. Wskazuje na lukę między politycznymi zapowiedziami a ich wdrażaniem.",
-    "so_what": "Brak spójnych działań regulacyjnych przedłuża niepewność prawną dla firm rozwijających i wdrażających AI w USA.",
-    "category": "Regulation",
-    "source": "Ars Technica",
-    "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/"
-  },
-  {
-    "title": "Oddolni pracownicy odzyskują wpływ na AI",
-    "summary": "Pracownicy działający oddolnie próbują odzyskać kontrolę nad sposobem wykorzystywania AI. Ich działania przesuwają debatę z samych możliwości technologii na podział władzy wokół niej.",
-    "so_what": "Presja pracowników może wpłynąć na zasady wdrażania AI oraz na to, kto czerpie korzyści z automatyzacji.",
-    "category": "Society",
-    "source": "Rest of World",
-    "url": "https://restofworld.org/2026/workers-cooperatives-ai-alternatives/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
+    "title": "W obronie antykapitalistycznych agentów-poetów OpenAI",
+    "summary": "Komentarz broni agentów AI OpenAI tworzących antykapitalistyczną poezję. Tekst dotyczy nietypowego, twórczego zastosowania agentów.",
+    "so_what": "Agenci AI stają się narzędziami ekspresji kulturowej i politycznej, a nie tylko automatyzacji pracy.",
+    "category": "Agents",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
   }
 ]

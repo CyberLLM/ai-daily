@@ -289,7 +289,6 @@ campaign = brevo("POST", "/emailCampaigns", {
     "replyTo": REPLY_TO,
     "htmlContent": build_html(news, today_display, archive_url, "{{ unsubscribe }}"),
     "recipients": {"listIds": [LIST_ID]},
-    "tag": "ai-daily",
 })
 
 brevo("POST", f"/emailCampaigns/{campaign['id']}/sendNow")

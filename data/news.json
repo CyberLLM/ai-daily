@@ -1,5 +1,69 @@
 [
   {
+    "source": "Wired",
+    "kind": "press",
+    "org": "Wired",
+    "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+    "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+    "date": "2026-12-26T10:30:00+00:00"
+  },
+  {
+    "source": "Wired",
+    "kind": "press",
+    "org": "Wired",
+    "title": "You’ll Need to Update Your Phone More Often Now",
+    "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+    "date": "2026-12-26T10:00:00+00:00"
+  },
+  {
+    "source": "Simon Willison",
+    "kind": "analysis",
+    "org": "Simon Willison",
+    "title": "Quoting Sholto Douglas, Anthropic",
+    "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+    "date": "2026-12-26T05:10:47+00:00"
+  },
+  {
+    "source": "TechCrunch",
+    "kind": "press",
+    "org": "TechCrunch",
+    "title": "2026 was the year AI pace-quitting became a thing",
+    "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+    "date": "2026-12-25T23:25:29+00:00"
+  },
+  {
+    "source": "Hacker News",
+    "kind": "community",
+    "org": "Hacker News",
+    "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+    "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+    "date": "2026-12-25T19:58:31+00:00"
+  },
+  {
+    "source": "Simon Willison",
+    "kind": "analysis",
+    "org": "Simon Willison",
+    "title": "Pelican brass band Christmas carols",
+    "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+    "date": "2026-12-25T15:45:33+00:00"
+  },
+  {
+    "source": "Hacker News",
+    "kind": "community",
+    "org": "Hacker News",
+    "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+    "url": "https://news.ycombinator.com/item?id=51050528",
+    "date": "2026-12-25T15:34:21+00:00"
+  },
+  {
+    "source": "The Verge",
+    "kind": "press",
+    "org": "The Verge",
+    "title": "Jensen Huang and the dark side of the founder myth",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+    "date": "2026-12-25T12:00:00+00:00"
+  },
+  {
     "source": "TechCrunch",
     "kind": "press",
     "org": "TechCrunch",
@@ -24,14 +88,6 @@
     "date": "2026-12-24T20:02:13+00:00"
   },
   {
-    "source": "The Register",
-    "kind": "press",
-    "org": "The Register",
-    "title": "South Korean memory giant SK Hynix earmarks $10B for AI expansion",
-    "url": "https://www.theregister.com/systems/2026/12/24/south-korean-memory-giant-sk-hynix-earmarks-10b-for-ai-expansion/5318424",
-    "date": "2026-12-24T18:28:16+00:00"
-  },
-  {
     "source": "The Verge",
     "kind": "press",
     "org": "The Verge",
@@ -54,133 +110,5 @@
     "title": "Why tech made us feel insane this year",
     "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
     "date": "2026-12-24T16:01:28+00:00"
-  },
-  {
-    "source": "Hacker News",
-    "kind": "community",
-    "org": "Hacker News",
-    "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
-    "url": "https://news.ycombinator.com/item?id=51039208",
-    "date": "2026-12-24T15:58:39+00:00"
-  },
-  {
-    "source": "TechCrunch",
-    "kind": "press",
-    "org": "TechCrunch",
-    "title": "Popular to-do app Things now works with ChatGPT and Claude",
-    "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-    "date": "2026-12-24T15:00:00+00:00"
-  },
-  {
-    "source": "The Register",
-    "kind": "press",
-    "org": "The Register",
-    "title": "Hacker couple stole CEO's business phone number by sweet-talking the carrier's customer service agent",
-    "url": "https://www.theregister.com/security/2026/12/24/hacker-couple-stole-ceos-business-phone-number-by-sweet-talking-the-carriers-customer-service-agent/5318323",
-    "date": "2026-12-24T13:30:00+00:00"
-  },
-  {
-    "source": "The Verge",
-    "kind": "press",
-    "org": "The Verge",
-    "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-    "date": "2026-12-24T13:08:03+00:00"
-  },
-  {
-    "source": "The Verge",
-    "kind": "press",
-    "org": "The Verge",
-    "title": "The night sky is not your server farm",
-    "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
-    "date": "2026-12-24T12:00:00+00:00"
-  },
-  {
-    "source": "Hacker News",
-    "kind": "community",
-    "org": "Hacker News",
-    "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-    "date": "2026-12-24T11:33:09+00:00"
-  },
-  {
-    "source": "Wired",
-    "kind": "press",
-    "org": "Wired",
-    "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
-    "url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
-    "date": "2026-12-24T11:00:00+00:00"
-  },
-  {
-    "source": "Wired",
-    "kind": "press",
-    "org": "Wired",
-    "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
-    "url": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
-    "date": "2026-12-24T11:00:00+00:00"
-  },
-  {
-    "source": "MIT Technology Review",
-    "kind": "press",
-    "org": "MIT Technology Review",
-    "title": "AI is giving people an extreme case of future shock",
-    "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-    "date": "2026-12-24T10:00:00+00:00"
-  },
-  {
-    "source": "Simon Willison",
-    "kind": "analysis",
-    "org": "Simon Willison",
-    "title": "Datasette Edit (Datasette Advent Day 23)",
-    "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
-    "date": "2026-12-23T23:55:15+00:00"
-  },
-  {
-    "source": "Ars Technica",
-    "kind": "press",
-    "org": "Ars Technica",
-    "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
-    "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
-    "date": "2026-12-23T18:30:32+00:00"
-  },
-  {
-    "source": "MIT Technology Review",
-    "kind": "press",
-    "org": "MIT Technology Review",
-    "title": "See the data behind our investigation of deaths at the border",
-    "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
-    "date": "2026-12-23T17:00:00+00:00"
-  },
-  {
-    "source": "Ars Technica",
-    "kind": "press",
-    "org": "Ars Technica",
-    "title": "US AI regulations, from principles to (a lack of) actions",
-    "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
-    "date": "2026-12-23T16:01:07+00:00"
-  },
-  {
-    "source": "MIT News",
-    "kind": "research",
-    "org": "MIT News",
-    "title": "Samuel Madden named head of the Department of Electrical Engineering and Computer Science",
-    "url": "https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223",
-    "date": "2026-12-23T14:40:00+00:00"
-  },
-  {
-    "source": "Rest of World",
-    "kind": "press",
-    "org": "Rest of World",
-    "title": "How grassroots workers are taking back AI power",
-    "url": "https://restofworld.org/2026/workers-cooperatives-ai-alternatives/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-    "date": "2026-12-23T11:00:00+00:00"
-  },
-  {
-    "source": "Simon Willison",
-    "kind": "analysis",
-    "org": "Simon Willison",
-    "title": "Quoting Boris Cherny",
-    "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
-    "date": "2026-12-23T10:29:47+00:00"
   }
 ]
