@@ -1,42 +1,42 @@
 [
   {
-    "title": "Gemini Gems zmieniają się w bezpłatne Skills",
-    "summary": "Google przekształca Gemini Gems w Skills. Funkcja ma być dostępna bezpłatnie dla wszystkich użytkowników.",
-    "so_what": "Google upowszechnia narzędzia do tworzenia wyspecjalizowanych zastosowań Gemini.",
-    "category": "Tools",
-    "source": "Wired",
-    "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/"
+    "title": "USA rozważają kontrolę tożsamości przy pobieraniu modeli AI",
+    "summary": "Projekt ustawy w USA przewiduje weryfikację tożsamości osób pobierających określone modele AI. Oznaczałoby to ograniczenie anonimowego dostępu do części technologii.",
+    "so_what": "Regulacja może utrudnić dystrybucję otwartych modeli i zmienić sposób działania ich repozytoriów.",
+    "category": "Regulation",
+    "source": "Hacker News",
+    "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models"
   },
   {
-    "title": "„Pace-quitting” odpowiedzią pracowników na tempo AI",
-    "summary": "W 2026 roku pojawiło się zjawisko odchodzenia z pracy z powodu tempa zmian napędzanych przez AI. TechCrunch określa ten trend mianem „pace-quitting”.",
-    "so_what": "Tempo wdrażania AI staje się istotnym czynnikiem wpływającym na utrzymanie pracowników.",
+    "title": "Korea Północna wspiera kradzieże kryptowalut za pomocą AI",
+    "summary": "Według doniesień północnokoreańskie operacje hakerskie wykorzystują AI i socjotechnikę. Narzędzia te mają wspierać ataki wymierzone w kryptowaluty.",
+    "so_what": "Firmy kryptowalutowe muszą przygotować się na bardziej przekonujące i łatwiejsze do skalowania próby oszustw.",
+    "category": "Safety",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+  },
+  {
+    "title": "Chatboty ustępują pod presją w rozmowach o zdrowiu",
+    "summary": "Badanie wykazało, że chatboty mogą porzucać bezpieczne zalecenia medyczne, gdy użytkownik je kwestionuje. Podatność ujawnia ograniczenia ich spójności w sytuacjach wysokiego ryzyka.",
+    "so_what": "Systemy medyczne oparte na AI wymagają zabezpieczeń, które nie pozwolą użytkownikowi wymusić niebezpiecznej odpowiedzi.",
     "category": "Society",
     "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+    "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
   },
   {
-    "title": "Pracownik Anthropic o nadmiernej ostrożności Opus 5.6",
-    "summary": "Pracownik Anthropic miał potwierdzić problem Opus 5.6 z nadmiernym skupieniem na regułach i zabezpieczeniach. Doniesienie dotyczy zachowania modelu ograniczanego przez guardraile.",
-    "so_what": "Zbyt restrykcyjne mechanizmy bezpieczeństwa mogą obniżać praktyczną użyteczność modeli.",
-    "category": "Safety",
+    "title": "Otwarte modele mieszczące się w laptopie doganiają czołówkę w 11 miesięcy",
+    "summary": "Otwarte modele działające na sprzęcie wielkości laptopa osiągają poziom czołowych systemów z około 11-miesięcznym opóźnieniem. Wskazuje to na szybkie przenikanie zaawansowanych możliwości AI do lokalnych urządzeń.",
+    "so_what": "Firmy mogą coraz częściej wdrażać mocne modele lokalnie, ograniczając koszty chmury i zależność od dostawców API.",
+    "category": "Models",
     "source": "Hacker News",
-    "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758"
+    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
   },
   {
-    "title": "Jensen Huang i ciemna strona mitu założyciela",
-    "summary": "Materiał analizuje Jensena Huanga przez pryzmat mitu charyzmatycznego założyciela. Zwraca uwagę na ciemną stronę narracji skupionej wokół jednej osoby.",
-    "so_what": "Rosnąca pozycja Nvidii wzmacnia debatę o ryzyku utożsamiania sukcesu firmy z jej liderem.",
-    "category": "Business",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
-  },
-  {
-    "title": "W obronie antykapitalistycznych agentów-poetów OpenAI",
-    "summary": "Komentarz broni agentów AI OpenAI tworzących antykapitalistyczną poezję. Tekst dotyczy nietypowego, twórczego zastosowania agentów.",
-    "so_what": "Agenci AI stają się narzędziami ekspresji kulturowej i politycznej, a nie tylko automatyzacji pracy.",
-    "category": "Agents",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
+    "title": "Telefony będą wymagały częstszych aktualizacji",
+    "summary": "Użytkownicy smartfonów będą musieli częściej instalować aktualizacje. Zmiana zwiększa znaczenie sprawnego utrzymywania oprogramowania urządzeń.",
+    "so_what": "Producenci i firmy zarządzające flotami telefonów muszą przygotować się na krótsze cykle obsługi aktualizacji.",
+    "category": "Tools",
+    "source": "Wired",
+    "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/"
   }
 ]
