@@ -1,35 +1,5 @@
 [
   {
-    "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-    "title": "Problemy z wdrażaniem AI w kontroli lotów",
-    "category": "Infrastructure",
-    "published_on": "2026-12-20"
-  },
-  {
-    "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
-    "title": "Google pozwane za odpowiedzi Gemini dla nastolatki",
-    "category": "Society",
-    "published_on": "2026-12-20"
-  },
-  {
-    "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
-    "title": "Rój dronów ukrywa wojskową łączność",
-    "category": "Robotics",
-    "published_on": "2026-12-20"
-  },
-  {
-    "url": "https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779",
-    "title": "Anthropic oferuje 100 mln dolarów na badanie błędów AI",
-    "category": "Research",
-    "published_on": "2026-12-20"
-  },
-  {
-    "url": "https://openai.com/index/human-oversight-of-ai-research",
-    "title": "OpenAI mierzy ludzki nadzór nad agentami badawczymi",
-    "category": "Agents",
-    "published_on": "2026-12-20"
-  },
-  {
     "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
     "title": "Eksperymentalny model OpenAI sam wytrenował model potomny",
     "category": "Safety",
@@ -238,5 +208,35 @@
     "title": "Telefony będą wymagały częstszych aktualizacji",
     "category": "Tools",
     "published_on": "2026-12-27"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+    "title": "Trump ostrzega przed ustawą o eksporcie chipów",
+    "category": "Regulation",
+    "published_on": "2026-12-28"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+    "title": "Gemini dostaje zabezpieczenia chroniące kryptografię",
+    "category": "Safety",
+    "published_on": "2026-12-28"
+  },
+  {
+    "url": "https://www.theregister.com/hpc/2026/12/27/supercomputing-gets-trendy-as-the-ai-kids-confront-the-same-problems-hpc-boffins-have-been-solving-for-decades/5313276",
+    "title": "AI mierzy się z problemami znanymi z superkomputerów",
+    "category": "Infrastructure",
+    "published_on": "2026-12-28"
+  },
+  {
+    "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+    "title": "„Vibe printing” jako przyszłość produkcji",
+    "category": "Business",
+    "published_on": "2026-12-28"
+  },
+  {
+    "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+    "title": "Publikowanie repozytoriów Git jako statycznych stron",
+    "category": "Tools",
+    "published_on": "2026-12-28"
   }
 ]

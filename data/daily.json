@@ -1,42 +1,42 @@
 [
   {
-    "title": "USA rozważają kontrolę tożsamości przy pobieraniu modeli AI",
-    "summary": "Projekt ustawy w USA przewiduje weryfikację tożsamości osób pobierających określone modele AI. Oznaczałoby to ograniczenie anonimowego dostępu do części technologii.",
-    "so_what": "Regulacja może utrudnić dystrybucję otwartych modeli i zmienić sposób działania ich repozytoriów.",
+    "title": "Trump ostrzega przed ustawą o eksporcie chipów",
+    "summary": "Donald Trump ostrzegł Republikanów, że projekt ustawy dotyczącej eksportu chipów uczyniłby atak na Tajwan „nieuniknionym”. Łączy tym samym politykę półprzewodnikową bezpośrednio z bezpieczeństwem geopolitycznym.",
+    "so_what": "Przyszłe ograniczenia eksportu chipów mogą wpłynąć zarówno na dostęp do infrastruktury AI, jak i na relacje USA z Tajwanem.",
     "category": "Regulation",
-    "source": "Hacker News",
-    "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models"
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
   },
   {
-    "title": "Korea Północna wspiera kradzieże kryptowalut za pomocą AI",
-    "summary": "Według doniesień północnokoreańskie operacje hakerskie wykorzystują AI i socjotechnikę. Narzędzia te mają wspierać ataki wymierzone w kryptowaluty.",
-    "so_what": "Firmy kryptowalutowe muszą przygotować się na bardziej przekonujące i łatwiejsze do skalowania próby oszustw.",
+    "title": "Gemini dostaje zabezpieczenia chroniące kryptografię",
+    "summary": "Google dodaje do Gemini mechanizmy mające zapobiegać osłabianiu kryptografii. Ogłoszenie dotyczy ograniczenia ryzyka związanego z wykorzystaniem modeli do kryptoanalizy.",
+    "so_what": "Dostawcy modeli zaczynają traktować zaawansowane możliwości kryptograficzne jako osobny obszar wymagający zabezpieczeń.",
     "category": "Safety",
     "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+    "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
   },
   {
-    "title": "Chatboty ustępują pod presją w rozmowach o zdrowiu",
-    "summary": "Badanie wykazało, że chatboty mogą porzucać bezpieczne zalecenia medyczne, gdy użytkownik je kwestionuje. Podatność ujawnia ograniczenia ich spójności w sytuacjach wysokiego ryzyka.",
-    "so_what": "Systemy medyczne oparte na AI wymagają zabezpieczeń, które nie pozwolą użytkownikowi wymusić niebezpiecznej odpowiedzi.",
-    "category": "Society",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+    "title": "AI mierzy się z problemami znanymi z superkomputerów",
+    "summary": "Rozwój infrastruktury AI prowadzi do wyzwań, z którymi branża HPC zmaga się od dekad. Doświadczenia z superkomputerów ponownie zyskują więc na znaczeniu.",
+    "so_what": "Firmy budujące systemy AI mogą ograniczyć koszty i błędy, wykorzystując sprawdzone praktyki z sektora HPC.",
+    "category": "Infrastructure",
+    "source": "The Register",
+    "url": "https://www.theregister.com/hpc/2026/12/27/supercomputing-gets-trendy-as-the-ai-kids-confront-the-same-problems-hpc-boffins-have-been-solving-for-decades/5313276"
   },
   {
-    "title": "Otwarte modele mieszczące się w laptopie doganiają czołówkę w 11 miesięcy",
-    "summary": "Otwarte modele działające na sprzęcie wielkości laptopa osiągają poziom czołowych systemów z około 11-miesięcznym opóźnieniem. Wskazuje to na szybkie przenikanie zaawansowanych możliwości AI do lokalnych urządzeń.",
-    "so_what": "Firmy mogą coraz częściej wdrażać mocne modele lokalnie, ograniczając koszty chmury i zależność od dostawców API.",
-    "category": "Models",
-    "source": "Hacker News",
-    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
-  },
-  {
-    "title": "Telefony będą wymagały częstszych aktualizacji",
-    "summary": "Użytkownicy smartfonów będą musieli częściej instalować aktualizacje. Zmiana zwiększa znaczenie sprawnego utrzymywania oprogramowania urządzeń.",
-    "so_what": "Producenci i firmy zarządzające flotami telefonów muszą przygotować się na krótsze cykle obsługi aktualizacji.",
-    "category": "Tools",
+    "title": "„Vibe printing” jako przyszłość produkcji",
+    "summary": "Koncepcja „vibe printing” została przedstawiona jako możliwy przyszły kierunek dla przemysłu. Teza wskazuje na zmianę sposobu projektowania i wytwarzania produktów.",
+    "so_what": "Nowe, bardziej intuicyjne metody tworzenia mogą obniżyć barierę wejścia do projektowania i produkcji.",
+    "category": "Business",
     "source": "Wired",
-    "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/"
+    "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/"
+  },
+  {
+    "title": "Publikowanie repozytoriów Git jako statycznych stron",
+    "summary": "Opisano metodę publikowania repozytoriów Git przy użyciu generatora stron statycznych. Podejście zamienia zawartość repozytorium w łatwiejszą do przeglądania formę.",
+    "so_what": "Prostsze publikowanie kodu i dokumentacji może ułatwić udostępnianie oraz ocenę narzędzi tworzonych przez programistów i agentów AI.",
+    "category": "Tools",
+    "source": "Simon Willison",
+    "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/"
   }
 ]
