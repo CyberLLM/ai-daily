@@ -1,42 +1,42 @@
 [
   {
-    "title": "Trump ostrzega przed ustawą o eksporcie chipów",
-    "summary": "Donald Trump ostrzegł Republikanów, że projekt ustawy dotyczącej eksportu chipów uczyniłby atak na Tajwan „nieuniknionym”. Łączy tym samym politykę półprzewodnikową bezpośrednio z bezpieczeństwem geopolitycznym.",
-    "so_what": "Przyszłe ograniczenia eksportu chipów mogą wpłynąć zarówno na dostęp do infrastruktury AI, jak i na relacje USA z Tajwanem.",
-    "category": "Regulation",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
-  },
-  {
-    "title": "Gemini dostaje zabezpieczenia chroniące kryptografię",
-    "summary": "Google dodaje do Gemini mechanizmy mające zapobiegać osłabianiu kryptografii. Ogłoszenie dotyczy ograniczenia ryzyka związanego z wykorzystaniem modeli do kryptoanalizy.",
-    "so_what": "Dostawcy modeli zaczynają traktować zaawansowane możliwości kryptograficzne jako osobny obszar wymagający zabezpieczeń.",
+    "title": "Mistral AI ujawnia naruszenie bezpieczeństwa",
+    "summary": "Mistral AI poinformował o naruszeniu bezpieczeństwa. Firma zaleciła użytkownikom zmianę danych uwierzytelniających.",
+    "so_what": "Użytkownicy usług Mistral AI powinni niezwłocznie zmienić swoje dane logowania.",
     "category": "Safety",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+    "source": "Hacker News",
+    "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
   },
   {
-    "title": "AI mierzy się z problemami znanymi z superkomputerów",
-    "summary": "Rozwój infrastruktury AI prowadzi do wyzwań, z którymi branża HPC zmaga się od dekad. Doświadczenia z superkomputerów ponownie zyskują więc na znaczeniu.",
-    "so_what": "Firmy budujące systemy AI mogą ograniczyć koszty i błędy, wykorzystując sprawdzone praktyki z sektora HPC.",
+    "title": "Zaostrzone kontrole eksportu AI wejdą w życie bez podpisu Trumpa",
+    "summary": "Donald Trump odmówił podpisania ustawy zaostrzającej kontrolę eksportu technologii AI. Pozwoli jednak, by ustawa weszła w życie bez jego podpisu.",
+    "so_what": "Firmy dostarczające technologie AI za granicę będą musiały przygotować się na ostrzejsze ograniczenia.",
+    "category": "Regulation",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+  },
+  {
+    "title": "Chiński boom na centra danych AI napędza zadłużenie",
+    "summary": "Chińskie inwestycje w centra danych AI przyciągają firmy spoza sektora technologicznego. Rozbudowie infrastruktury towarzyszy rosnące zadłużenie.",
+    "so_what": "Wyścig infrastrukturalny wokół AI może zwiększać ryzyko finansowe także poza branżą technologiczną.",
     "category": "Infrastructure",
+    "source": "Rest of World",
+    "url": "https://restofworld.org/2026/chinas-ai-data-center-boom-is-drawing-in-non-tech-companies-and-debt/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
+  },
+  {
+    "title": "Anthropic krytykowany za zbieranie metadanych użytkowników Claude",
+    "summary": "Anthropic znalazł się pod ostrzałem za masowe gromadzenie metadanych użytkowników Claude. Kontrowersje dotyczą praktyk związanych z danymi osób korzystających z usługi.",
+    "so_what": "Dostawcy modeli AI będą pod coraz większą presją, by jasno ograniczać i wyjaśniać zbieranie danych użytkowników.",
+    "category": "Safety",
     "source": "The Register",
-    "url": "https://www.theregister.com/hpc/2026/12/27/supercomputing-gets-trendy-as-the-ai-kids-confront-the-same-problems-hpc-boffins-have-been-solving-for-decades/5313276"
+    "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502"
   },
   {
-    "title": "„Vibe printing” jako przyszłość produkcji",
-    "summary": "Koncepcja „vibe printing” została przedstawiona jako możliwy przyszły kierunek dla przemysłu. Teza wskazuje na zmianę sposobu projektowania i wytwarzania produktów.",
-    "so_what": "Nowe, bardziej intuicyjne metody tworzenia mogą obniżyć barierę wejścia do projektowania i produkcji.",
-    "category": "Business",
-    "source": "Wired",
-    "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/"
-  },
-  {
-    "title": "Publikowanie repozytoriów Git jako statycznych stron",
-    "summary": "Opisano metodę publikowania repozytoriów Git przy użyciu generatora stron statycznych. Podejście zamienia zawartość repozytorium w łatwiejszą do przeglądania formę.",
-    "so_what": "Prostsze publikowanie kodu i dokumentacji może ułatwić udostępnianie oraz ocenę narzędzi tworzonych przez programistów i agentów AI.",
-    "category": "Tools",
-    "source": "Simon Willison",
-    "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/"
+    "title": "AI podważa zaufanie do słowa pisanego",
+    "summary": "Upowszechnienie AI osłabiło zaufanie do treści pisanych. Wiarygodność tekstu stała się jednym z kluczowych problemów mijającego roku.",
+    "so_what": "Firmy i media potrzebują skuteczniejszych sposobów potwierdzania pochodzenia oraz autentyczności publikowanych treści.",
+    "category": "Society",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026"
   }
 ]

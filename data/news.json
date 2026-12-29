@@ -3,57 +3,137 @@
     "source": "Hacker News",
     "kind": "community",
     "org": "Hacker News",
-    "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
-    "url": "https://news.ycombinator.com/item?id=51080871",
-    "date": "2026-12-28T02:37:09+00:00"
-  },
-  {
-    "source": "Hacker News",
-    "kind": "community",
-    "org": "Hacker News",
-    "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-    "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-    "date": "2026-12-28T02:32:15+00:00"
-  },
-  {
-    "source": "Hacker News",
-    "kind": "community",
-    "org": "Hacker News",
-    "title": "Anthropic engineer argues Claude should have conditional lethal authority",
-    "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
-    "date": "2026-12-28T00:07:54+00:00"
-  },
-  {
-    "source": "Hacker News",
-    "kind": "community",
-    "org": "Hacker News",
-    "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
-    "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
-    "date": "2026-12-27T23:05:55+00:00"
+    "title": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
+    "url": "https://emeraldbook.org/news/dec-2526-2/",
+    "date": "2026-12-29T04:13:21+00:00"
   },
   {
     "source": "TechCrunch",
     "kind": "press",
     "org": "TechCrunch",
-    "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-    "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-    "date": "2026-12-27T22:15:00+00:00"
+    "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+    "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+    "date": "2026-12-28T22:30:28+00:00"
+  },
+  {
+    "source": "The Register",
+    "kind": "press",
+    "org": "The Register",
+    "title": "Anthropic under fire for hoovering up metadata on Claude users",
+    "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+    "date": "2026-12-28T22:03:09+00:00"
   },
   {
     "source": "TechCrunch",
     "kind": "press",
     "org": "TechCrunch",
-    "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-    "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-    "date": "2026-12-27T19:32:22+00:00"
+    "title": "Can a word-guessing game keep AI under control?",
+    "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+    "date": "2026-12-28T21:27:00+00:00"
+  },
+  {
+    "source": "Hacker News",
+    "kind": "community",
+    "org": "Hacker News",
+    "title": "Fraude – Anthropic Wall of Shame",
+    "url": "https://edison-land.github.io/fraude/?lang=en",
+    "date": "2026-12-28T20:39:57+00:00"
   },
   {
     "source": "TechCrunch",
     "kind": "press",
     "org": "TechCrunch",
-    "title": "Asia-Pacific ends 2026 on high cyber alert",
-    "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-    "date": "2026-12-27T17:00:00+00:00"
+    "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+    "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+    "date": "2026-12-28T20:33:01+00:00"
+  },
+  {
+    "source": "Hacker News",
+    "kind": "community",
+    "org": "Hacker News",
+    "title": "Mistral AI discloses breach, asks users to rotate credentials",
+    "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+    "date": "2026-12-28T18:06:20+00:00"
+  },
+  {
+    "source": "Google AI",
+    "kind": "vendor",
+    "org": "Google",
+    "title": "6 ways to stick to your 2027 resolutions with Search",
+    "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+    "date": "2026-12-28T16:00:00+00:00"
+  },
+  {
+    "source": "The Verge",
+    "kind": "press",
+    "org": "The Verge",
+    "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+    "date": "2026-12-28T15:13:10+00:00"
+  },
+  {
+    "source": "The Register",
+    "kind": "press",
+    "org": "The Register",
+    "title": "Hollywood-style cyberattacks became a reality in 2026, thanks to AI",
+    "url": "https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335",
+    "date": "2026-12-28T14:01:00+00:00"
+  },
+  {
+    "source": "Ars Technica",
+    "kind": "press",
+    "org": "Ars Technica",
+    "title": "2026 was the year that AI changed security forever",
+    "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+    "date": "2026-12-28T13:00:38+00:00"
+  },
+  {
+    "source": "The Verge",
+    "kind": "press",
+    "org": "The Verge",
+    "title": "I’m ready to hand my inbox over to AI",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+    "date": "2026-12-28T13:00:00+00:00"
+  },
+  {
+    "source": "Hacker News",
+    "kind": "community",
+    "org": "Hacker News",
+    "title": "SomebodyGPT – Humans Replace AI",
+    "url": "https://somebodygpt.com/",
+    "date": "2026-12-28T12:39:41+00:00"
+  },
+  {
+    "source": "The Verge",
+    "kind": "press",
+    "org": "The Verge",
+    "title": "The year AI broke our faith in the written world",
+    "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+    "date": "2026-12-28T12:30:00+00:00"
+  },
+  {
+    "source": "Rest of World",
+    "kind": "press",
+    "org": "Rest of World",
+    "title": "China’s AI data center boom is drawing in non-tech companies — and debt",
+    "url": "https://restofworld.org/2026/chinas-ai-data-center-boom-is-drawing-in-non-tech-companies-and-debt/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+    "date": "2026-12-28T11:00:06+00:00"
+  },
+  {
+    "source": "Wired",
+    "kind": "press",
+    "org": "Wired",
+    "title": "Math Drama Is Officially the Sexiest Drama",
+    "url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
+    "date": "2026-12-28T11:00:00+00:00"
+  },
+  {
+    "source": "Wired",
+    "kind": "press",
+    "org": "Wired",
+    "title": "The Most Dangerous People on the Internet in 2026",
+    "url": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/",
+    "date": "2026-12-28T10:00:00+00:00"
   },
   {
     "source": "Google DeepMind",
@@ -67,40 +147,16 @@
     "source": "Simon Willison",
     "kind": "analysis",
     "org": "Simon Willison",
-    "title": "Publishing Git repos with a static site generator",
-    "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
-    "date": "2026-12-27T12:25:25+00:00"
-  },
-  {
-    "source": "Simon Willison",
-    "kind": "analysis",
-    "org": "Simon Willison",
     "title": "Endings and Beginnings",
     "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
     "date": "2026-12-27T11:54:04+00:00"
   },
   {
-    "source": "The Register",
-    "kind": "press",
-    "org": "The Register",
-    "title": "Supercomputing gets trendy as the AI kids confront the same problems HPC boffins have been solving for decades",
-    "url": "https://www.theregister.com/hpc/2026/12/27/supercomputing-gets-trendy-as-the-ai-kids-confront-the-same-problems-hpc-boffins-have-been-solving-for-decades/5313276",
-    "date": "2026-12-27T11:41:00+00:00"
-  },
-  {
-    "source": "Wired",
-    "kind": "press",
-    "org": "Wired",
-    "title": "Vibe Printing Is the Future of Manufacturing",
-    "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
-    "date": "2026-12-27T11:00:00+00:00"
-  },
-  {
-    "source": "Wired",
-    "kind": "press",
-    "org": "Wired",
-    "title": "It’s Official. I’m a Widget Guy Now",
-    "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
-    "date": "2026-12-27T10:30:00+00:00"
+    "source": "Simon Willison",
+    "kind": "analysis",
+    "org": "Simon Willison",
+    "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+    "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+    "date": "2026-12-27T10:05:56+00:00"
   }
 ]
