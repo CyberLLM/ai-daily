@@ -1,42 +1,42 @@
 [
   {
-    "title": "Mistral AI ujawnia naruszenie bezpieczeństwa",
-    "summary": "Mistral AI poinformował o naruszeniu bezpieczeństwa. Firma zaleciła użytkownikom zmianę danych uwierzytelniających.",
-    "so_what": "Użytkownicy usług Mistral AI powinni niezwłocznie zmienić swoje dane logowania.",
-    "category": "Safety",
-    "source": "Hacker News",
-    "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
+    "title": "Prywatne obawy kontrastują z narracją Mety o AI",
+    "summary": "Meta publicznie przedstawia optymistyczną wizję rozwoju AI. Prywatnie jej dyrektor ds. AI miał opisywać sytuację w mniej korzystny sposób.",
+    "so_what": "Rozbieżność zwiększa niepewność co do realnych postępów i strategii AI Mety.",
+    "category": "Business",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
   },
   {
-    "title": "Zaostrzone kontrole eksportu AI wejdą w życie bez podpisu Trumpa",
-    "summary": "Donald Trump odmówił podpisania ustawy zaostrzającej kontrolę eksportu technologii AI. Pozwoli jednak, by ustawa weszła w życie bez jego podpisu.",
-    "so_what": "Firmy dostarczające technologie AI za granicę będą musiały przygotować się na ostrzejsze ograniczenia.",
-    "category": "Regulation",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
-  },
-  {
-    "title": "Chiński boom na centra danych AI napędza zadłużenie",
-    "summary": "Chińskie inwestycje w centra danych AI przyciągają firmy spoza sektora technologicznego. Rozbudowie infrastruktury towarzyszy rosnące zadłużenie.",
-    "so_what": "Wyścig infrastrukturalny wokół AI może zwiększać ryzyko finansowe także poza branżą technologiczną.",
-    "category": "Infrastructure",
-    "source": "Rest of World",
-    "url": "https://restofworld.org/2026/chinas-ai-data-center-boom-is-drawing-in-non-tech-companies-and-debt/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
-  },
-  {
-    "title": "Anthropic krytykowany za zbieranie metadanych użytkowników Claude",
-    "summary": "Anthropic znalazł się pod ostrzałem za masowe gromadzenie metadanych użytkowników Claude. Kontrowersje dotyczą praktyk związanych z danymi osób korzystających z usługi.",
-    "so_what": "Dostawcy modeli AI będą pod coraz większą presją, by jasno ograniczać i wyjaśniać zbieranie danych użytkowników.",
+    "title": "Google alarmuje o kradzieży kodu modeli AI",
+    "summary": "Google twierdzi, że atakujący wykradł kod z dwóch modeli AI. Incydent pokazuje, że same modele stają się wartościowym celem ataków.",
+    "so_what": "Firmy rozwijające AI muszą chronić modele i ich kod jak kluczową własność intelektualną.",
     "category": "Safety",
     "source": "The Register",
-    "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502"
+    "url": "https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581"
   },
   {
-    "title": "AI podważa zaufanie do słowa pisanego",
-    "summary": "Upowszechnienie AI osłabiło zaufanie do treści pisanych. Wiarygodność tekstu stała się jednym z kluczowych problemów mijającego roku.",
-    "so_what": "Firmy i media potrzebują skuteczniejszych sposobów potwierdzania pochodzenia oraz autentyczności publikowanych treści.",
+    "title": "XPeng widzi większy potencjał zysku w humanoidach",
+    "summary": "Prezes XPeng uważa, że roboty humanoidalne mogą stać się bardziej rentowne niż samochody firmy. To sygnał rosnących ambicji producentów pojazdów na rynku robotyki.",
+    "so_what": "Kapitał i kompetencje motoryzacyjne mogą coraz szybciej przenosić się do komercyjnej robotyki humanoidalnej.",
+    "category": "Robotics",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
+  },
+  {
+    "title": "PlayStation trenowało AI na danych użytkowników",
+    "summary": "PlayStation miało od miesięcy wykorzystywać dane osobowe użytkowników do trenowania AI. Doniesienie stawia pytania o przejrzystość zasad przetwarzania danych.",
+    "so_what": "Użytkownicy i regulatorzy mogą mocniej naciskać na jasną zgodę na używanie danych do treningu AI.",
     "category": "Society",
     "source": "The Verge",
-    "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026"
+    "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+  },
+  {
+    "title": "Claude wchodzi do pracy biurowej",
+    "summary": "Claude otrzymał pakiet narzędzi biurowych. Rozwiązanie budzi obawy o zalew miejsca pracy niskiej jakości treściami generowanymi przez AI.",
+    "so_what": "Rywalizacja o firmowych użytkowników AI przesuwa się z chatbotów do codziennych narzędzi pracy.",
+    "category": "Tools",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop"
   }
 ]

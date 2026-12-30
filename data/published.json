@@ -1,35 +1,5 @@
 [
   {
-    "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
-    "title": "Kongres zaostrza walkę o chipy AI z Chinami",
-    "category": "Regulation",
-    "published_on": "2026-12-22"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-    "title": "OpenAI łagodzi ograniczenia dla ekspertów cyberbezpieczeństwa",
-    "category": "Safety",
-    "published_on": "2026-12-22"
-  },
-  {
-    "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
-    "title": "Roboty budują farmy słoneczne",
-    "category": "Robotics",
-    "published_on": "2026-12-22"
-  },
-  {
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-    "title": "Nowe modele Anthropic z ograniczeniami badawczymi",
-    "category": "Models",
-    "published_on": "2026-12-22"
-  },
-  {
-    "url": "https://restofworld.org/2026/openai-chatgpt-lebanon-teen-suicide-lawsuit/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-    "title": "OpenAI pozwane poza USA w związku ze śmiercią nastolatka",
-    "category": "Society",
-    "published_on": "2026-12-22"
-  },
-  {
     "url": "https://openai.com/index/chatgpt-financial-services-updates",
     "title": "OpenAI wprowadza GPT-6.3 Astra do usług finansowych",
     "category": "Models",
@@ -238,5 +208,35 @@
     "title": "AI podważa zaufanie do słowa pisanego",
     "category": "Society",
     "published_on": "2026-12-29"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+    "title": "Prywatne obawy kontrastują z narracją Mety o AI",
+    "category": "Business",
+    "published_on": "2026-12-30"
+  },
+  {
+    "url": "https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581",
+    "title": "Google alarmuje o kradzieży kodu modeli AI",
+    "category": "Safety",
+    "published_on": "2026-12-30"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+    "title": "XPeng widzi większy potencjał zysku w humanoidach",
+    "category": "Robotics",
+    "published_on": "2026-12-30"
+  },
+  {
+    "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+    "title": "PlayStation trenowało AI na danych użytkowników",
+    "category": "Society",
+    "published_on": "2026-12-30"
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+    "title": "Claude wchodzi do pracy biurowej",
+    "category": "Tools",
+    "published_on": "2026-12-30"
   }
 ]

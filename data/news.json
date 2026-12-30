@@ -1,83 +1,147 @@
 [
   {
-    "source": "Hacker News",
-    "kind": "community",
-    "org": "Hacker News",
-    "title": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
-    "url": "https://emeraldbook.org/news/dec-2526-2/",
-    "date": "2026-12-29T04:13:21+00:00"
+    "source": "Simon Willison",
+    "kind": "analysis",
+    "org": "Simon Willison",
+    "title": "Jarvis",
+    "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+    "date": "2026-12-30T01:28:11+00:00"
+  },
+  {
+    "source": "Simon Willison",
+    "kind": "analysis",
+    "org": "Simon Willison",
+    "title": "Quoting Amos Wenger",
+    "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+    "date": "2026-12-30T01:19:23+00:00"
   },
   {
     "source": "TechCrunch",
     "kind": "press",
     "org": "TechCrunch",
-    "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-    "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-    "date": "2026-12-28T22:30:28+00:00"
+    "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+    "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+    "date": "2026-12-30T00:02:26+00:00"
   },
   {
     "source": "The Register",
     "kind": "press",
     "org": "The Register",
-    "title": "Anthropic under fire for hoovering up metadata on Claude users",
-    "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
-    "date": "2026-12-28T22:03:09+00:00"
+    "title": "Google cries thief as attacker steals code from two AI models",
+    "url": "https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581",
+    "date": "2026-12-29T23:24:30+00:00"
   },
   {
     "source": "TechCrunch",
     "kind": "press",
     "org": "TechCrunch",
-    "title": "Can a word-guessing game keep AI under control?",
-    "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-    "date": "2026-12-28T21:27:00+00:00"
-  },
-  {
-    "source": "Hacker News",
-    "kind": "community",
-    "org": "Hacker News",
-    "title": "Fraude – Anthropic Wall of Shame",
-    "url": "https://edison-land.github.io/fraude/?lang=en",
-    "date": "2026-12-28T20:39:57+00:00"
-  },
-  {
-    "source": "TechCrunch",
-    "kind": "press",
-    "org": "TechCrunch",
-    "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-    "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-    "date": "2026-12-28T20:33:01+00:00"
-  },
-  {
-    "source": "Hacker News",
-    "kind": "community",
-    "org": "Hacker News",
-    "title": "Mistral AI discloses breach, asks users to rotate credentials",
-    "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-    "date": "2026-12-28T18:06:20+00:00"
-  },
-  {
-    "source": "Google AI",
-    "kind": "vendor",
-    "org": "Google",
-    "title": "6 ways to stick to your 2027 resolutions with Search",
-    "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
-    "date": "2026-12-28T16:00:00+00:00"
+    "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+    "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+    "date": "2026-12-29T23:23:56+00:00"
   },
   {
     "source": "The Verge",
     "kind": "press",
     "org": "The Verge",
-    "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-    "date": "2026-12-28T15:13:10+00:00"
+    "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+    "date": "2026-12-29T22:44:41+00:00"
+  },
+  {
+    "source": "TechCrunch",
+    "kind": "press",
+    "org": "TechCrunch",
+    "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+    "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+    "date": "2026-12-29T20:15:00+00:00"
   },
   {
     "source": "The Register",
     "kind": "press",
     "org": "The Register",
-    "title": "Hollywood-style cyberattacks became a reality in 2026, thanks to AI",
-    "url": "https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335",
-    "date": "2026-12-28T14:01:00+00:00"
+    "title": "AI-free Haiku OS seeing lots of AI-related activity",
+    "url": "https://www.theregister.com/os-platforms/2026/12/29/ai-free-haiku-os-seeing-lots-of-ai-related-activity/5318553",
+    "date": "2026-12-29T19:58:57+00:00"
+  },
+  {
+    "source": "Hacker News",
+    "kind": "community",
+    "org": "Hacker News",
+    "title": "Why Anthropic is a bad company",
+    "url": "https://osano.ai/words/anthropic-is-evil",
+    "date": "2026-12-29T18:35:08+00:00"
+  },
+  {
+    "source": "Google AI",
+    "kind": "vendor",
+    "org": "Google",
+    "title": "60 of our biggest announcements in 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+    "date": "2026-12-29T15:00:00+00:00"
+  },
+  {
+    "source": "Google AI",
+    "kind": "vendor",
+    "org": "Google",
+    "title": "The latest AI news we announced in December 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+    "date": "2026-12-29T15:00:00+00:00"
+  },
+  {
+    "source": "The Verge",
+    "kind": "press",
+    "org": "The Verge",
+    "title": "PlayStation has been training AI on your personal data for months",
+    "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+    "date": "2026-12-29T13:57:14+00:00"
+  },
+  {
+    "source": "The Verge",
+    "kind": "press",
+    "org": "The Verge",
+    "title": "Claude’s office suite is a logical step toward workplace slopification",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+    "date": "2026-12-29T13:00:00+00:00"
+  },
+  {
+    "source": "Hacker News",
+    "kind": "community",
+    "org": "Hacker News",
+    "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+    "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+    "date": "2026-12-29T11:37:46+00:00"
+  },
+  {
+    "source": "Wired",
+    "kind": "press",
+    "org": "Wired",
+    "title": "Get Ready for AI in Your Brain",
+    "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+    "date": "2026-12-29T11:00:00+00:00"
+  },
+  {
+    "source": "Hacker News",
+    "kind": "community",
+    "org": "Hacker News",
+    "title": "Anthropic has lost the plot",
+    "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
+    "date": "2026-12-29T10:49:54+00:00"
+  },
+  {
+    "source": "Wired",
+    "kind": "press",
+    "org": "Wired",
+    "title": "The Worst Hacks of 2026",
+    "url": "https://www.wired.com/story/the-worst-hacks-of-2026/",
+    "date": "2026-12-29T10:00:00+00:00"
+  },
+  {
+    "source": "Hacker News",
+    "kind": "community",
+    "org": "Hacker News",
+    "title": "AI is making everything sound the same",
+    "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
+    "date": "2026-12-29T05:47:47+00:00"
   },
   {
     "source": "Ars Technica",
@@ -86,77 +150,5 @@
     "title": "2026 was the year that AI changed security forever",
     "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
     "date": "2026-12-28T13:00:38+00:00"
-  },
-  {
-    "source": "The Verge",
-    "kind": "press",
-    "org": "The Verge",
-    "title": "I’m ready to hand my inbox over to AI",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
-    "date": "2026-12-28T13:00:00+00:00"
-  },
-  {
-    "source": "Hacker News",
-    "kind": "community",
-    "org": "Hacker News",
-    "title": "SomebodyGPT – Humans Replace AI",
-    "url": "https://somebodygpt.com/",
-    "date": "2026-12-28T12:39:41+00:00"
-  },
-  {
-    "source": "The Verge",
-    "kind": "press",
-    "org": "The Verge",
-    "title": "The year AI broke our faith in the written world",
-    "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
-    "date": "2026-12-28T12:30:00+00:00"
-  },
-  {
-    "source": "Rest of World",
-    "kind": "press",
-    "org": "Rest of World",
-    "title": "China’s AI data center boom is drawing in non-tech companies — and debt",
-    "url": "https://restofworld.org/2026/chinas-ai-data-center-boom-is-drawing-in-non-tech-companies-and-debt/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-    "date": "2026-12-28T11:00:06+00:00"
-  },
-  {
-    "source": "Wired",
-    "kind": "press",
-    "org": "Wired",
-    "title": "Math Drama Is Officially the Sexiest Drama",
-    "url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
-    "date": "2026-12-28T11:00:00+00:00"
-  },
-  {
-    "source": "Wired",
-    "kind": "press",
-    "org": "Wired",
-    "title": "The Most Dangerous People on the Internet in 2026",
-    "url": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/",
-    "date": "2026-12-28T10:00:00+00:00"
-  },
-  {
-    "source": "Google DeepMind",
-    "kind": "vendor",
-    "org": "Google",
-    "title": "Dedicated cryptanalysis safeguards for Gemini",
-    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-    "date": "2026-12-27T14:50:31+00:00"
-  },
-  {
-    "source": "Simon Willison",
-    "kind": "analysis",
-    "org": "Simon Willison",
-    "title": "Endings and Beginnings",
-    "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
-    "date": "2026-12-27T11:54:04+00:00"
-  },
-  {
-    "source": "Simon Willison",
-    "kind": "analysis",
-    "org": "Simon Willison",
-    "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
-    "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
-    "date": "2026-12-27T10:05:56+00:00"
   }
 ]
