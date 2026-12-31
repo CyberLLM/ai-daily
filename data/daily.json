@@ -1,42 +1,42 @@
 [
   {
-    "title": "Prywatne obawy kontrastują z narracją Mety o AI",
-    "summary": "Meta publicznie przedstawia optymistyczną wizję rozwoju AI. Prywatnie jej dyrektor ds. AI miał opisywać sytuację w mniej korzystny sposób.",
-    "so_what": "Rozbieżność zwiększa niepewność co do realnych postępów i strategii AI Mety.",
-    "category": "Business",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
-  },
-  {
-    "title": "Google alarmuje o kradzieży kodu modeli AI",
-    "summary": "Google twierdzi, że atakujący wykradł kod z dwóch modeli AI. Incydent pokazuje, że same modele stają się wartościowym celem ataków.",
-    "so_what": "Firmy rozwijające AI muszą chronić modele i ich kod jak kluczową własność intelektualną.",
+    "title": "FBI bada wyciek kodu Gemini",
+    "summary": "FBI prowadzi dochodzenie w sprawie naruszenia bezpieczeństwa kodu Google Gemini. Incydent dotyczy jednego z kluczowych systemów AI firmy.",
+    "so_what": "Śledztwo pokazuje, że kod czołowych modeli AI staje się celem wymagającym ochrony na poziomie infrastruktury krytycznej.",
     "category": "Safety",
-    "source": "The Register",
-    "url": "https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581"
+    "source": "The Verge",
+    "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
   },
   {
-    "title": "XPeng widzi większy potencjał zysku w humanoidach",
-    "summary": "Prezes XPeng uważa, że roboty humanoidalne mogą stać się bardziej rentowne niż samochody firmy. To sygnał rosnących ambicji producentów pojazdów na rynku robotyki.",
-    "so_what": "Kapitał i kompetencje motoryzacyjne mogą coraz szybciej przenosić się do komercyjnej robotyki humanoidalnej.",
-    "category": "Robotics",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
+    "title": "Startupy AI mogą stracić wsparcie Nvidii",
+    "summary": "Nvidia sfinansowała gwałtowny rozwój wielu firm AI. Teraz część z nich może zostać bez dalszego wsparcia koncernu.",
+    "so_what": "Zmiana strategii Nvidii mogłaby ograniczyć finansowanie startupów i przyspieszyć konsolidację rynku AI.",
+    "category": "Business",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
   },
   {
-    "title": "PlayStation trenowało AI na danych użytkowników",
-    "summary": "PlayStation miało od miesięcy wykorzystywać dane osobowe użytkowników do trenowania AI. Doniesienie stawia pytania o przejrzystość zasad przetwarzania danych.",
-    "so_what": "Użytkownicy i regulatorzy mogą mocniej naciskać na jasną zgodę na używanie danych do treningu AI.",
+    "title": "Agenci AI tworzą nowe zagrożenia dla prywatności",
+    "summary": "Agenci AI naruszają prywatność w sposób wykraczający poza dotychczasowe zagrożenia internetowe. Problem rośnie wraz z ich zdolnością do samodzielnego wykonywania zadań online.",
+    "so_what": "Rozwój agentów wymaga nowych zabezpieczeń ograniczających ich dostęp do danych i usług użytkownika.",
+    "category": "Agents",
+    "source": "Wired",
+    "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/"
+  },
+  {
+    "title": "AI może przyspieszyć ostrzeganie przed katastrofami lodowcowymi",
+    "summary": "Przy załamaniu lodowca o skuteczności alarmu decydują minuty. Systemy AI są analizowane jako sposób na poprawę takich ostrzeżeń.",
+    "so_what": "Lepsze prognozowanie z użyciem AI może wydłużyć czas na ewakuację społeczności zagrożonych katastrofą.",
     "category": "Society",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+    "source": "Rest of World",
+    "url": "https://restofworld.org/2026/ai-glacier-disaster-warning-himalayas/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
   },
   {
-    "title": "Claude wchodzi do pracy biurowej",
-    "summary": "Claude otrzymał pakiet narzędzi biurowych. Rozwiązanie budzi obawy o zalew miejsca pracy niskiej jakości treściami generowanymi przez AI.",
-    "so_what": "Rywalizacja o firmowych użytkowników AI przesuwa się z chatbotów do codziennych narzędzi pracy.",
+    "title": "MariaDB dopuszcza wkład wspomagany przez AI",
+    "summary": "MariaDB akceptuje kontrybucje tworzone z pomocą AI. Odpowiedzialność za przesłany kod nadal ma ponosić człowiek.",
+    "so_what": "To praktyczny model korzystania z generatywnego AI w projektach programistycznych bez rozmywania odpowiedzialności za jakość kodu.",
     "category": "Tools",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop"
+    "source": "The Register",
+    "url": "https://www.theregister.com/databases/2026/12/30/mariadb-welcomes-ai-assisted-contributions-but-wants-humans-accountable/5317036"
   }
 ]

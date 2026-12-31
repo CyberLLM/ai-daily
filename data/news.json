@@ -1,35 +1,107 @@
 [
   {
+    "source": "Hacker News",
+    "kind": "community",
+    "org": "Hacker News",
+    "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+    "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+    "date": "2026-12-31T01:14:32+00:00"
+  },
+  {
+    "source": "Hacker News",
+    "kind": "community",
+    "org": "Hacker News",
+    "title": "Nobody asked for this AI future",
+    "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+    "date": "2026-12-30T20:14:05+00:00"
+  },
+  {
+    "source": "Hacker News",
+    "kind": "community",
+    "org": "Hacker News",
+    "title": "SpaceX used Anthropic AI to train Grok",
+    "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+    "date": "2026-12-30T18:09:34+00:00"
+  },
+  {
+    "source": "TechCrunch",
+    "kind": "press",
+    "org": "TechCrunch",
+    "title": "How to get the AI pop-ups in your Google Docs to go away",
+    "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+    "date": "2026-12-30T15:27:00+00:00"
+  },
+  {
+    "source": "The Verge",
+    "kind": "press",
+    "org": "The Verge",
+    "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+    "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+    "date": "2026-12-30T14:28:47+00:00"
+  },
+  {
+    "source": "The Verge",
+    "kind": "press",
+    "org": "The Verge",
+    "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+    "date": "2026-12-30T13:00:00+00:00"
+  },
+  {
+    "source": "Simon Willison",
+    "kind": "analysis",
+    "org": "Simon Willison",
+    "title": "Quoting Helen Toner",
+    "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+    "date": "2026-12-30T12:44:22+00:00"
+  },
+  {
+    "source": "The Verge",
+    "kind": "press",
+    "org": "The Verge",
+    "title": "The year AI hacked it all",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+    "date": "2026-12-30T12:00:00+00:00"
+  },
+  {
+    "source": "The Register",
+    "kind": "press",
+    "org": "The Register",
+    "title": "MariaDB welcomes AI-assisted contributions, but wants humans accountable",
+    "url": "https://www.theregister.com/databases/2026/12/30/mariadb-welcomes-ai-assisted-contributions-but-wants-humans-accountable/5317036",
+    "date": "2026-12-30T11:59:00+00:00"
+  },
+  {
+    "source": "Wired",
+    "kind": "press",
+    "org": "Wired",
+    "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+    "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+    "date": "2026-12-30T11:00:00+00:00"
+  },
+  {
+    "source": "Rest of World",
+    "kind": "press",
+    "org": "Rest of World",
+    "title": "When glaciers collapse, minutes matter. Can AI improve disaster warnings?",
+    "url": "https://restofworld.org/2026/ai-glacier-disaster-warning-himalayas/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+    "date": "2026-12-30T11:00:00+00:00"
+  },
+  {
+    "source": "Hacker News",
+    "kind": "community",
+    "org": "Hacker News",
+    "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+    "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+    "date": "2026-12-30T02:47:06+00:00"
+  },
+  {
     "source": "Simon Willison",
     "kind": "analysis",
     "org": "Simon Willison",
     "title": "Jarvis",
     "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
     "date": "2026-12-30T01:28:11+00:00"
-  },
-  {
-    "source": "Simon Willison",
-    "kind": "analysis",
-    "org": "Simon Willison",
-    "title": "Quoting Amos Wenger",
-    "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
-    "date": "2026-12-30T01:19:23+00:00"
-  },
-  {
-    "source": "TechCrunch",
-    "kind": "press",
-    "org": "TechCrunch",
-    "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-    "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-    "date": "2026-12-30T00:02:26+00:00"
-  },
-  {
-    "source": "The Register",
-    "kind": "press",
-    "org": "The Register",
-    "title": "Google cries thief as attacker steals code from two AI models",
-    "url": "https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581",
-    "date": "2026-12-29T23:24:30+00:00"
   },
   {
     "source": "TechCrunch",
@@ -40,22 +112,6 @@
     "date": "2026-12-29T23:23:56+00:00"
   },
   {
-    "source": "The Verge",
-    "kind": "press",
-    "org": "The Verge",
-    "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-    "date": "2026-12-29T22:44:41+00:00"
-  },
-  {
-    "source": "TechCrunch",
-    "kind": "press",
-    "org": "TechCrunch",
-    "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-    "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-    "date": "2026-12-29T20:15:00+00:00"
-  },
-  {
     "source": "The Register",
     "kind": "press",
     "org": "The Register",
@@ -64,12 +120,12 @@
     "date": "2026-12-29T19:58:57+00:00"
   },
   {
-    "source": "Hacker News",
-    "kind": "community",
-    "org": "Hacker News",
-    "title": "Why Anthropic is a bad company",
-    "url": "https://osano.ai/words/anthropic-is-evil",
-    "date": "2026-12-29T18:35:08+00:00"
+    "source": "TechCrunch",
+    "kind": "press",
+    "org": "TechCrunch",
+    "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+    "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+    "date": "2026-12-29T16:05:00+00:00"
   },
   {
     "source": "Google AI",
@@ -88,67 +144,11 @@
     "date": "2026-12-29T15:00:00+00:00"
   },
   {
-    "source": "The Verge",
-    "kind": "press",
-    "org": "The Verge",
-    "title": "PlayStation has been training AI on your personal data for months",
-    "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-    "date": "2026-12-29T13:57:14+00:00"
-  },
-  {
-    "source": "The Verge",
-    "kind": "press",
-    "org": "The Verge",
-    "title": "Claude’s office suite is a logical step toward workplace slopification",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-    "date": "2026-12-29T13:00:00+00:00"
-  },
-  {
-    "source": "Hacker News",
-    "kind": "community",
-    "org": "Hacker News",
-    "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-    "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-    "date": "2026-12-29T11:37:46+00:00"
-  },
-  {
     "source": "Wired",
     "kind": "press",
     "org": "Wired",
     "title": "Get Ready for AI in Your Brain",
     "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
     "date": "2026-12-29T11:00:00+00:00"
-  },
-  {
-    "source": "Hacker News",
-    "kind": "community",
-    "org": "Hacker News",
-    "title": "Anthropic has lost the plot",
-    "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
-    "date": "2026-12-29T10:49:54+00:00"
-  },
-  {
-    "source": "Wired",
-    "kind": "press",
-    "org": "Wired",
-    "title": "The Worst Hacks of 2026",
-    "url": "https://www.wired.com/story/the-worst-hacks-of-2026/",
-    "date": "2026-12-29T10:00:00+00:00"
-  },
-  {
-    "source": "Hacker News",
-    "kind": "community",
-    "org": "Hacker News",
-    "title": "AI is making everything sound the same",
-    "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
-    "date": "2026-12-29T05:47:47+00:00"
-  },
-  {
-    "source": "Ars Technica",
-    "kind": "press",
-    "org": "Ars Technica",
-    "title": "2026 was the year that AI changed security forever",
-    "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
-    "date": "2026-12-28T13:00:38+00:00"
   }
 ]

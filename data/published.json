@@ -1,35 +1,5 @@
 [
   {
-    "url": "https://openai.com/index/chatgpt-financial-services-updates",
-    "title": "OpenAI wprowadza GPT-6.3 Astra do usług finansowych",
-    "category": "Models",
-    "published_on": "2026-12-23"
-  },
-  {
-    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-    "title": "Google wzmacnia nadzór nad agentami AI",
-    "category": "Safety",
-    "published_on": "2026-12-23"
-  },
-  {
-    "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-    "title": "AI w wyszukiwarce Google ogranicza ruch do witryn",
-    "category": "Society",
-    "published_on": "2026-12-23"
-  },
-  {
-    "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
-    "title": "AI zmniejsza zużycie urządzeń do produkcji zielonego wodoru",
-    "category": "Research",
-    "published_on": "2026-12-23"
-  },
-  {
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-    "title": "Grammarly zawiera ugodę z autorami",
-    "category": "Regulation",
-    "published_on": "2026-12-23"
-  },
-  {
     "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
     "title": "Altman proponuje federalną agencję ds. AI",
     "category": "Regulation",
@@ -238,5 +208,35 @@
     "title": "Claude wchodzi do pracy biurowej",
     "category": "Tools",
     "published_on": "2026-12-30"
+  },
+  {
+    "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+    "title": "FBI bada wyciek kodu Gemini",
+    "category": "Safety",
+    "published_on": "2026-12-31"
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+    "title": "Startupy AI mogą stracić wsparcie Nvidii",
+    "category": "Business",
+    "published_on": "2026-12-31"
+  },
+  {
+    "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+    "title": "Agenci AI tworzą nowe zagrożenia dla prywatności",
+    "category": "Agents",
+    "published_on": "2026-12-31"
+  },
+  {
+    "url": "https://restofworld.org/2026/ai-glacier-disaster-warning-himalayas/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+    "title": "AI może przyspieszyć ostrzeganie przed katastrofami lodowcowymi",
+    "category": "Society",
+    "published_on": "2026-12-31"
+  },
+  {
+    "url": "https://www.theregister.com/databases/2026/12/30/mariadb-welcomes-ai-assisted-contributions-but-wants-humans-accountable/5317036",
+    "title": "MariaDB dopuszcza wkład wspomagany przez AI",
+    "category": "Tools",
+    "published_on": "2026-12-31"
   }
 ]
