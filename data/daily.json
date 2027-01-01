@@ -1,42 +1,42 @@
 [
   {
-    "title": "FBI bada wyciek kodu Gemini",
-    "summary": "FBI prowadzi dochodzenie w sprawie naruszenia bezpieczeństwa kodu Google Gemini. Incydent dotyczy jednego z kluczowych systemów AI firmy.",
-    "so_what": "Śledztwo pokazuje, że kod czołowych modeli AI staje się celem wymagającym ochrony na poziomie infrastruktury krytycznej.",
+    "title": "AI osłabiła wskazane algorytmy kryptograficzne",
+    "summary": "NSA wskazała algorytmy kryptograficzne, które zostały osłabione przez AI. Informacja może wymusić ponowną ocenę stosowanych zabezpieczeń.",
+    "so_what": "Organizacje powinny sprawdzić, czy ich systemy nadal opierają się na algorytmach uznanych za wystarczająco odporne.",
     "category": "Safety",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
-  },
-  {
-    "title": "Startupy AI mogą stracić wsparcie Nvidii",
-    "summary": "Nvidia sfinansowała gwałtowny rozwój wielu firm AI. Teraz część z nich może zostać bez dalszego wsparcia koncernu.",
-    "so_what": "Zmiana strategii Nvidii mogłaby ograniczyć finansowanie startupów i przyspieszyć konsolidację rynku AI.",
-    "category": "Business",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
-  },
-  {
-    "title": "Agenci AI tworzą nowe zagrożenia dla prywatności",
-    "summary": "Agenci AI naruszają prywatność w sposób wykraczający poza dotychczasowe zagrożenia internetowe. Problem rośnie wraz z ich zdolnością do samodzielnego wykonywania zadań online.",
-    "so_what": "Rozwój agentów wymaga nowych zabezpieczeń ograniczających ich dostęp do danych i usług użytkownika.",
-    "category": "Agents",
-    "source": "Wired",
-    "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/"
-  },
-  {
-    "title": "AI może przyspieszyć ostrzeganie przed katastrofami lodowcowymi",
-    "summary": "Przy załamaniu lodowca o skuteczności alarmu decydują minuty. Systemy AI są analizowane jako sposób na poprawę takich ostrzeżeń.",
-    "so_what": "Lepsze prognozowanie z użyciem AI może wydłużyć czas na ewakuację społeczności zagrożonych katastrofą.",
-    "category": "Society",
-    "source": "Rest of World",
-    "url": "https://restofworld.org/2026/ai-glacier-disaster-warning-himalayas/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
-  },
-  {
-    "title": "MariaDB dopuszcza wkład wspomagany przez AI",
-    "summary": "MariaDB akceptuje kontrybucje tworzone z pomocą AI. Odpowiedzialność za przesłany kod nadal ma ponosić człowiek.",
-    "so_what": "To praktyczny model korzystania z generatywnego AI w projektach programistycznych bez rozmywania odpowiedzialności za jakość kodu.",
-    "category": "Tools",
     "source": "The Register",
-    "url": "https://www.theregister.com/databases/2026/12/30/mariadb-welcomes-ai-assisted-contributions-but-wants-humans-accountable/5317036"
+    "url": "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764"
+  },
+  {
+    "title": "AI może pomóc stworzyć mocniejsze magnesy do fuzji",
+    "summary": "Nowe podejście wykorzystujące AI może umożliwić opracowanie silniejszych magnesów dla energetyki fuzyjnej. To przykład zastosowania AI w badaniach nad zaawansowanymi materiałami.",
+    "so_what": "AI może przyspieszyć rozwój jednego z kluczowych elementów technologii potrzebnych do praktycznego wykorzystania fuzji.",
+    "category": "Research",
+    "source": "MIT News",
+    "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231"
+  },
+  {
+    "title": "AI tworzy matematykę zaskakującą ekspertów",
+    "summary": "Systemy AI generują rozwiązania matematyczne, które nawet specjaliści uznają za nietypowe. Rodzi to pytania o sposób oceny nowych i trudnych do interpretacji wyników.",
+    "so_what": "Rosnące zdolności matematyczne AI zwiększają jej potencjał badawczy, ale wymagają rygorystycznej weryfikacji przez ekspertów.",
+    "category": "Models",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+  },
+  {
+    "title": "Audyty prac naukowych z użyciem AI budzą wątpliwości",
+    "summary": "Audyty publikacji naukowych prowadzone z pomocą AI próbują odróżniać uczciwe błędy od oszustw. Jednocześnie wywołują pytania o wiarygodność i granice takich ocen.",
+    "so_what": "Bez przejrzystych metod i kontroli człowieka automatyczne audyty mogą niesłusznie podważać dorobek naukowców.",
+    "category": "Safety",
+    "source": "Hacker News",
+    "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions"
+  },
+  {
+    "title": "Co pacjenci powinni wiedzieć o medycznych skrybach AI",
+    "summary": "Pielęgniarka przedstawia perspektywę na stosowanie skrybów AI w opiece medycznej. Zwraca uwagę na kwestie ważne dla pacjentów korzystających z placówek wdrażających tę technologię.",
+    "so_what": "Upowszechnienie skrybów AI wymaga jasnego informowania pacjentów o roli tych systemów podczas wizyt medycznych.",
+    "category": "Society",
+    "source": "Wired",
+    "url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/"
   }
 ]

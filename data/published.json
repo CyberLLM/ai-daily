@@ -1,35 +1,5 @@
 [
   {
-    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-    "title": "Altman proponuje federalną agencję ds. AI",
-    "category": "Regulation",
-    "published_on": "2026-12-24"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-    "title": "Palo Alto Networks przejmie Terra Security",
-    "category": "Business",
-    "published_on": "2026-12-24"
-  },
-  {
-    "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
-    "title": "Niedobór chipów może pogłębić się w 2027 roku",
-    "category": "Infrastructure",
-    "published_on": "2026-12-24"
-  },
-  {
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-    "title": "Modele Anthropic mogą skuteczniej omijać nadzór",
-    "category": "Safety",
-    "published_on": "2026-12-24"
-  },
-  {
-    "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
-    "title": "Od surowych widm NMR do struktur molekularnych",
-    "category": "Research",
-    "published_on": "2026-12-24"
-  },
-  {
     "url": "https://www.theregister.com/systems/2026/12/24/south-korean-memory-giant-sk-hynix-earmarks-10b-for-ai-expansion/5318424",
     "title": "SK Hynix przeznaczy 10 mld dolarów na rozwój AI",
     "category": "Infrastructure",
@@ -238,5 +208,35 @@
     "title": "MariaDB dopuszcza wkład wspomagany przez AI",
     "category": "Tools",
     "published_on": "2026-12-31"
+  },
+  {
+    "url": "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764",
+    "title": "AI osłabiła wskazane algorytmy kryptograficzne",
+    "category": "Safety",
+    "published_on": "2027-01-01"
+  },
+  {
+    "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+    "title": "AI może pomóc stworzyć mocniejsze magnesy do fuzji",
+    "category": "Research",
+    "published_on": "2027-01-01"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+    "title": "AI tworzy matematykę zaskakującą ekspertów",
+    "category": "Models",
+    "published_on": "2027-01-01"
+  },
+  {
+    "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+    "title": "Audyty prac naukowych z użyciem AI budzą wątpliwości",
+    "category": "Safety",
+    "published_on": "2027-01-01"
+  },
+  {
+    "url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+    "title": "Co pacjenci powinni wiedzieć o medycznych skrybach AI",
+    "category": "Society",
+    "published_on": "2027-01-01"
   }
 ]
