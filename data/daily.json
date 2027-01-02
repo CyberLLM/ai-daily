@@ -1,42 +1,42 @@
 [
   {
-    "title": "AI osłabiła wskazane algorytmy kryptograficzne",
-    "summary": "NSA wskazała algorytmy kryptograficzne, które zostały osłabione przez AI. Informacja może wymusić ponowną ocenę stosowanych zabezpieczeń.",
-    "so_what": "Organizacje powinny sprawdzić, czy ich systemy nadal opierają się na algorytmach uznanych za wystarczająco odporne.",
+    "title": "Dane z czatów i lokalizacji trafiły do zewnętrznej firmy",
+    "summary": "Anthropic przyznał, że nieumyślnie przekazał podmiotowi trzeciemu dane z czatów i informacje o lokalizacji. Ogłoszenie wskazuje na problem z ochroną wrażliwych danych użytkowników AI.",
+    "so_what": "Dostawcy AI będą musieli ściślej kontrolować przepływ danych do zewnętrznych usług.",
     "category": "Safety",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+  },
+  {
+    "title": "Blood: język programowania projektowany z myślą o agentach",
+    "summary": "Blood to język programowania stawiający agentów AI na pierwszym miejscu. Według doniesienia rozwiązanie spotyka się również z pozytywnym odbiorem programistów.",
+    "so_what": "Rozwój języków tworzonych pod agentów może zmienić sposób projektowania oprogramowania i pracy deweloperów.",
+    "category": "Agents",
     "source": "The Register",
-    "url": "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764"
+    "url": "https://www.theregister.com/devops/2027/01/01/meet-blood-an-agent-first-programming-language-coders-actually-enjoy/5318776"
   },
   {
-    "title": "AI może pomóc stworzyć mocniejsze magnesy do fuzji",
-    "summary": "Nowe podejście wykorzystujące AI może umożliwić opracowanie silniejszych magnesów dla energetyki fuzyjnej. To przykład zastosowania AI w badaniach nad zaawansowanymi materiałami.",
-    "so_what": "AI może przyspieszyć rozwój jednego z kluczowych elementów technologii potrzebnych do praktycznego wykorzystania fuzji.",
-    "category": "Research",
-    "source": "MIT News",
-    "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231"
+    "title": "Fizyczna AI rośnie, ale pojawiają się oznaki spowolnienia",
+    "summary": "Miniony rok był ważny dla systemów AI działających w świecie fizycznym. Jednocześnie pojawiły się sygnały, że tempo rozwoju tego rynku może osłabnąć.",
+    "so_what": "Firmy z sektora robotyki mogą stanąć przed trudniejszym okresem finansowania i komercjalizacji technologii.",
+    "category": "Robotics",
+    "source": "Ars Technica",
+    "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/"
   },
   {
-    "title": "AI tworzy matematykę zaskakującą ekspertów",
-    "summary": "Systemy AI generują rozwiązania matematyczne, które nawet specjaliści uznają za nietypowe. Rodzi to pytania o sposób oceny nowych i trudnych do interpretacji wyników.",
-    "so_what": "Rosnące zdolności matematyczne AI zwiększają jej potencjał badawczy, ale wymagają rygorystycznej weryfikacji przez ekspertów.",
-    "category": "Models",
+    "title": "Alternatywne akceleratory AI zyskują na znaczeniu",
+    "summary": "Na rynku rośnie znaczenie akceleratorów AI innych niż dominujące rozwiązania. Poszerza to wybór infrastruktury do trenowania i uruchamiania modeli.",
+    "so_what": "Większa konkurencja w układach AI może obniżyć koszty obliczeń i ograniczyć zależność firm od jednego dostawcy.",
+    "category": "Infrastructure",
+    "source": "The Register",
+    "url": "https://www.theregister.com/hpc/2027/01/01/the-rise-of-the-alt-ai-accelerators/5313280"
+  },
+  {
+    "title": "Cmentarz AI: projekty i startupy, które nie przetrwały",
+    "summary": "Powstała aktualizowana lista projektów i startupów AI, które zakończyły działalność. Zestawienie pokazuje biznesową skalę porażek mimo boomu inwestycyjnego.",
+    "so_what": "Rynek AI wchodzi w fazę selekcji, w której finansowanie i popularność nie wystarczają bez trwałego modelu biznesowego.",
+    "category": "Business",
     "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
-  },
-  {
-    "title": "Audyty prac naukowych z użyciem AI budzą wątpliwości",
-    "summary": "Audyty publikacji naukowych prowadzone z pomocą AI próbują odróżniać uczciwe błędy od oszustw. Jednocześnie wywołują pytania o wiarygodność i granice takich ocen.",
-    "so_what": "Bez przejrzystych metod i kontroli człowieka automatyczne audyty mogą niesłusznie podważać dorobek naukowców.",
-    "category": "Safety",
-    "source": "Hacker News",
-    "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions"
-  },
-  {
-    "title": "Co pacjenci powinni wiedzieć o medycznych skrybach AI",
-    "summary": "Pielęgniarka przedstawia perspektywę na stosowanie skrybów AI w opiece medycznej. Zwraca uwagę na kwestie ważne dla pacjentów korzystających z placówek wdrażających tę technologię.",
-    "so_what": "Upowszechnienie skrybów AI wymaga jasnego informowania pacjentów o roli tych systemów podczas wizyt medycznych.",
-    "category": "Society",
-    "source": "Wired",
-    "url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/"
+    "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
   }
 ]
